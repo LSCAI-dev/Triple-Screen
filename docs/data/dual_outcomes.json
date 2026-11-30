@@ -2,19 +2,19 @@
  "rows": [
   {
    "date": "2026-11-30",
-   "ticker": "J36.SI",
-   "code": "J36",
-   "name": "Jardine Matheson",
+   "ticker": "H78.SI",
+   "code": "H78",
+   "name": "Hongkong Land",
    "decision": "WATCH",
    "version": "1.2",
-   "sm": 68.4,
-   "ts": 77.2,
-   "entry": 61.86,
-   "stop": 57.99,
-   "t1": 65.59,
-   "t2": 67.84,
-   "rr": 0.96,
-   "qty": 200,
+   "sm": 57.1,
+   "ts": 74.9,
+   "entry": 8.66,
+   "stop": 8.18,
+   "t1": 9.11,
+   "t2": 10.1,
+   "rr": 0.94,
+   "qty": 2000,
    "outcome": "Pending"
   },
   {
@@ -83,7 +83,15 @@
    "t2": 65.59,
    "rr": 0.78,
    "qty": 400,
-   "outcome": "Pending"
+   "filled": "2026-11-30",
+   "fill": 61.04,
+   "days": 1,
+   "mfe_r": 0.38,
+   "mae_r": -0.53,
+   "t1_hit": false,
+   "outcome": "Open",
+   "closed": "",
+   "r": 0.14
   },
   {
    "date": "2026-11-26",
@@ -100,7 +108,7 @@
    "t2": 2.56,
    "rr": 1.36,
    "qty": 9000,
-   "outcome": "Pending"
+   "outcome": "Not filled"
   },
   {
    "date": "2026-11-24",
@@ -227,13 +235,13 @@
   },
   "WATCH": {
    "plans": 12,
-   "filled": 1,
+   "filled": 2,
    "closed": 1,
    "win_rate": 100.0,
    "avg_r": 0.06,
    "total_r": 0.06,
-   "avg_mfe_r": 0.81,
-   "avg_mae_r": -0.52,
+   "avg_mfe_r": 0.59,
+   "avg_mae_r": -0.53,
    "avg_days": 7.0
   }
  },
