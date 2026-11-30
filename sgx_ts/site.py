@@ -22,12 +22,19 @@ BASE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}assets/style.css">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<script>/* Stale-page guard: if a newer scan has been published than the one this page was built from, reload once with a cache-busting query. */
+(function(){var mine="{{ meta.generated }}";if(!mine)return;
+fetch("{{ root }}data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
+ var g=j&&j.meta&&j.meta.generated;if(!g||g<=mine)return;
+ var v=g.replace(/\D/g,""),u=new URL(location.href);if(u.searchParams.get("v")===v)return;
+ u.searchParams.set("v",v);location.replace(u.toString());}).catch(function(){});})();</script>
 {% if plotly %}<script src="{{ plotly }}"></script>
 <script>window.Plotly||document.write('<script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"><\\/script>')</script>
 <script>window.Plotly||document.write('<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"><\\/script>')</script>{% endif %}
 </head><body><div class="wrap">
 <header class="top"><h1>{{ site }}</h1>
-<nav><a href="{{ root }}index.html" {% if page=='home' %}aria-current="page"{% endif %}>Today</a><a href="{{ root }}archive.html" {% if page=='archive' %}aria-current="page"{% endif %}>Saved runs</a><a href="https://github.com/LSCAI-dev/Triple-Screen/actions/workflows/triple-screen.yml" target="_blank" rel="noopener" title="Opens GitHub: tap Run workflow, wait 2-3 min, then refresh Today">Update now&nbsp;&#8599;</a><a href="{{ root }}method.html" {% if page=='method' %}aria-current="page"{% endif %}>Methodology</a></nav></header>
+<nav><a href="{{ root }}index.html" {% if page=='home' %}aria-current="page"{% endif %}>Today</a><a href="{{ root }}archive.html" {% if page=='archive' %}aria-current="page"{% endif %}>Saved runs</a><a href="https://github.com/LSCAI-dev/Triple-Screen/actions/workflows/triple-screen.yml" target="_blank" rel="noopener" title="Opens GitHub: tap Run workflow. About 3-4 min later reopen Today; pages reload themselves once the new scan is live.">Update now&nbsp;&#8599;</a><a href="{{ root }}method.html" {% if page=='method' %}aria-current="page"{% endif %}>Methodology</a></nav></header>
 {% block body %}{% endblock %}
 <footer>Source: {{ meta.source }}. Daily bars to {{ meta.as_of }}; generated {{ meta.generated }} SGT.
 Prices are end-of-day and may differ from your broker. Verify every level on your broker terminal before placing an order. Not investment advice.</footer>
