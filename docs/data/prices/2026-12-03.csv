@@ -7,9 +7,9 @@ date,ticker,name,open,high,low,close,volume
 2026-12-03,BS6.SI,Yangzijiang Shipbuilding,4.26,4.34,4.22,4.27,9965900
 2026-12-03,BUOU.SI,Frasers Logistics & Commercial Trust,0.795,0.81,0.79,0.81,10371400
 2026-12-03,C07.SI,Jardine Cycle & Carriage,23.5,23.94,23.3,23.7,141700
-2026-12-03,C09.SI,City Developments,6.2,6.39,6.2,6.36,1276400
+2026-12-03,C09.SI,City Developments,6.2,6.39,6.2,6.36,1296100
 2026-12-03,C38U.SI,CapitaLand Integrated Commercial Trust,2.22,2.24,2.2,2.24,24946300
-2026-12-03,C6L.SI,Singapore Airlines,6.45,6.5,6.39,6.45,7351200
+2026-12-03,C6L.SI,Singapore Airlines,6.45,6.5,6.39,6.45,7363300
 2026-12-03,D05.SI,DBS Group,66.85,66.85,66.02,66.65,6224700
 2026-12-03,F34.SI,Wilmar International,2.8,2.83,2.74,2.77,9288000
 2026-12-03,G13.SI,Genting Singapore,0.515,0.52,0.515,0.52,11158500
@@ -29,4 +29,4 @@ date,ticker,name,open,high,low,close,volume
 2026-12-03,V03.SI,Venture Corp,13.8,14.2,13.8,14.09,875190
 2026-12-03,Y92.SI,Thai Beverage,0.415,0.42,0.41,0.42,11542800
 2026-12-03,Z74.SI,Singtel,4.17,4.17,4.08,4.1,31829700
-2026-12-03,^STI,Straits Times Index,5006.0698,5029.2402,4969.2598,5014.8398,0
+2026-12-03,^STI,Straits Times Index,5006.0698,5029.2402,4969.2598,5014.8398,301345600
