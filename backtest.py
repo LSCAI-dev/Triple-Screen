@@ -3,10 +3,13 @@
     python backtest.py                       -> v1.1, v1.2 and v1.2-swingstop, all tickers
     python backtest.py --version v1.2        -> one version
     python backtest.py --version v1.2 D05.SI -> one version, one ticker
+    python backtest.py --version v1.3        -> v1.3 only (OBV retention); compare with v1.2
 
 Versions (see scoring.Params): v1.1 = original spec; v1.2 = Elder refinements (weekly
 Impulse veto, Bear Power, 13-26 EMA value zone, SafeZone stop, autoenvelope T2, no
-Heikin-Ashi); v1.2-swingstop = v1.2 but with the old 5-day-low stop, to isolate SafeZone.
+Heikin-Ashi); v1.2-swingstop = v1.2 but with the old 5-day-low stop, to isolate SafeZone;
+v1.3 = v1.2 with OBV scored as pullback retention instead of 20-day slope (only the OBV
+10 points change, so v1.3 vs v1.2 isolates the OBV change).
 Elder's 6% rule is applied at portfolio level (each open trade = 1% risk; no new fill if
 open risk + this month's net loss + 1% > 6%).
 
@@ -44,7 +47,8 @@ MAX_HOLD = 30
 RISK_PCT, MONTH_CAP_PCT = 1.0, 6.0    # Elder 2%/6% rules (we risk 1% per trade)
 VERSIONS = {"v1.1": lambda: sc.Params.v11(),
             "v1.2": lambda: sc.Params(),
-            "v1.2-swingstop": lambda: sc.Params(stop_method="swing5", version="1.2-swingstop")}
+            "v1.2-swingstop": lambda: sc.Params(stop_method="swing5", version="1.2-swingstop"),
+            "v1.3": lambda: sc.Params.v13()}
 
 
 def parse_args():
