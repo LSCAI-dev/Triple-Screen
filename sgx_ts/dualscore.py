@@ -93,12 +93,22 @@ class Params:
     channel_lookback: int = 100
     drop_ha: bool = True                  # Screen 3: Heikin-Ashi removed (overlaps take-out)
     max_month_risk_pct: float = 6.0       # Elder 6% rule: open risk + month's losses cap
+    # ---- v1.3: OBV scored as retention during the pullback (not 20-day slope)
+    obv_method: str = "slope"             # "slope" (v1.1/v1.2) | "retention" (v1.3)
+    obv_gap_range: tuple = (-0.10, 0.40)  # price retrace - OBV retrace: 0 -> full marks
     extra: dict = field(default_factory=dict)
 
     @classmethod
     def v11(cls, **kw):
         base = dict(version="1.1", impulse_veto=False, bear_power=False, value_zone="20atr",
                     stop_method="swing5", channel_t2=False, drop_ha=False)
+        base.update(kw)
+        return cls(**base)
+
+    @classmethod
+    def v13(cls, **kw):
+        """v1.2 + OBV retention scoring (removes overlap with Price-volume)."""
+        base = dict(version="1.3", obv_method="retention")
         base.update(kw)
         return cls(**base)
 
@@ -318,9 +328,48 @@ def sm_vwap(daily):
     return 0.5 * pos + 0.5 * lin(slope, -1.0, 2.0), "daily"
 
 
-def sm_obv(daily):
-    """10% - OBV 20-day trend (normalised) + where OBV sits in its 60-day range."""
-    obv = (np.sign(daily["Close"].diff()).fillna(0) * daily["Volume"]).cumsum()
+def obv_series(daily):
+    return (np.sign(daily["Close"].diff()).fillna(0) * daily["Volume"]).cumsum()
+
+
+def sm_obv_retention(daily, p=P):
+    """10% (v1.3) - How much of the up-leg's OBV gain survives the pullback, vs price.
+    Uses the same swing as the Fib check. Price retrace - OBV retrace: -0.10 -> 0, +0.40 -> full.
+    Bullish divergence (price undercuts the swing low, OBV holds above its level there) = full.
+    No pullback yet = neutral 0.5. Up-leg with no OBV gain = 0 (rally had no volume)."""
+    obv = obv_series(daily)
+    sh, sl, pl, pos = _swing(daily)
+    pre = daily.iloc[max(0, pos - 40):pos + 1]
+    lo_pos = daily.index.get_loc(pre["Low"].idxmin())
+    after = daily.iloc[pos:]
+    pl_pos = daily.index.get_loc(after["Low"].idxmin())
+    o_h, o_l, o_now = obv.iloc[pos], obv.iloc[lo_pos], obv.iloc[-1]
+    avgv = max(float(daily["Volume"].iloc[-20:].mean()), 1.0)
+    d = {"obv_method": "retention"}
+    if pos >= len(daily) - 1 or pl >= sh or sh <= sl:
+        d["obv_note"] = "no pullback"
+        return 0.5, "daily", d
+    if pl < sl and obv.iloc[pl_pos] > o_l:
+        d.update(obv_note="bullish divergence", obv_gap=None)
+        return 1.0, "daily", d
+    gain = o_h - o_l
+    if gain <= 0:
+        d["obv_note"] = "up-leg without OBV gain"
+        return 0.0, "daily", d
+    rp = (sh - daily["Close"].iloc[-1]) / (sh - sl)
+    ro = (o_h - o_now) / max(gain, avgv)
+    gap = rp - ro
+    d.update(price_retrace=round(float(rp), 3), obv_retrace=round(float(ro), 3), obv_gap=round(float(gap), 3))
+    return lin(gap, *p.obv_gap_range), "daily", d
+
+
+def sm_obv(daily, p=P):
+    """10% - v1.1/v1.2: OBV 20-day trend (normalised) + where OBV sits in its 60-day range.
+    v1.3 (p.obv_method == 'retention'): see sm_obv_retention."""
+    if p.obv_method == "retention":
+        f, tier, _ = sm_obv_retention(daily, p)
+        return f, tier
+    obv = obv_series(daily)
     y = obv.iloc[-20:].values
     slope = np.polyfit(np.arange(20), y, 1)[0] / max(daily["Volume"].iloc[-20:].mean(), 1)
     w = obv.iloc[-60:]
@@ -339,7 +388,7 @@ def smart_money(daily, hourly=None, ticks=None, p=P):
         "price_volume": sm_pricevol(daily),
         "block_trades": sm_block(daily, ticks, p),
         "vwap": sm_vwap(daily),
-        "obv": sm_obv(daily),
+        "obv": sm_obv(daily, p),
         "closing_strength": sm_closing(daily),
     }
     w = {"bid_ask": p.w_bidask, "price_volume": p.w_pricevol, "block_trades": p.w_block,
