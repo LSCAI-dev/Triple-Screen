@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-03",
-  "generated": "2026-12-05 03:55",
+  "as_of": "2026-12-04",
+  "generated": "2026-12-06 01:42",
   "source": "Yahoo Finance via yfinance (unadjusted daily OHLC)",
   "demo": false,
   "universe": 30,
@@ -16,12 +16,12 @@
  },
  "results": [
   {
-   "ticker": "J69U.SI",
-   "code": "J69U",
-   "name": "Frasers Centrepoint Trust",
-   "date": "2026-12-03",
-   "close": 2.08,
-   "chg_pct": 0.97,
+   "ticker": "C38U.SI",
+   "code": "C38U",
+   "name": "CapitaLand Integrated Commercial Trust",
+   "date": "2026-12-04",
+   "close": 2.26,
+   "chg_pct": 0.89,
    "status": "Short setup",
    "wave": "Rally",
    "tide": {
@@ -32,100 +32,99 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 2.112,
-   "ema50": 2.12,
-   "rsi": 43.0,
-   "fi2": 67986.0,
-   "atr": 0.038,
-   "macd": -0.0085,
-   "macd_hist": -0.0089,
+   "ema20": 2.289,
+   "ema50": 2.296,
+   "rsi": 45.0,
+   "fi2": 203983.0,
+   "atr": 0.05,
+   "macd": -0.0106,
+   "macd_hist": -0.0116,
    "macd_hist_rising": true,
    "support": [
     {
-     "price": 2.052,
-     "touches": 6,
-     "strength": 6.91
+     "price": 2.212,
+     "touches": 9,
+     "strength": 9.88
     }
    ],
    "resistance": [
     {
-     "price": 2.123,
-     "touches": 3,
-     "strength": 3.94
+     "price": 2.352,
+     "touches": 26,
+     "strength": 26.98
     },
     {
-     "price": 2.245,
-     "touches": 51,
-     "strength": 51.96
+     "price": 2.508,
+     "touches": 5,
+     "strength": 5.68
     },
     {
-     "price": 2.37,
+     "price": 2.57,
      "touches": 1,
-     "strength": 1.4
+     "strength": 1.22
     }
    ],
    "plan": {
     "side": "Short",
-    "order": "Sell stop 2.030, valid 3 sessions; trail it to 1 tick beyond each new day's low if not filled",
-    "entry": 2.03,
-    "stop": 2.1,
-    "t1": 1.89,
-    "t2": 1.82,
-    "risk_per_share": 0.07,
+    "order": "Sell stop 2.210, valid 3 sessions; trail it to 1 tick beyond each new day's low if not filled",
+    "entry": 2.21,
+    "stop": 2.27,
+    "t1": 2.09,
+    "t2": 2.03,
+    "risk_per_share": 0.06,
     "rr1": 2.0,
     "rr2": 3.0,
-    "qty": 14200,
-    "cash_risk": 994.0,
-    "grade": "C",
-    "stop_pct": 3.45
+    "qty": 16600,
+    "cash_risk": 996.0,
+    "grade": "B",
+    "stop_pct": 2.71
    },
    "notes": [],
    "dual": {
-    "symbol": "J69U.SI",
-    "date": "2026-12-03",
-    "close": 2.0799999237060547,
+    "symbol": "C38U.SI",
+    "date": "2026-12-04",
+    "close": 2.259999990463257,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
      "stop_width",
      "weekly_impulse",
      "TS<80",
-     "SM<75",
-     "bid/ask below floor"
+     "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 31.8,
+    "combined": 34.0,
     "sm": {
-     "score": 24.4,
+     "score": 31.8,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 20.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 12.8,
+       "pts": 0.4,
        "max": 25,
        "tier": "daily"
       },
       "block_trades": {
-       "pts": 6.0,
+       "pts": 0.0,
        "max": 15,
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 1.3,
+       "pts": 5.0,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 2.2,
+       "pts": 1.7,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.1,
+       "pts": 4.8,
        "max": 5,
        "tier": "daily"
       }
@@ -134,25 +133,25 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 39.2,
+     "score": 36.2,
      "components": {
       "trend_alignment": {
-       "pts": 1.6,
+       "pts": 2.7,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -0.58,
+       "wk_ema26_slope_pct": -0.29,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 17.0,
+       "pts": 13.0,
        "max": 35,
-       "rsi_min5": 38.2,
-       "rsi_max20": 61.2,
-       "value_zone": "2.107-2.114",
-       "low3_vs_zone_top_atr": -2.17,
-       "fib_retrace": 1.0,
-       "bear_power_atr": -1.47,
+       "rsi_min5": 33.5,
+       "rsi_max20": 70.3,
+       "value_zone": "2.282-2.291",
+       "low3_vs_zone_top_atr": -2.62,
+       "fib_retrace": 1.182,
+       "bear_power_atr": -1.24,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
@@ -166,19 +165,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$15.66M/day"
+      "value": "S$88.35M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.42R to T1"
+      "value": "0.64R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 1.85%"
+      "value": "ATR 2.21%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.12 ATR"
+      "value": "2.8 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -186,29 +185,29 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 2.1,
-     "stop": 1.98,
-     "risk_per_share": 0.12,
-     "stop_in_atr": 3.12,
-     "target1": 2.15,
-     "target2": 2.28,
-     "rr_t1": 0.42,
+     "entry_buy_stop": 2.27,
+     "stop": 2.13,
+     "risk_per_share": 0.14,
+     "stop_in_atr": 2.8,
+     "target1": 2.36,
+     "target2": 2.49,
+     "rr_t1": 0.64,
      "supports": [
-      2.077
+      2.226
      ],
      "resistances": [
-      2.163,
-      2.296,
-      2.37
+      2.372,
+      2.507,
+      2.57
      ],
-     "atr": 0.0384,
+     "atr": 0.05,
      "stop_method": "safezone",
      "channel": {
-      "upper": 2.178,
-      "lower": 2.047,
-      "ema": 2.113,
-      "height": 0.132,
-      "t1_grade_pct": 38.0
+      "upper": 2.373,
+      "lower": 2.206,
+      "ema": 2.29,
+      "height": 0.167,
+      "t1_grade_pct": 53.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -216,8 +215,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 8300,
-     "capital": 17430.0
+     "shares": 7100,
+     "capital": 16117.0
     }
    }
   },
@@ -225,9 +224,9 @@
    "ticker": "H78.SI",
    "code": "H78",
    "name": "Hongkong Land",
-   "date": "2026-12-03",
-   "close": 8.91,
-   "chg_pct": 0.79,
+   "date": "2026-12-04",
+   "close": 8.88,
+   "chg_pct": -0.34,
    "status": "Long watch",
    "wave": "Extended",
    "tide": {
@@ -238,36 +237,36 @@
     "impulse": "green",
     "strong": true
    },
-   "ema20": 8.517,
-   "ema50": 8.375,
-   "rsi": 66.8,
-   "fi2": 245485.0,
-   "atr": 0.22,
-   "macd": 0.132,
-   "macd_hist": 0.0559,
-   "macd_hist_rising": true,
+   "ema20": 8.551,
+   "ema50": 8.395,
+   "rsi": 65.3,
+   "fi2": 56761.0,
+   "atr": 0.216,
+   "macd": 0.144,
+   "macd_hist": 0.0543,
+   "macd_hist_rising": false,
    "support": [
     {
      "price": 8.758,
      "touches": 9,
-     "strength": 9.93
+     "strength": 9.92
     },
     {
      "price": 8.425,
      "touches": 6,
-     "strength": 6.9
+     "strength": 6.89
     },
     {
      "price": 8.15,
      "touches": 5,
-     "strength": 5.96
+     "strength": 5.95
     }
    ],
    "resistance": [
     {
      "price": 9.12,
      "touches": 1,
-     "strength": 1.17
+     "strength": 1.16
     }
    ],
    "plan": null,
@@ -276,20 +275,20 @@
    ],
    "dual": {
     "symbol": "H78.SI",
-    "date": "2026-12-03",
-    "close": 8.90999984741211,
-    "decision": "WATCH",
+    "date": "2026-12-04",
+    "close": 8.880000114440918,
+    "decision": "AVOID",
     "blocked_by": [
      "TS<80"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 84.3,
+    "combined": 68.6,
     "sm": {
-     "score": 97.3,
+     "score": 97.0,
      "components": {
       "bid_ask": {
-       "pts": 35.0,
+       "pts": 34.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -304,17 +303,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 9.5,
+       "pts": 9.8,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 8.4,
+       "pts": 8.9,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 4.4,
+       "pts": 3.8,
        "max": 5,
        "tier": "daily"
       }
@@ -323,39 +322,39 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 71.3,
+     "score": 40.3,
      "components": {
       "trend_alignment": {
-       "pts": 28.1,
+       "pts": 27.9,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": 1.41,
+       "wk_ema26_slope_pct": 1.39,
        "above_ema50": true,
        "ema50_rising": true
       },
       "pullback_quality": {
-       "pts": 26.7,
+       "pts": 12.4,
        "max": 35,
-       "rsi_min5": 53.8,
+       "rsi_min5": 60.3,
        "rsi_max20": 66.8,
-       "value_zone": "8.475-8.592",
-       "low3_vs_zone_top_atr": -0.51,
+       "value_zone": "8.505-8.633",
+       "low3_vs_zone_top_atr": 0.54,
        "fib_retrace": 0.229,
-       "bear_power_atr": 1.08,
-       "bear_power_turn_up": true
+       "bear_power_atr": 0.86,
+       "bear_power_turn_up": false
       },
       "entry_confirmation": {
-       "pts": 16.6,
+       "pts": 0.0,
        "max": 25,
        "close_above_prior_high": false,
-       "d_macd_hist_upticks": 2
+       "d_macd_hist_upticks": 0
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$20.05M/day"
+      "value": "S$19.53M/day"
      },
      "reward_risk": {
       "pass": true,
@@ -363,11 +362,11 @@
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.46%"
+      "value": "ATR 2.43%"
      },
      "stop_width": {
       "pass": true,
-      "value": "1.32 ATR"
+      "value": "1.3 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -375,12 +374,12 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 8.99,
-     "stop": 8.7,
-     "risk_per_share": 0.29,
-     "stop_in_atr": 1.32,
-     "target1": 9.57,
-     "target2": 9.86,
+     "entry_buy_stop": 9.0,
+     "stop": 8.72,
+     "risk_per_share": 0.28,
+     "stop_in_atr": 1.3,
+     "target1": 9.56,
+     "target2": 9.84,
      "rr_t1": 2.0,
      "supports": [
       7.45,
@@ -388,14 +387,14 @@
       8.43
      ],
      "resistances": [],
-     "atr": 0.2196,
+     "atr": 0.2161,
      "stop_method": "safezone",
      "channel": {
-      "upper": 9.011,
-      "lower": 7.991,
-      "ema": 8.501,
-      "height": 1.019,
-      "t1_grade_pct": 56.9
+      "upper": 9.045,
+      "lower": 8.022,
+      "ema": 8.534,
+      "height": 1.023,
+      "t1_grade_pct": 54.7
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -403,8 +402,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 3400,
-     "capital": 30566.0
+     "shares": 3500,
+     "capital": 31500.0
     }
    }
   },
@@ -412,11 +411,11 @@
    "ticker": "J36.SI",
    "code": "J36",
    "name": "Jardine Matheson",
-   "date": "2026-12-03",
-   "close": 62.2,
-   "chg_pct": 1.88,
+   "date": "2026-12-04",
+   "close": 61.56,
+   "chg_pct": -1.03,
    "status": "Long watch",
-   "wave": "Rising",
+   "wave": "Pullback",
    "tide": {
     "tide": "Up",
     "hist_rising": true,
@@ -425,19 +424,19 @@
     "impulse": "green",
     "strong": true
    },
-   "ema20": 60.556,
-   "ema50": 59.75,
-   "rsi": 58.2,
-   "fi2": 214367.0,
-   "atr": 1.733,
-   "macd": 0.7267,
-   "macd_hist": 0.0633,
-   "macd_hist_rising": true,
+   "ema20": 60.651,
+   "ema50": 59.821,
+   "rsi": 55.3,
+   "fi2": -20909.0,
+   "atr": 1.668,
+   "macd": 0.718,
+   "macd_hist": 0.0436,
+   "macd_hist_rising": false,
    "support": [
     {
-     "price": 59.377,
-     "touches": 7,
-     "strength": 7.96
+     "price": 59.354,
+     "touches": 8,
+     "strength": 8.98
     },
     {
      "price": 56.56,
@@ -447,14 +446,14 @@
     {
      "price": 54.5,
      "touches": 1,
-     "strength": 1.88
+     "strength": 1.87
     }
    ],
    "resistance": [
     {
      "price": 63.103,
      "touches": 3,
-     "strength": 3.97
+     "strength": 3.96
     },
     {
      "price": 65.55,
@@ -469,22 +468,23 @@
    ],
    "plan": null,
    "notes": [
-    "Wait for Force Index(2) < 0 or RSI <= 45"
+    "Passed screens 1-2 but T1 (63.100) is only 0.7R away: resistance too close, no trade"
    ],
    "dual": {
     "symbol": "J36.SI",
-    "date": "2026-12-03",
-    "close": 62.20000076293945,
-    "decision": "WATCH",
+    "date": "2026-12-04",
+    "close": 61.560001373291016,
+    "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
-     "TS<80"
+     "TS<80",
+     "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 74.2,
+    "combined": 61.7,
     "sm": {
-     "score": 79.4,
+     "score": 73.7,
      "components": {
       "bid_ask": {
        "pts": 35.0,
@@ -492,7 +492,7 @@
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 19.0,
+       "pts": 13.6,
        "max": 25,
        "tier": "daily"
       },
@@ -502,17 +502,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 8.8,
+       "pts": 8.7,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 6.1,
+       "pts": 6.4,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 3.0,
+       "pts": 2.5,
        "max": 5,
        "tier": "daily"
       }
@@ -521,51 +521,51 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 69.0,
+     "score": 49.7,
      "components": {
       "trend_alignment": {
-       "pts": 21.8,
+       "pts": 21.5,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -0.26,
+       "wk_ema26_slope_pct": -0.34,
        "above_ema50": true,
        "ema50_rising": true
       },
       "pullback_quality": {
-       "pts": 35.0,
+       "pts": 28.3,
        "max": 35,
-       "rsi_min5": 50.5,
+       "rsi_min5": 54.2,
        "rsi_max20": 65.1,
-       "value_zone": "60.268-60.937",
+       "value_zone": "60.364-61.026",
        "low3_vs_zone_top_atr": -0.15,
        "fib_retrace": 0.438,
-       "bear_power_atr": 0.39,
-       "bear_power_turn_up": true
+       "bear_power_atr": 0.22,
+       "bear_power_turn_up": false
       },
       "entry_confirmation": {
-       "pts": 12.2,
+       "pts": 0.0,
        "max": 25,
        "close_above_prior_high": false,
-       "d_macd_hist_upticks": 1
+       "d_macd_hist_upticks": 0
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$23.11M/day"
+      "value": "S$22.36M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "1.06R to T1"
+      "value": "1.44R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.79%"
+      "value": "ATR 2.71%"
      },
      "stop_width": {
       "pass": true,
-      "value": "1.63 ATR"
+      "value": "1.4 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -573,13 +573,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 62.61,
-     "stop": 59.79,
-     "risk_per_share": 2.82,
-     "stop_in_atr": 1.63,
+     "entry_buy_stop": 62.22,
+     "stop": 59.88,
+     "risk_per_share": 2.34,
+     "stop_in_atr": 1.4,
      "target1": 65.59,
      "target2": 67.84,
-     "rr_t1": 1.06,
+     "rr_t1": 1.44,
      "supports": [
       52.85,
       54.5,
@@ -590,14 +590,14 @@
       67.85,
       69.97
      ],
-     "atr": 1.7335,
+     "atr": 1.6675,
      "stop_method": "safezone",
      "channel": {
-      "upper": 63.972,
-      "lower": 56.936,
-      "ema": 60.454,
-      "height": 7.036,
-      "t1_grade_pct": 42.4
+      "upper": 64.074,
+      "lower": 57.027,
+      "ema": 60.55,
+      "height": 7.047,
+      "t1_grade_pct": 47.8
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -605,8 +605,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 300,
-     "capital": 18783.0
+     "shares": 400,
+     "capital": 24888.0
     }
    }
   },
@@ -614,9 +614,9 @@
    "ticker": "5E2.SI",
    "code": "5E2",
    "name": "Seatrium",
-   "date": "2026-12-03",
-   "close": 1.29,
-   "chg_pct": 4.03,
+   "date": "2026-12-04",
+   "close": 1.25,
+   "chg_pct": -3.1,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -627,13 +627,13 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 1.513,
-   "ema50": 1.73,
-   "rsi": 23.7,
-   "fi2": 1362276.0,
-   "atr": 0.078,
-   "macd": -0.1713,
-   "macd_hist": -0.0335,
+   "ema20": 1.488,
+   "ema50": 1.711,
+   "rsi": 22.1,
+   "fi2": -506318.0,
+   "atr": 0.079,
+   "macd": -0.1708,
+   "macd_hist": -0.0264,
    "macd_hist_rising": true,
    "support": [
     {
@@ -651,7 +651,7 @@
     {
      "price": 2.017,
      "touches": 22,
-     "strength": 22.93
+     "strength": 22.92
     },
     {
      "price": 2.236,
@@ -665,10 +665,11 @@
    ],
    "dual": {
     "symbol": "5E2.SI",
-    "date": "2026-12-03",
-    "close": 1.2899999618530273,
+    "date": "2026-12-04",
+    "close": 1.25,
     "decision": "AVOID",
     "blocked_by": [
+     "reward_risk",
      "atr_band",
      "stop_width",
      "weekly_impulse",
@@ -678,9 +679,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 26.8,
+    "combined": 17.9,
     "sm": {
-     "score": 20.5,
+     "score": 16.8,
      "components": {
       "bid_ask": {
        "pts": 14.4,
@@ -698,17 +699,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 3.7,
+       "pts": 1.7,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.6,
+       "pts": 0.3,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 1.8,
+       "pts": 0.3,
        "max": 5,
        "tier": "daily"
       }
@@ -717,13 +718,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 33.0,
+     "score": 19.0,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -7.49,
+       "wk_ema26_slope_pct": -7.63,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -731,17 +732,17 @@
        "pts": 8.0,
        "max": 35,
        "rsi_min5": 12.3,
-       "rsi_max20": 55.0,
-       "value_zone": "1.419-1.574",
-       "low3_vs_zone_top_atr": -4.81,
+       "rsi_max20": 47.4,
+       "value_zone": "1.394-1.550",
+       "low3_vs_zone_top_atr": -4.33,
        "fib_retrace": 3.85,
-       "bear_power_atr": -2.69,
+       "bear_power_atr": -1.84,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -749,19 +750,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$43.12M/day"
+      "value": "S$42.84M/day"
      },
      "reward_risk": {
-      "pass": true,
-      "value": "2.2R to T1"
+      "pass": false,
+      "value": "1.85R to T1"
      },
      "atr_band": {
       "pass": false,
-      "value": "ATR 6.02%"
+      "value": "ATR 6.28%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.22 ATR"
+      "value": "3.44 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -769,27 +770,29 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 1.31,
-     "stop": 1.06,
-     "risk_per_share": 0.25,
-     "stop_in_atr": 3.22,
+     "entry_buy_stop": 1.36,
+     "stop": 1.09,
+     "risk_per_share": 0.27,
+     "stop_in_atr": 3.44,
      "target1": 1.86,
      "target2": 2.0,
-     "rr_t1": 2.2,
-     "supports": [],
+     "rr_t1": 1.85,
+     "supports": [
+      1.2
+     ],
      "resistances": [
       1.87,
       2.016,
       2.209
      ],
-     "atr": 0.0777,
+     "atr": 0.0785,
      "stop_method": "safezone",
      "channel": {
-      "upper": 1.752,
-      "lower": 1.318,
-      "ema": 1.535,
-      "height": 0.434,
-      "t1_grade_pct": 126.7
+      "upper": 1.731,
+      "lower": 1.288,
+      "ema": 1.51,
+      "height": 0.443,
+      "t1_grade_pct": 112.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -797,8 +800,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 4000,
-     "capital": 5240.0
+     "shares": 3700,
+     "capital": 5032.0
     }
    }
   },
@@ -806,9 +809,9 @@
    "ticker": "9CI.SI",
    "code": "9CI",
    "name": "CapitaLand Investment",
-   "date": "2026-12-03",
-   "close": 2.25,
-   "chg_pct": 1.81,
+   "date": "2026-12-04",
+   "close": 2.21,
+   "chg_pct": -1.78,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -819,14 +822,14 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 2.304,
-   "ema50": 2.386,
-   "rsi": 38.8,
-   "fi2": 139378.0,
+   "ema20": 2.295,
+   "ema50": 2.379,
+   "rsi": 34.7,
+   "fi2": -181717.0,
    "atr": 0.052,
-   "macd": -0.0461,
-   "macd_hist": -0.0048,
-   "macd_hist_rising": true,
+   "macd": -0.048,
+   "macd_hist": -0.0054,
+   "macd_hist_rising": false,
    "support": [
     {
      "price": 2.19,
@@ -843,12 +846,12 @@
     {
      "price": 2.457,
      "touches": 6,
-     "strength": 6.93
+     "strength": 6.92
     },
     {
-     "price": 2.627,
-     "touches": 15,
-     "strength": 15.81
+     "price": 2.63,
+     "touches": 14,
+     "strength": 14.8
     }
    ],
    "plan": null,
@@ -857,11 +860,12 @@
    ],
    "dual": {
     "symbol": "9CI.SI",
-    "date": "2026-12-03",
-    "close": 2.25,
+    "date": "2026-12-04",
+    "close": 2.2100000381469727,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
+     "stop_width",
      "weekly_impulse",
      "TS<80",
      "SM<75",
@@ -869,12 +873,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 19.3,
+    "combined": 5.8,
     "sm": {
-     "score": 8.5,
+     "score": 2.0,
      "components": {
       "bid_ask": {
-       "pts": 2.4,
+       "pts": 0.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -889,17 +893,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 3.5,
+       "pts": 0.9,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.1,
+       "pts": 0.0,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.5,
+       "pts": 1.1,
        "max": 5,
        "tier": "daily"
       }
@@ -908,13 +912,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 30.1,
+     "score": 9.5,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -2.64,
+       "wk_ema26_slope_pct": -2.75,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -923,36 +927,36 @@
        "max": 35,
        "rsi_min5": 31.3,
        "rsi_max20": 53.9,
-       "value_zone": "2.280-2.323",
-       "low3_vs_zone_top_atr": -2.56,
+       "value_zone": "2.270-2.314",
+       "low3_vs_zone_top_atr": -2.37,
        "fib_retrace": 1.526,
-       "bear_power_atr": -1.55,
+       "bear_power_atr": -1.34,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 20.6,
+       "pts": 0.0,
        "max": 25,
-       "close_above_prior_high": true,
-       "d_macd_hist_upticks": 1
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 0
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$31.32M/day"
+      "value": "S$29.73M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.5R to T1"
+      "value": "0.36R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.30%"
+      "value": "ATR 2.37%"
      },
      "stop_width": {
-      "pass": true,
-      "value": "2.32 ATR"
+      "pass": false,
+      "value": "2.68 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -960,13 +964,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 2.26,
-     "stop": 2.14,
-     "risk_per_share": 0.12,
-     "stop_in_atr": 2.32,
+     "entry_buy_stop": 2.27,
+     "stop": 2.13,
+     "risk_per_share": 0.14,
+     "stop_in_atr": 2.68,
      "target1": 2.32,
      "target2": 2.4,
-     "rr_t1": 0.5,
+     "rr_t1": 0.36,
      "supports": [
       2.24
      ],
@@ -975,14 +979,14 @@
       2.415,
       2.48
      ],
-     "atr": 0.0517,
+     "atr": 0.0523,
      "stop_method": "safezone",
      "channel": {
-      "upper": 2.436,
-      "lower": 2.184,
-      "ema": 2.31,
-      "height": 0.252,
-      "t1_grade_pct": 23.8
+      "upper": 2.427,
+      "lower": 2.176,
+      "ema": 2.302,
+      "height": 0.251,
+      "t1_grade_pct": 19.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -990,18 +994,18 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 8300,
-     "capital": 18758.0
+     "shares": 7100,
+     "capital": 16117.0
     }
    }
   },
   {
-   "ticker": "AJBU.SI",
-   "code": "AJBU",
-   "name": "Keppel DC REIT",
-   "date": "2026-12-03",
-   "close": 2.04,
-   "chg_pct": 1.49,
+   "ticker": "A17U.SI",
+   "code": "A17U",
+   "name": "CapitaLand Ascendas REIT",
+   "date": "2026-12-04",
+   "close": 2.09,
+   "chg_pct": -0.95,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -1012,19 +1016,212 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 2.089,
-   "ema50": 2.118,
-   "rsi": 38.9,
-   "fi2": 97535.0,
-   "atr": 0.046,
-   "macd": -0.0265,
-   "macd_hist": -0.013,
+   "ema20": 2.143,
+   "ema50": 2.205,
+   "rsi": 39.1,
+   "fi2": -330144.0,
+   "atr": 0.049,
+   "macd": -0.0374,
+   "macd_hist": -0.005,
+   "macd_hist_rising": true,
+   "support": [
+    {
+     "price": 2.04,
+     "touches": 1,
+     "strength": 1.0
+    }
+   ],
+   "resistance": [
+    {
+     "price": 2.15,
+     "touches": 4,
+     "strength": 4.9
+    },
+    {
+     "price": 2.26,
+     "touches": 1,
+     "strength": 1.89
+    },
+    {
+     "price": 2.335,
+     "touches": 4,
+     "strength": 4.92
+    }
+   ],
+   "plan": null,
+   "notes": [
+    "Extended below EMA20: wait for a rally"
+   ],
+   "dual": {
+    "symbol": "A17U.SI",
+    "date": "2026-12-04",
+    "close": 2.0899999141693115,
+    "decision": "AVOID",
+    "blocked_by": [
+     "reward_risk",
+     "stop_width",
+     "weekly_impulse",
+     "TS<80",
+     "SM<75"
+    ],
+    "regime_bearish": true,
+    "version": "1.2",
+    "combined": 35.6,
+    "sm": {
+     "score": 46.8,
+     "components": {
+      "bid_ask": {
+       "pts": 35.0,
+       "max": 35,
+       "tier": "hourly-proxy"
+      },
+      "price_volume": {
+       "pts": 0.0,
+       "max": 25,
+       "tier": "daily"
+      },
+      "block_trades": {
+       "pts": 6.0,
+       "max": 15,
+       "tier": "daily-proxy"
+      },
+      "vwap": {
+       "pts": 1.8,
+       "max": 10,
+       "tier": "daily"
+      },
+      "obv": {
+       "pts": 0.5,
+       "max": 10,
+       "tier": "daily"
+      },
+      "closing_strength": {
+       "pts": 3.5,
+       "max": 5,
+       "tier": "daily"
+      }
+     },
+     "confidence": 0.5,
+     "weight_measured": 1.0
+    },
+    "ts": {
+     "score": 24.3,
+     "components": {
+      "trend_alignment": {
+       "pts": 0.0,
+       "max": 40,
+       "wk_macd_hist_rising": false,
+       "wk_ema26_slope_pct": -2.83,
+       "above_ema50": false,
+       "ema50_rising": false
+      },
+      "pullback_quality": {
+       "pts": 13.3,
+       "max": 35,
+       "rsi_min5": 33.6,
+       "rsi_max20": 65.3,
+       "value_zone": "2.123-2.157",
+       "low3_vs_zone_top_atr": -2.17,
+       "fib_retrace": 1.526,
+       "bear_power_atr": -1.27,
+       "bear_power_turn_up": true
+      },
+      "entry_confirmation": {
+       "pts": 11.0,
+       "max": 25,
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 2
+      }
+     }
+    },
+    "gates": {
+     "liquidity": {
+      "pass": true,
+      "value": "S$156.81M/day"
+     },
+     "reward_risk": {
+      "pass": false,
+      "value": "0.6R to T1"
+     },
+     "atr_band": {
+      "pass": true,
+      "value": "ATR 2.36%"
+     },
+     "stop_width": {
+      "pass": false,
+      "value": "3.04 ATR"
+     },
+     "weekly_impulse": {
+      "pass": false,
+      "value": "weekly red"
+     }
+    },
+    "plan": {
+     "entry_buy_stop": 2.11,
+     "stop": 1.96,
+     "risk_per_share": 0.15,
+     "stop_in_atr": 3.04,
+     "target1": 2.2,
+     "target2": 2.23,
+     "rr_t1": 0.6,
+     "supports": [
+      2.055
+     ],
+     "resistances": [
+      2.21,
+      2.255,
+      2.327
+     ],
+     "atr": 0.0493,
+     "stop_method": "safezone",
+     "channel": {
+      "upper": 2.245,
+      "lower": 2.05,
+      "ema": 2.148,
+      "height": 0.195,
+      "t1_grade_pct": 46.1
+     },
+     "management": [
+      "Order valid 2 sessions; cancel if not filled",
+      "At +1R: move stop to breakeven",
+      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
+      "Time stop: exit if < +0.5R after 7 sessions"
+     ],
+     "shares": 6600,
+     "capital": 13926.0
+    }
+   }
+  },
+  {
+   "ticker": "AJBU.SI",
+   "code": "AJBU",
+   "name": "Keppel DC REIT",
+   "date": "2026-12-04",
+   "close": 2.02,
+   "chg_pct": -0.98,
+   "status": "Short watch",
+   "wave": "Extended",
+   "tide": {
+    "tide": "Down",
+    "hist_rising": false,
+    "ema26_rising": false,
+    "above_ema26": false,
+    "impulse": "red",
+    "strong": true
+   },
+   "ema20": 2.082,
+   "ema50": 2.114,
+   "rsi": 36.1,
+   "fi2": -36095.0,
+   "atr": 0.045,
+   "macd": -0.0285,
+   "macd_hist": -0.012,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 2.01,
      "touches": 1,
-     "strength": 1.88
+     "strength": 1.87
     }
    ],
    "resistance": [
@@ -1050,8 +1247,8 @@
    ],
    "dual": {
     "symbol": "AJBU.SI",
-    "date": "2026-12-03",
-    "close": 2.0399999618530273,
+    "date": "2026-12-04",
+    "close": 2.0199999809265137,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -1063,12 +1260,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 24.6,
+    "combined": 24.5,
     "sm": {
-     "score": 17.5,
+     "score": 26.8,
      "components": {
       "bid_ask": {
-       "pts": 1.7,
+       "pts": 14.1,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1083,17 +1280,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 4.0,
+       "pts": 2.4,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.9,
+       "pts": 0.8,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 3.4,
+       "pts": 2.0,
        "max": 5,
        "tier": "daily"
       }
@@ -1102,13 +1299,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 31.7,
+     "score": 22.1,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -1.15,
+       "wk_ema26_slope_pct": -1.22,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -1117,36 +1314,36 @@
        "max": 35,
        "rsi_min5": 31.5,
        "rsi_max20": 64.6,
-       "value_zone": "2.073-2.096",
-       "low3_vs_zone_top_atr": -3.17,
+       "value_zone": "2.066-2.091",
+       "low3_vs_zone_top_atr": -3.12,
        "fib_retrace": 1.286,
-       "bear_power_atr": -1.58,
+       "bear_power_atr": -1.23,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 20.6,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
-       "d_macd_hist_upticks": 1
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 2
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$21.58M/day"
+      "value": "S$20.35M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "1.06R to T1"
+      "value": "1.27R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.27%"
+      "value": "ATR 2.23%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.67 ATR"
+      "value": "3.33 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -1154,13 +1351,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 2.06,
-     "stop": 1.89,
-     "risk_per_share": 0.17,
-     "stop_in_atr": 3.67,
+     "entry_buy_stop": 2.05,
+     "stop": 1.9,
+     "risk_per_share": 0.15,
+     "stop_in_atr": 3.33,
      "target1": 2.24,
      "target2": 2.4,
-     "rr_t1": 1.06,
+     "rr_t1": 1.27,
      "supports": [
       2.01
      ],
@@ -1168,14 +1365,14 @@
       2.256,
       2.413
      ],
-     "atr": 0.0463,
+     "atr": 0.0451,
      "stop_method": "safezone",
      "channel": {
-      "upper": 2.171,
-      "lower": 2.012,
-      "ema": 2.092,
-      "height": 0.16,
-      "t1_grade_pct": 112.7
+      "upper": 2.165,
+      "lower": 2.006,
+      "ema": 2.085,
+      "height": 0.159,
+      "t1_grade_pct": 119.3
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -1183,8 +1380,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 5800,
-     "capital": 11948.0
+     "shares": 6600,
+     "capital": 13530.0
     }
    }
   },
@@ -1192,9 +1389,9 @@
    "ticker": "BS6.SI",
    "code": "BS6",
    "name": "Yangzijiang Shipbuilding",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "close": 4.27,
-   "chg_pct": 0.71,
+   "chg_pct": 0.0,
    "status": "Short watch",
    "wave": "Rally",
    "tide": {
@@ -1205,19 +1402,19 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 4.378,
-   "ema50": 4.563,
+   "ema20": 4.368,
+   "ema50": 4.552,
    "rsi": 40.7,
-   "fi2": 179109.0,
-   "atr": 0.153,
-   "macd": -0.1437,
-   "macd_hist": 0.0117,
+   "fi2": 59703.0,
+   "atr": 0.152,
+   "macd": -0.135,
+   "macd_hist": 0.0164,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 4.097,
      "touches": 4,
-     "strength": 4.98
+     "strength": 4.97
     },
     {
      "price": 3.88,
@@ -1234,12 +1431,12 @@
     {
      "price": 4.583,
      "touches": 3,
-     "strength": 3.75
+     "strength": 3.74
     },
     {
      "price": 4.873,
      "touches": 3,
-     "strength": 3.93
+     "strength": 3.92
     },
     {
      "price": 5.26,
@@ -1249,27 +1446,28 @@
    ],
    "plan": null,
    "notes": [
-    "Passed screens 1-2 but T1 (4.100) is only 0.5R away: resistance too close, no trade"
+    "Passed screens 1-2 but T1 (4.100) is only 0.6R away: resistance too close, no trade"
    ],
    "dual": {
     "symbol": "BS6.SI",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "close": 4.269999980926514,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
      "weekly_impulse",
      "TS<80",
-     "SM<75"
+     "SM<75",
+     "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 32.3,
+    "combined": 20.8,
     "sm": {
-     "score": 32.7,
+     "score": 14.4,
      "components": {
       "bid_ask": {
-       "pts": 22.3,
+       "pts": 5.2,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1284,7 +1482,7 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 2.6,
+       "pts": 2.5,
        "max": 10,
        "tier": "daily"
       },
@@ -1294,7 +1492,7 @@
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 1.6,
+       "pts": 0.6,
        "max": 5,
        "tier": "daily"
       }
@@ -1303,7 +1501,7 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 31.9,
+     "score": 27.2,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
@@ -1314,18 +1512,18 @@
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 15.3,
+       "pts": 16.2,
        "max": 35,
        "rsi_min5": 36.6,
-       "rsi_max20": 45.8,
-       "value_zone": "4.304-4.438",
-       "low3_vs_zone_top_atr": -1.55,
+       "rsi_max20": 42.8,
+       "value_zone": "4.299-4.425",
+       "low3_vs_zone_top_atr": -1.41,
        "fib_retrace": 2.162,
-       "bear_power_atr": -0.55,
+       "bear_power_atr": -0.58,
        "bear_power_turn_up": false
       },
       "entry_confirmation": {
-       "pts": 16.6,
+       "pts": 11.0,
        "max": 25,
        "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
@@ -1335,19 +1533,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$71.44M/day"
+      "value": "S$71.15M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.57R to T1"
+      "value": "0.62R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 3.59%"
+      "value": "ATR 3.57%"
      },
      "stop_width": {
       "pass": true,
-      "value": "2.28 ATR"
+      "value": "2.1 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -1356,12 +1554,12 @@
     },
     "plan": {
      "entry_buy_stop": 4.36,
-     "stop": 4.01,
-     "risk_per_share": 0.35,
-     "stop_in_atr": 2.28,
+     "stop": 4.04,
+     "risk_per_share": 0.32,
+     "stop_in_atr": 2.1,
      "target1": 4.56,
      "target2": 4.86,
-     "rr_t1": 0.57,
+     "rr_t1": 0.62,
      "supports": [
       3.321,
       3.961
@@ -1371,13 +1569,13 @@
       4.877,
       5.22
      ],
-     "atr": 0.1532,
+     "atr": 0.1523,
      "stop_method": "safezone",
      "channel": {
-      "upper": 4.888,
-      "lower": 3.91,
-      "ema": 4.399,
-      "height": 0.977,
+      "upper": 4.875,
+      "lower": 3.9,
+      "ema": 4.388,
+      "height": 0.975,
       "t1_grade_pct": 20.5
      },
      "management": [
@@ -1386,8 +1584,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 2800,
-     "capital": 12208.0
+     "shares": 3100,
+     "capital": 13516.0
     }
    }
   },
@@ -1395,9 +1593,9 @@
    "ticker": "BUOU.SI",
    "code": "BUOU",
    "name": "Frasers Logistics & Commercial Trust",
-   "date": "2026-12-03",
-   "close": 0.81,
-   "chg_pct": 1.89,
+   "date": "2026-12-04",
+   "close": 0.8,
+   "chg_pct": -1.23,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -1408,13 +1606,13 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 0.841,
-   "ema50": 0.87,
-   "rsi": 34.4,
-   "fi2": 61018.0,
+   "ema20": 0.837,
+   "ema50": 0.867,
+   "rsi": 31.9,
+   "fi2": -44189.0,
    "atr": 0.018,
-   "macd": -0.0231,
-   "macd_hist": -0.0051,
+   "macd": -0.0235,
+   "macd_hist": -0.0044,
    "macd_hist_rising": true,
    "support": [
     {
@@ -1432,12 +1630,12 @@
     {
      "price": 0.886,
      "touches": 6,
-     "strength": 6.91
+     "strength": 6.9
     },
     {
      "price": 0.92,
      "touches": 3,
-     "strength": 3.9
+     "strength": 3.89
     }
    ],
    "plan": null,
@@ -1446,8 +1644,8 @@
    ],
    "dual": {
     "symbol": "BUOU.SI",
-    "date": "2026-12-03",
-    "close": 0.8100000023841858,
+    "date": "2026-12-04",
+    "close": 0.800000011920929,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -1459,9 +1657,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 23.4,
+    "combined": 15.1,
     "sm": {
-     "score": 13.7,
+     "score": 11.2,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -1479,17 +1677,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 3.9,
+       "pts": 1.9,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.2,
+       "pts": 0.0,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.0,
+       "pts": 1.8,
        "max": 5,
        "tier": "daily"
       }
@@ -1498,13 +1696,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 33.0,
+     "score": 19.0,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -2.61,
+       "wk_ema26_slope_pct": -2.69,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -1513,16 +1711,16 @@
        "max": 35,
        "rsi_min5": 26.4,
        "rsi_max20": 68.2,
-       "value_zone": "0.828-0.849",
-       "low3_vs_zone_top_atr": -3.56,
+       "value_zone": "0.824-0.845",
+       "low3_vs_zone_top_atr": -3.26,
        "fib_retrace": 1.938,
-       "bear_power_atr": -2.12,
+       "bear_power_atr": -1.84,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -1530,7 +1728,7 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$12.31M/day"
+      "value": "S$11.84M/day"
      },
      "reward_risk": {
       "pass": false,
@@ -1538,11 +1736,11 @@
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.22%"
+      "value": "ATR 2.31%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.33 ATR"
+      "value": "3.24 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -1553,7 +1751,7 @@
      "entry_buy_stop": 0.82,
      "stop": 0.76,
      "risk_per_share": 0.06,
-     "stop_in_atr": 3.33,
+     "stop_in_atr": 3.24,
      "target1": 0.885,
      "target2": 0.91,
      "rr_t1": 1.08,
@@ -1565,14 +1763,14 @@
       0.915,
       0.935
      ],
-     "atr": 0.018,
+     "atr": 0.0185,
      "stop_method": "safezone",
      "channel": {
-      "upper": 0.885,
-      "lower": 0.802,
-      "ema": 0.844,
+      "upper": 0.882,
+      "lower": 0.798,
+      "ema": 0.84,
       "height": 0.083,
-      "t1_grade_pct": 78.3
+      "t1_grade_pct": 78.0
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -1586,206 +1784,12 @@
    }
   },
   {
-   "ticker": "C38U.SI",
-   "code": "C38U",
-   "name": "CapitaLand Integrated Commercial Trust",
-   "date": "2026-12-03",
-   "close": 2.24,
-   "chg_pct": 1.82,
-   "status": "Short watch",
-   "wave": "Extended",
-   "tide": {
-    "tide": "Down",
-    "hist_rising": false,
-    "ema26_rising": false,
-    "above_ema26": false,
-    "impulse": "red",
-    "strong": true
-   },
-   "ema20": 2.292,
-   "ema50": 2.298,
-   "rsi": 41.4,
-   "fi2": -446457.0,
-   "atr": 0.051,
-   "macd": -0.0094,
-   "macd_hist": -0.0133,
-   "macd_hist_rising": false,
-   "support": [
-    {
-     "price": 2.212,
-     "touches": 9,
-     "strength": 9.88
-    }
-   ],
-   "resistance": [
-    {
-     "price": 2.35,
-     "touches": 26,
-     "strength": 26.96
-    },
-    {
-     "price": 2.508,
-     "touches": 5,
-     "strength": 5.68
-    },
-    {
-     "price": 2.57,
-     "touches": 1,
-     "strength": 1.22
-    }
-   ],
-   "plan": null,
-   "notes": [
-    "Extended below EMA20: wait for a rally"
-   ],
-   "dual": {
-    "symbol": "C38U.SI",
-    "date": "2026-12-03",
-    "close": 2.240000009536743,
-    "decision": "AVOID",
-    "blocked_by": [
-     "reward_risk",
-     "stop_width",
-     "weekly_impulse",
-     "TS<80",
-     "SM<75",
-     "bid/ask below floor"
-    ],
-    "regime_bearish": true,
-    "version": "1.2",
-    "combined": 30.4,
-    "sm": {
-     "score": 31.4,
-     "components": {
-      "bid_ask": {
-       "pts": 10.3,
-       "max": 35,
-       "tier": "hourly-proxy"
-      },
-      "price_volume": {
-       "pts": 4.8,
-       "max": 25,
-       "tier": "daily"
-      },
-      "block_trades": {
-       "pts": 6.0,
-       "max": 15,
-       "tier": "daily-proxy"
-      },
-      "vwap": {
-       "pts": 4.8,
-       "max": 10,
-       "tier": "daily"
-      },
-      "obv": {
-       "pts": 1.4,
-       "max": 10,
-       "tier": "daily"
-      },
-      "closing_strength": {
-       "pts": 4.1,
-       "max": 5,
-       "tier": "daily"
-      }
-     },
-     "confidence": 0.5,
-     "weight_measured": 1.0
-    },
-    "ts": {
-     "score": 29.4,
-     "components": {
-      "trend_alignment": {
-       "pts": 2.4,
-       "max": 40,
-       "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -0.35,
-       "above_ema50": false,
-       "ema50_rising": false
-      },
-      "pullback_quality": {
-       "pts": 13.0,
-       "max": 35,
-       "rsi_min5": 33.5,
-       "rsi_max20": 70.3,
-       "value_zone": "2.286-2.293",
-       "low3_vs_zone_top_atr": -2.63,
-       "fib_retrace": 1.182,
-       "bear_power_atr": -1.69,
-       "bear_power_turn_up": true
-      },
-      "entry_confirmation": {
-       "pts": 14.0,
-       "max": 25,
-       "close_above_prior_high": true,
-       "d_macd_hist_upticks": 0
-      }
-     }
-    },
-    "gates": {
-     "liquidity": {
-      "pass": true,
-      "value": "S$93.92M/day"
-     },
-     "reward_risk": {
-      "pass": false,
-      "value": "0.67R to T1"
-     },
-     "atr_band": {
-      "pass": true,
-      "value": "ATR 2.26%"
-     },
-     "stop_width": {
-      "pass": false,
-      "value": "2.96 ATR"
-     },
-     "weekly_impulse": {
-      "pass": false,
-      "value": "weekly red"
-     }
-    },
-    "plan": {
-     "entry_buy_stop": 2.26,
-     "stop": 2.11,
-     "risk_per_share": 0.15,
-     "stop_in_atr": 2.96,
-     "target1": 2.36,
-     "target2": 2.49,
-     "rr_t1": 0.67,
-     "supports": [
-      2.226
-     ],
-     "resistances": [
-      2.372,
-      2.507,
-      2.57
-     ],
-     "atr": 0.0507,
-     "stop_method": "safezone",
-     "channel": {
-      "upper": 2.376,
-      "lower": 2.209,
-      "ema": 2.293,
-      "height": 0.167,
-      "t1_grade_pct": 59.8
-     },
-     "management": [
-      "Order valid 2 sessions; cancel if not filled",
-      "At +1R: move stop to breakeven",
-      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
-      "Time stop: exit if < +0.5R after 7 sessions"
-     ],
-     "shares": 6600,
-     "capital": 14916.0
-    }
-   }
-  },
-  {
    "ticker": "C6L.SI",
    "code": "C6L",
    "name": "Singapore Airlines",
-   "date": "2026-12-03",
-   "close": 6.45,
-   "chg_pct": 0.94,
+   "date": "2026-12-04",
+   "close": 6.44,
+   "chg_pct": -0.16,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -1796,19 +1800,19 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 6.817,
-   "ema50": 6.826,
-   "rsi": 32.1,
-   "fi2": -785824.0,
-   "atr": 0.155,
-   "macd": -0.0539,
-   "macd_hist": -0.0815,
+   "ema20": 6.781,
+   "ema50": 6.811,
+   "rsi": 31.8,
+   "fi2": -296361.0,
+   "atr": 0.149,
+   "macd": -0.0761,
+   "macd_hist": -0.0829,
    "macd_hist_rising": false,
    "support": [
     {
      "price": 6.288,
      "touches": 5,
-     "strength": 5.44
+     "strength": 5.43
     }
    ],
    "resistance": [
@@ -1820,12 +1824,12 @@
     {
      "price": 6.81,
      "touches": 2,
-     "strength": 2.82
+     "strength": 2.81
     },
     {
      "price": 7.072,
      "touches": 4,
-     "strength": 4.73
+     "strength": 4.72
     }
    ],
    "plan": null,
@@ -1834,8 +1838,8 @@
    ],
    "dual": {
     "symbol": "C6L.SI",
-    "date": "2026-12-03",
-    "close": 6.449999809265137,
+    "date": "2026-12-04",
+    "close": 6.440000057220459,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -1846,9 +1850,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 12.6,
+    "combined": 9.8,
     "sm": {
-     "score": 7.9,
+     "score": 7.8,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -1866,17 +1870,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 1.5,
+       "pts": 1.3,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.4,
+       "pts": 0.1,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 0.0,
+       "pts": 0.3,
        "max": 5,
        "tier": "daily"
       }
@@ -1885,13 +1889,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 17.4,
+     "score": 11.7,
      "components": {
       "trend_alignment": {
-       "pts": 3.6,
+       "pts": 3.5,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -0.05,
+       "wk_ema26_slope_pct": -0.06,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -1900,14 +1904,14 @@
        "max": 35,
        "rsi_min5": 28.2,
        "rsi_max20": 76.0,
-       "value_zone": "6.779-6.822",
-       "low3_vs_zone_top_atr": -2.78,
+       "value_zone": "6.731-6.794",
+       "low3_vs_zone_top_atr": -2.72,
        "fib_retrace": 1.089,
-       "bear_power_atr": -2.5,
+       "bear_power_atr": -2.29,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 5.6,
+       "pts": 0.0,
        "max": 25,
        "close_above_prior_high": false,
        "d_macd_hist_upticks": 0
@@ -1917,19 +1921,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$56.20M/day"
+      "value": "S$56.15M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "1.44R to T1"
+      "value": "0.41R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.41%"
+      "value": "ATR 2.31%"
      },
      "stop_width": {
       "pass": true,
-      "value": "2.32 ATR"
+      "value": "2.29 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -1937,29 +1941,29 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 6.51,
-     "stop": 6.15,
-     "risk_per_share": 0.36,
-     "stop_in_atr": 2.32,
-     "target1": 7.03,
-     "target2": 7.19,
-     "rr_t1": 1.44,
+     "entry_buy_stop": 6.46,
+     "stop": 6.12,
+     "risk_per_share": 0.34,
+     "stop_in_atr": 2.29,
+     "target1": 6.6,
+     "target2": 7.03,
+     "rr_t1": 0.41,
      "supports": [
       6.265
      ],
      "resistances": [
+      6.613,
       7.043,
-      7.225,
-      7.755
+      7.225
      ],
-     "atr": 0.1555,
+     "atr": 0.1486,
      "stop_method": "safezone",
      "channel": {
-      "upper": 7.209,
-      "lower": 6.431,
-      "ema": 6.82,
-      "height": 0.777,
-      "t1_grade_pct": 66.9
+      "upper": 7.177,
+      "lower": 6.396,
+      "ema": 6.787,
+      "height": 0.781,
+      "t1_grade_pct": 17.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -1967,8 +1971,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 2700,
-     "capital": 17577.0
+     "shares": 2900,
+     "capital": 18734.0
     }
    }
   },
@@ -1976,9 +1980,9 @@
    "ticker": "G13.SI",
    "code": "G13",
    "name": "Genting Singapore",
-   "date": "2026-12-03",
-   "close": 0.52,
-   "chg_pct": 0.97,
+   "date": "2026-12-04",
+   "close": 0.515,
+   "chg_pct": -0.96,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -1989,17 +1993,17 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 0.55,
-   "ema50": 0.579,
-   "rsi": 24.5,
-   "fi2": 4295.0,
+   "ema20": 0.547,
+   "ema50": 0.577,
+   "rsi": 23.0,
+   "fi2": -62629.0,
    "atr": 0.013,
    "macd": -0.0225,
-   "macd_hist": -0.003,
+   "macd_hist": -0.0024,
    "macd_hist_rising": true,
    "support": [
     {
-     "price": 0.515,
+     "price": 0.51,
      "touches": 1,
      "strength": 1.0
     }
@@ -2008,7 +2012,7 @@
     {
      "price": 0.582,
      "touches": 2,
-     "strength": 2.9
+     "strength": 2.89
     },
     {
      "price": 0.606,
@@ -2018,7 +2022,7 @@
     {
      "price": 0.623,
      "touches": 20,
-     "strength": 20.93
+     "strength": 20.92
     }
    ],
    "plan": null,
@@ -2027,10 +2031,11 @@
    ],
    "dual": {
     "symbol": "G13.SI",
-    "date": "2026-12-03",
-    "close": 0.5199999809265137,
+    "date": "2026-12-04",
+    "close": 0.5149999856948853,
     "decision": "AVOID",
     "blocked_by": [
+     "stop_width",
      "weekly_impulse",
      "TS<80",
      "SM<75",
@@ -2038,9 +2043,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 15.0,
+    "combined": 9.0,
     "sm": {
-     "score": 5.3,
+     "score": 3.7,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -2058,17 +2063,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 2.1,
+       "pts": 1.7,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.1,
+       "pts": 0.0,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 1.1,
+       "pts": 0.0,
        "max": 5,
        "tier": "daily"
       }
@@ -2077,29 +2082,29 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 24.6,
+     "score": 14.2,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -3.7,
+       "wk_ema26_slope_pct": -3.76,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 8.0,
+       "pts": 3.2,
        "max": 35,
        "rsi_min5": 19.6,
        "rsi_max20": 66.2,
-       "value_zone": "0.538-0.558",
-       "low3_vs_zone_top_atr": -3.41,
-       "fib_retrace": 2.556,
-       "bear_power_atr": -1.79,
-       "bear_power_turn_up": true
+       "value_zone": "0.535-0.555",
+       "low3_vs_zone_top_atr": -3.6,
+       "fib_retrace": 2.667,
+       "bear_power_atr": -1.96,
+       "bear_power_turn_up": false
       },
       "entry_confirmation": {
-       "pts": 16.6,
+       "pts": 11.0,
        "max": 25,
        "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
@@ -2109,19 +2114,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$20.10M/day"
+      "value": "S$19.84M/day"
      },
      "reward_risk": {
       "pass": true,
-      "value": "2.33R to T1"
+      "value": "2.0R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.44%"
+      "value": "ATR 2.43%"
      },
      "stop_width": {
-      "pass": true,
-      "value": "2.36 ATR"
+      "pass": false,
+      "value": "2.8 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -2130,12 +2135,12 @@
     },
     "plan": {
      "entry_buy_stop": 0.525,
-     "stop": 0.495,
-     "risk_per_share": 0.03,
-     "stop_in_atr": 2.36,
+     "stop": 0.49,
+     "risk_per_share": 0.035,
+     "stop_in_atr": 2.8,
      "target1": 0.595,
      "target2": 0.615,
-     "rr_t1": 2.33,
+     "rr_t1": 2.0,
      "supports": [
       0.52
      ],
@@ -2144,14 +2149,14 @@
       0.623,
       0.64
      ],
-     "atr": 0.0127,
+     "atr": 0.0125,
      "stop_method": "safezone",
      "channel": {
-      "upper": 0.594,
-      "lower": 0.512,
-      "ema": 0.553,
-      "height": 0.082,
-      "t1_grade_pct": 85.4
+      "upper": 0.59,
+      "lower": 0.509,
+      "ema": 0.55,
+      "height": 0.081,
+      "t1_grade_pct": 85.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -2159,18 +2164,18 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 33300,
-     "capital": 17482.5
+     "shares": 28500,
+     "capital": 14962.5
     }
    }
   },
   {
-   "ticker": "M44U.SI",
-   "code": "M44U",
-   "name": "Mapletree Logistics Trust",
-   "date": "2026-12-03",
-   "close": 1.02,
-   "chg_pct": 0.99,
+   "ticker": "J69U.SI",
+   "code": "J69U",
+   "name": "Frasers Centrepoint Trust",
+   "date": "2026-12-04",
+   "close": 2.07,
+   "chg_pct": -0.48,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -2181,13 +2186,202 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 1.054,
-   "ema50": 1.082,
-   "rsi": 35.5,
-   "fi2": 14824.0,
-   "atr": 0.028,
-   "macd": -0.0209,
-   "macd_hist": -0.0064,
+   "ema20": 2.108,
+   "ema50": 2.118,
+   "rsi": 41.3,
+   "fi2": -32106.0,
+   "atr": 0.038,
+   "macd": -0.0107,
+   "macd_hist": -0.0088,
+   "macd_hist_rising": true,
+   "support": [
+    {
+     "price": 2.052,
+     "touches": 6,
+     "strength": 6.9
+    }
+   ],
+   "resistance": [
+    {
+     "price": 2.236,
+     "touches": 54,
+     "strength": 54.98
+    },
+    {
+     "price": 2.37,
+     "touches": 1,
+     "strength": 1.39
+    }
+   ],
+   "plan": null,
+   "notes": [
+    "Extended below EMA20: wait for a rally"
+   ],
+   "dual": {
+    "symbol": "J69U.SI",
+    "date": "2026-12-04",
+    "close": 2.069999933242798,
+    "decision": "AVOID",
+    "blocked_by": [
+     "reward_risk",
+     "stop_width",
+     "weekly_impulse",
+     "TS<80",
+     "SM<75",
+     "bid/ask below floor"
+    ],
+    "regime_bearish": true,
+    "version": "1.2",
+    "combined": 20.5,
+    "sm": {
+     "score": 11.7,
+     "components": {
+      "bid_ask": {
+       "pts": 0.0,
+       "max": 35,
+       "tier": "hourly-proxy"
+      },
+      "price_volume": {
+       "pts": 0.0,
+       "max": 25,
+       "tier": "daily"
+      },
+      "block_trades": {
+       "pts": 7.5,
+       "max": 15,
+       "tier": "daily-proxy"
+      },
+      "vwap": {
+       "pts": 0.9,
+       "max": 10,
+       "tier": "daily"
+      },
+      "obv": {
+       "pts": 1.9,
+       "max": 10,
+       "tier": "daily"
+      },
+      "closing_strength": {
+       "pts": 1.4,
+       "max": 5,
+       "tier": "daily"
+      }
+     },
+     "confidence": 0.5,
+     "weight_measured": 1.0
+    },
+    "ts": {
+     "score": 29.4,
+     "components": {
+      "trend_alignment": {
+       "pts": 1.4,
+       "max": 40,
+       "wk_macd_hist_rising": false,
+       "wk_ema26_slope_pct": -0.61,
+       "above_ema50": false,
+       "ema50_rising": false
+      },
+      "pullback_quality": {
+       "pts": 17.0,
+       "max": 35,
+       "rsi_min5": 38.2,
+       "rsi_max20": 61.2,
+       "value_zone": "2.101-2.110",
+       "low3_vs_zone_top_atr": -2.12,
+       "fib_retrace": 1.0,
+       "bear_power_atr": -1.09,
+       "bear_power_turn_up": true
+      },
+      "entry_confirmation": {
+       "pts": 11.0,
+       "max": 25,
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 2
+      }
+     }
+    },
+    "gates": {
+     "liquidity": {
+      "pass": true,
+      "value": "S$14.52M/day"
+     },
+     "reward_risk": {
+      "pass": false,
+      "value": "0.45R to T1"
+     },
+     "atr_band": {
+      "pass": true,
+      "value": "ATR 1.83%"
+     },
+     "stop_width": {
+      "pass": false,
+      "value": "2.91 ATR"
+     },
+     "weekly_impulse": {
+      "pass": false,
+      "value": "weekly red"
+     }
+    },
+    "plan": {
+     "entry_buy_stop": 2.1,
+     "stop": 1.99,
+     "risk_per_share": 0.11,
+     "stop_in_atr": 2.91,
+     "target1": 2.15,
+     "target2": 2.28,
+     "rr_t1": 0.45,
+     "supports": [
+      2.077
+     ],
+     "resistances": [
+      2.163,
+      2.296,
+      2.37
+     ],
+     "atr": 0.0378,
+     "stop_method": "safezone",
+     "channel": {
+      "upper": 2.175,
+      "lower": 2.043,
+      "ema": 2.109,
+      "height": 0.131,
+      "t1_grade_pct": 38.1
+     },
+     "management": [
+      "Order valid 2 sessions; cancel if not filled",
+      "At +1R: move stop to breakeven",
+      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
+      "Time stop: exit if < +0.5R after 7 sessions"
+     ],
+     "shares": 9000,
+     "capital": 18900.0
+    }
+   }
+  },
+  {
+   "ticker": "M44U.SI",
+   "code": "M44U",
+   "name": "Mapletree Logistics Trust",
+   "date": "2026-12-04",
+   "close": 1.01,
+   "chg_pct": -0.98,
+   "status": "Short watch",
+   "wave": "Extended",
+   "tide": {
+    "tide": "Down",
+    "hist_rising": false,
+    "ema26_rising": false,
+    "above_ema26": false,
+    "impulse": "red",
+    "strong": true
+   },
+   "ema20": 1.05,
+   "ema50": 1.079,
+   "rsi": 33.2,
+   "fi2": -50010.0,
+   "atr": 0.027,
+   "macd": -0.0217,
+   "macd_hist": -0.0058,
    "macd_hist_rising": true,
    "support": [
     {
@@ -2205,12 +2399,12 @@
     {
      "price": 1.162,
      "touches": 26,
-     "strength": 26.96
+     "strength": 26.95
     },
     {
      "price": 1.263,
      "touches": 11,
-     "strength": 11.65
+     "strength": 11.64
     }
    ],
    "plan": null,
@@ -2219,8 +2413,8 @@
    ],
    "dual": {
     "symbol": "M44U.SI",
-    "date": "2026-12-03",
-    "close": 1.0199999809265137,
+    "date": "2026-12-04",
+    "close": 1.0099999904632568,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -2232,9 +2426,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 20.5,
+    "combined": 12.0,
     "sm": {
-     "score": 8.0,
+     "score": 5.1,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -2252,7 +2446,7 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 3.5,
+       "pts": 2.2,
        "max": 10,
        "tier": "daily"
       },
@@ -2262,7 +2456,7 @@
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 4.0,
+       "pts": 2.5,
        "max": 5,
        "tier": "daily"
       }
@@ -2271,13 +2465,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 33.0,
+     "score": 19.0,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -2.34,
+       "wk_ema26_slope_pct": -2.41,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -2286,16 +2480,16 @@
        "max": 35,
        "rsi_min5": 26.4,
        "rsi_max20": 60.5,
-       "value_zone": "1.042-1.061",
-       "low3_vs_zone_top_atr": -2.71,
+       "value_zone": "1.038-1.057",
+       "low3_vs_zone_top_atr": -2.45,
        "fib_retrace": 1.937,
-       "bear_power_atr": -1.68,
+       "bear_power_atr": -1.0,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -2303,19 +2497,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$18.74M/day"
+      "value": "S$17.78M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.63R to T1"
+      "value": "0.71R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.75%"
+      "value": "ATR 2.71%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.4 ATR"
+      "value": "3.1 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -2324,13 +2518,14 @@
     },
     "plan": {
      "entry_buy_stop": 1.04,
-     "stop": 0.945,
-     "risk_per_share": 0.095,
-     "stop_in_atr": 3.4,
+     "stop": 0.955,
+     "risk_per_share": 0.085,
+     "stop_in_atr": 3.1,
      "target1": 1.1,
      "target2": 1.22,
-     "rr_t1": 0.63,
+     "rr_t1": 0.71,
      "supports": [
+      0.985,
       1.03
      ],
      "resistances": [
@@ -2338,14 +2533,14 @@
       1.235,
       1.33
      ],
-     "atr": 0.028,
+     "atr": 0.0274,
      "stop_method": "safezone",
      "channel": {
-      "upper": 1.103,
-      "lower": 1.009,
-      "ema": 1.056,
-      "height": 0.094,
-      "t1_grade_pct": 64.0
+      "upper": 1.099,
+      "lower": 1.006,
+      "ema": 1.052,
+      "height": 0.093,
+      "t1_grade_pct": 64.2
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -2353,8 +2548,203 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 10500,
-     "capital": 10920.0
+     "shares": 11700,
+     "capital": 12168.0
+    }
+   }
+  },
+  {
+   "ticker": "N2IU.SI",
+   "code": "N2IU",
+   "name": "Mapletree Pan Asia Commercial Trust",
+   "date": "2026-12-04",
+   "close": 1.1,
+   "chg_pct": -0.9,
+   "status": "Short watch",
+   "wave": "Rally",
+   "tide": {
+    "tide": "Down",
+    "hist_rising": false,
+    "ema26_rising": false,
+    "above_ema26": false,
+    "impulse": "red",
+    "strong": true
+   },
+   "ema20": 1.123,
+   "ema50": 1.156,
+   "rsi": 40.0,
+   "fi2": -11398.0,
+   "atr": 0.029,
+   "macd": -0.018,
+   "macd_hist": -0.0012,
+   "macd_hist_rising": true,
+   "support": [
+    {
+     "price": 1.07,
+     "touches": 1,
+     "strength": 1.0
+    }
+   ],
+   "resistance": [
+    {
+     "price": 1.125,
+     "touches": 4,
+     "strength": 4.91
+    },
+    {
+     "price": 1.186,
+     "touches": 7,
+     "strength": 7.89
+    },
+    {
+     "price": 1.227,
+     "touches": 7,
+     "strength": 7.92
+    }
+   ],
+   "plan": null,
+   "notes": [
+    "Passed screens 1-2 but T1 (1.070) is only 0.2R away: resistance too close, no trade"
+   ],
+   "dual": {
+    "symbol": "N2IU.SI",
+    "date": "2026-12-04",
+    "close": 1.100000023841858,
+    "decision": "AVOID",
+    "blocked_by": [
+     "reward_risk",
+     "stop_width",
+     "weekly_impulse",
+     "TS<80",
+     "SM<75",
+     "bid/ask below floor"
+    ],
+    "regime_bearish": true,
+    "version": "1.2",
+    "combined": 25.3,
+    "sm": {
+     "score": 25.3,
+     "components": {
+      "bid_ask": {
+       "pts": 13.8,
+       "max": 35,
+       "tier": "hourly-proxy"
+      },
+      "price_volume": {
+       "pts": 0.0,
+       "max": 25,
+       "tier": "daily"
+      },
+      "block_trades": {
+       "pts": 7.5,
+       "max": 15,
+       "tier": "daily-proxy"
+      },
+      "vwap": {
+       "pts": 2.0,
+       "max": 10,
+       "tier": "daily"
+      },
+      "obv": {
+       "pts": 0.1,
+       "max": 10,
+       "tier": "daily"
+      },
+      "closing_strength": {
+       "pts": 1.9,
+       "max": 5,
+       "tier": "daily"
+      }
+     },
+     "confidence": 0.5,
+     "weight_measured": 1.0
+    },
+    "ts": {
+     "score": 25.3,
+     "components": {
+      "trend_alignment": {
+       "pts": 0.0,
+       "max": 40,
+       "wk_macd_hist_rising": false,
+       "wk_ema26_slope_pct": -2.66,
+       "above_ema50": false,
+       "ema50_rising": false
+      },
+      "pullback_quality": {
+       "pts": 14.3,
+       "max": 35,
+       "rsi_min5": 35.0,
+       "rsi_max20": 61.4,
+       "value_zone": "1.114-1.130",
+       "low3_vs_zone_top_atr": -2.08,
+       "fib_retrace": 1.5,
+       "bear_power_atr": -0.83,
+       "bear_power_turn_up": true
+      },
+      "entry_confirmation": {
+       "pts": 11.0,
+       "max": 25,
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 2
+      }
+     }
+    },
+    "gates": {
+     "liquidity": {
+      "pass": true,
+      "value": "S$16.03M/day"
+     },
+     "reward_risk": {
+      "pass": false,
+      "value": "0.22R to T1"
+     },
+     "atr_band": {
+      "pass": true,
+      "value": "ATR 2.64%"
+     },
+     "stop_width": {
+      "pass": false,
+      "value": "3.1 ATR"
+     },
+     "weekly_impulse": {
+      "pass": false,
+      "value": "weekly red"
+     }
+    },
+    "plan": {
+     "entry_buy_stop": 1.14,
+     "stop": 1.05,
+     "risk_per_share": 0.09,
+     "stop_in_atr": 3.1,
+     "target1": 1.16,
+     "target2": 1.21,
+     "rr_t1": 0.22,
+     "supports": [
+      1.08,
+      1.13
+     ],
+     "resistances": [
+      1.175,
+      1.225,
+      1.26
+     ],
+     "atr": 0.029,
+     "stop_method": "safezone",
+     "channel": {
+      "upper": 1.176,
+      "lower": 1.076,
+      "ema": 1.126,
+      "height": 0.1,
+      "t1_grade_pct": 20.0
+     },
+     "management": [
+      "Order valid 2 sessions; cancel if not filled",
+      "At +1R: move stop to breakeven",
+      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
+      "Time stop: exit if < +0.5R after 7 sessions"
+     ],
+     "shares": 11100,
+     "capital": 12654.0
     }
    }
   },
@@ -2362,9 +2752,9 @@
    "ticker": "S58.SI",
    "code": "S58",
    "name": "SATS",
-   "date": "2026-12-03",
-   "close": 3.6,
-   "chg_pct": 2.27,
+   "date": "2026-12-04",
+   "close": 3.55,
+   "chg_pct": -1.39,
    "status": "Short watch",
    "wave": "Extended",
    "tide": {
@@ -2375,13 +2765,13 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 3.722,
-   "ema50": 3.792,
-   "rsi": 41.0,
-   "fi2": 136524.0,
-   "atr": 0.121,
-   "macd": -0.0498,
-   "macd_hist": -0.0374,
+   "ema20": 3.706,
+   "ema50": 3.782,
+   "rsi": 38.5,
+   "fi2": -49828.0,
+   "atr": 0.118,
+   "macd": -0.057,
+   "macd_hist": -0.0357,
    "macd_hist_rising": true,
    "support": [
     {
@@ -2392,7 +2782,7 @@
     {
      "price": 3.395,
      "touches": 2,
-     "strength": 2.42
+     "strength": 2.41
     },
     {
      "price": 3.27,
@@ -2423,8 +2813,8 @@
    ],
    "dual": {
     "symbol": "S58.SI",
-    "date": "2026-12-03",
-    "close": 3.5999999046325684,
+    "date": "2026-12-04",
+    "close": 3.549999952316284,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -2435,9 +2825,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 21.6,
+    "combined": 20.2,
     "sm": {
-     "score": 21.8,
+     "score": 15.3,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -2445,7 +2835,7 @@
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 8.1,
+       "pts": 4.7,
        "max": 25,
        "tier": "daily"
       },
@@ -2455,17 +2845,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 4.2,
+       "pts": 2.8,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.7,
+       "pts": 0.6,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.8,
+       "pts": 1.2,
        "max": 5,
        "tier": "daily"
       }
@@ -2474,51 +2864,51 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 21.4,
+     "score": 25.0,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -1.01,
+       "wk_ema26_slope_pct": -1.11,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 9.2,
+       "pts": 14.0,
        "max": 35,
        "rsi_min5": 34.7,
        "rsi_max20": 74.9,
-       "value_zone": "3.693-3.736",
-       "low3_vs_zone_top_atr": -2.11,
+       "value_zone": "3.673-3.722",
+       "low3_vs_zone_top_atr": -2.05,
        "fib_retrace": 1.014,
-       "bear_power_atr": -1.76,
-       "bear_power_turn_up": false
+       "bear_power_atr": -1.12,
+       "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 12.2,
+       "pts": 11.0,
        "max": 25,
        "close_above_prior_high": false,
-       "d_macd_hist_upticks": 1
+       "d_macd_hist_upticks": 2
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$27.68M/day"
+      "value": "S$27.37M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.93R to T1"
+      "value": "1.04R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 3.36%"
+      "value": "ATR 3.33%"
      },
      "stop_width": {
       "pass": true,
-      "value": "2.31 ATR"
+      "value": "2.03 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -2526,30 +2916,31 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 3.62,
-     "stop": 3.34,
-     "risk_per_share": 0.28,
-     "stop_in_atr": 2.31,
+     "entry_buy_stop": 3.63,
+     "stop": 3.39,
+     "risk_per_share": 0.24,
+     "stop_in_atr": 2.03,
      "target1": 3.88,
-     "target2": 4.07,
-     "rr_t1": 0.93,
+     "target2": 4.05,
+     "rr_t1": 1.04,
      "supports": [
       3.223,
-      3.514
+      3.4,
+      3.53
      ],
      "resistances": [
       3.89,
       4.23,
       4.59
      ],
-     "atr": 0.1211,
+     "atr": 0.1181,
      "stop_method": "safezone",
      "channel": {
-      "upper": 4.083,
-      "lower": 3.372,
-      "ema": 3.727,
-      "height": 0.711,
-      "t1_grade_pct": 36.6
+      "upper": 4.066,
+      "lower": 3.358,
+      "ema": 3.712,
+      "height": 0.708,
+      "t1_grade_pct": 35.3
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -2557,208 +2948,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 3500,
-     "capital": 12670.0
-    }
-   }
-  },
-  {
-   "ticker": "U96.SI",
-   "code": "U96",
-   "name": "Sembcorp Industries",
-   "date": "2026-12-03",
-   "close": 5.54,
-   "chg_pct": 1.65,
-   "status": "Short watch",
-   "wave": "Rally",
-   "tide": {
-    "tide": "Down",
-    "hist_rising": false,
-    "ema26_rising": false,
-    "above_ema26": false,
-    "impulse": "red",
-    "strong": true
-   },
-   "ema20": 5.631,
-   "ema50": 5.753,
-   "rsi": 41.4,
-   "fi2": 211964.0,
-   "atr": 0.125,
-   "macd": -0.0912,
-   "macd_hist": -0.007,
-   "macd_hist_rising": true,
-   "support": [
-    {
-     "price": 5.48,
-     "touches": 2,
-     "strength": 2.97
-    },
-    {
-     "price": 5.22,
-     "touches": 1,
-     "strength": 1.64
-    }
-   ],
-   "resistance": [
-    {
-     "price": 5.61,
-     "touches": 3,
-     "strength": 3.93
-    },
-    {
-     "price": 5.851,
-     "touches": 7,
-     "strength": 7.97
-    },
-    {
-     "price": 6.134,
-     "touches": 10,
-     "strength": 10.89
-    }
-   ],
-   "plan": null,
-   "notes": [
-    "Passed screens 1-2 but T1 (5.220) is only 0.8R away: resistance too close, no trade"
-   ],
-   "dual": {
-    "symbol": "U96.SI",
-    "date": "2026-12-03",
-    "close": 5.539999961853027,
-    "decision": "AVOID",
-    "blocked_by": [
-     "reward_risk",
-     "stop_width",
-     "weekly_impulse",
-     "TS<80",
-     "SM<75",
-     "bid/ask below floor"
-    ],
-    "regime_bearish": true,
-    "version": "1.2",
-    "combined": 28.0,
-    "sm": {
-     "score": 29.4,
-     "components": {
-      "bid_ask": {
-       "pts": 15.9,
-       "max": 35,
-       "tier": "hourly-proxy"
-      },
-      "price_volume": {
-       "pts": 0.0,
-       "max": 25,
-       "tier": "daily"
-      },
-      "block_trades": {
-       "pts": 7.5,
-       "max": 15,
-       "tier": "daily-proxy"
-      },
-      "vwap": {
-       "pts": 3.0,
-       "max": 10,
-       "tier": "daily"
-      },
-      "obv": {
-       "pts": 0.2,
-       "max": 10,
-       "tier": "daily"
-      },
-      "closing_strength": {
-       "pts": 2.7,
-       "max": 5,
-       "tier": "daily"
-      }
-     },
-     "confidence": 0.5,
-     "weight_measured": 1.0
-    },
-    "ts": {
-     "score": 26.6,
-     "components": {
-      "trend_alignment": {
-       "pts": 0.0,
-       "max": 40,
-       "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -1.61,
-       "above_ema50": false,
-       "ema50_rising": false
-      },
-      "pullback_quality": {
-       "pts": 6.0,
-       "max": 35,
-       "rsi_min5": 34.2,
-       "rsi_max20": 49.4,
-       "value_zone": "5.582-5.666",
-       "low3_vs_zone_top_atr": -2.29,
-       "fib_retrace": 1.774,
-       "bear_power_atr": -1.62,
-       "bear_power_turn_up": false
-      },
-      "entry_confirmation": {
-       "pts": 20.6,
-       "max": 25,
-       "close_above_prior_high": true,
-       "d_macd_hist_upticks": 1
-      }
-     }
-    },
-    "gates": {
-     "liquidity": {
-      "pass": true,
-      "value": "S$17.28M/day"
-     },
-     "reward_risk": {
-      "pass": false,
-      "value": "0.79R to T1"
-     },
-     "atr_band": {
-      "pass": true,
-      "value": "ATR 2.25%"
-     },
-     "stop_width": {
-      "pass": false,
-      "value": "3.05 ATR"
-     },
-     "weekly_impulse": {
-      "pass": false,
-      "value": "weekly red"
-     }
-    },
-    "plan": {
-     "entry_buy_stop": 5.57,
-     "stop": 5.19,
-     "risk_per_share": 0.38,
-     "stop_in_atr": 3.05,
-     "target1": 5.87,
-     "target2": 5.99,
-     "rr_t1": 0.79,
-     "supports": [
-      5.22,
-      5.48
-     ],
-     "resistances": [
-      5.884,
-      6.16,
-      6.42
-     ],
-     "atr": 0.1248,
-     "stop_method": "safezone",
-     "channel": {
-      "upper": 6.004,
-      "lower": 5.283,
-      "ema": 5.644,
-      "height": 0.72,
-      "t1_grade_pct": 41.7
-     },
-     "management": [
-      "Order valid 2 sessions; cancel if not filled",
-      "At +1R: move stop to breakeven",
-      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
-      "Time stop: exit if < +0.5R after 7 sessions"
-     ],
-     "shares": 2600,
-     "capital": 14482.0
+     "shares": 4100,
+     "capital": 14883.0
     }
    }
   },
@@ -2766,11 +2957,11 @@
    "ticker": "Z74.SI",
    "code": "Z74",
    "name": "Singtel",
-   "date": "2026-12-03",
-   "close": 4.1,
-   "chg_pct": -0.97,
+   "date": "2026-12-04",
+   "close": 4.11,
+   "chg_pct": 0.24,
    "status": "Short watch",
-   "wave": "Rally",
+   "wave": "Falling",
    "tide": {
     "tide": "Down",
     "hist_rising": false,
@@ -2779,31 +2970,31 @@
     "impulse": "red",
     "strong": true
    },
-   "ema20": 4.162,
-   "ema50": 4.202,
-   "rsi": 45.3,
-   "fi2": -1370891.0,
-   "atr": 0.099,
-   "macd": -0.0012,
-   "macd_hist": 0.0028,
+   "ema20": 4.157,
+   "ema50": 4.199,
+   "rsi": 46.0,
+   "fi2": -373322.0,
+   "atr": 0.095,
+   "macd": -0.0055,
+   "macd_hist": -0.0012,
    "macd_hist_rising": false,
    "support": [
     {
      "price": 4.09,
      "touches": 1,
-     "strength": 1.87
+     "strength": 1.86
     },
     {
      "price": 3.985,
      "touches": 2,
-     "strength": 2.96
+     "strength": 2.95
     }
    ],
    "resistance": [
     {
      "price": 4.354,
-     "touches": 21,
-     "strength": 21.95
+     "touches": 22,
+     "strength": 22.98
     },
     {
      "price": 4.59,
@@ -2818,12 +3009,12 @@
    ],
    "plan": null,
    "notes": [
-    "Passed screens 1-2 but T1 (3.990) is only 0.5R away: resistance too close, no trade"
+    "Wait for Force Index(2) > 0 or RSI >= 55"
    ],
    "dual": {
     "symbol": "Z74.SI",
-    "date": "2026-12-03",
-    "close": 4.099999904632568,
+    "date": "2026-12-04",
+    "close": 4.110000133514404,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -2834,9 +3025,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 16.5,
+    "combined": 21.5,
     "sm": {
-     "score": 11.7,
+     "score": 10.8,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -2854,17 +3045,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 2.7,
+       "pts": 2.1,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.0,
+       "pts": 0.1,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 0.7,
+       "pts": 0.1,
        "max": 5,
        "tier": "daily"
       }
@@ -2873,29 +3064,29 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 21.4,
+     "score": 32.2,
      "components": {
       "trend_alignment": {
        "pts": 0.0,
        "max": 40,
        "wk_macd_hist_rising": false,
-       "wk_ema26_slope_pct": -1.12,
+       "wk_ema26_slope_pct": -1.11,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 21.4,
+       "pts": 26.6,
        "max": 35,
        "rsi_min5": 45.3,
        "rsi_max20": 61.3,
-       "value_zone": "4.164-4.166",
-       "low3_vs_zone_top_atr": -0.87,
+       "value_zone": "4.156-4.162",
+       "low3_vs_zone_top_atr": -0.86,
        "fib_retrace": 0.73,
-       "bear_power_atr": -0.85,
-       "bear_power_turn_up": false
+       "bear_power_atr": -0.7,
+       "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 0.0,
+       "pts": 5.6,
        "max": 25,
        "close_above_prior_high": false,
        "d_macd_hist_upticks": 0
@@ -2905,19 +3096,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$169.15M/day"
+      "value": "S$165.09M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "1.29R to T1"
+      "value": "0.58R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.41%"
+      "value": "ATR 2.30%"
      },
      "stop_width": {
       "pass": true,
-      "value": "2.43 ATR"
+      "value": "2.01 ATR"
      },
      "weekly_impulse": {
       "pass": false,
@@ -2925,27 +3116,27 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 4.19,
-     "stop": 3.95,
-     "risk_per_share": 0.24,
-     "stop_in_atr": 2.43,
-     "target1": 4.5,
-     "target2": 4.69,
-     "rr_t1": 1.29,
+     "entry_buy_stop": 4.15,
+     "stop": 3.96,
+     "risk_per_share": 0.19,
+     "stop_in_atr": 2.01,
+     "target1": 4.26,
+     "target2": 4.5,
+     "rr_t1": 0.58,
      "supports": [],
      "resistances": [
+      4.279,
       4.519,
-      4.705,
-      4.95
+      4.705
      ],
-     "atr": 0.0988,
+     "atr": 0.0946,
      "stop_method": "safezone",
      "channel": {
-      "upper": 4.319,
-      "lower": 4.006,
-      "ema": 4.163,
-      "height": 0.313,
-      "t1_grade_pct": 99.1
+      "upper": 4.315,
+      "lower": 4.002,
+      "ema": 4.158,
+      "height": 0.312,
+      "t1_grade_pct": 35.2
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -2953,201 +3144,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 4100,
-     "capital": 17179.0
-    }
-   }
-  },
-  {
-   "ticker": "A17U.SI",
-   "code": "A17U",
-   "name": "CapitaLand Ascendas REIT",
-   "date": "2026-12-03",
-   "close": 2.11,
-   "chg_pct": 1.44,
-   "status": "No trade",
-   "wave": "-",
-   "tide": {
-    "tide": "Mixed",
-    "hist_rising": true,
-    "ema26_rising": false,
-    "above_ema26": false,
-    "impulse": "blue",
-    "strong": false
-   },
-   "ema20": 2.148,
-   "ema50": 2.21,
-   "rsi": 41.6,
-   "fi2": 468431.0,
-   "atr": 0.049,
-   "macd": -0.0374,
-   "macd_hist": -0.0063,
-   "macd_hist_rising": true,
-   "support": [
-    {
-     "price": 2.04,
-     "touches": 1,
-     "strength": 1.0
-    }
-   ],
-   "resistance": [
-    {
-     "price": 2.15,
-     "touches": 4,
-     "strength": 4.91
-    },
-    {
-     "price": 2.26,
-     "touches": 1,
-     "strength": 1.9
-    },
-    {
-     "price": 2.335,
-     "touches": 4,
-     "strength": 4.93
-    }
-   ],
-   "plan": null,
-   "notes": [
-    "Weekly tide is mixed: stand aside"
-   ],
-   "dual": {
-    "symbol": "A17U.SI",
-    "date": "2026-12-03",
-    "close": 2.109999895095825,
-    "decision": "AVOID",
-    "blocked_by": [
-     "reward_risk",
-     "stop_width",
-     "TS<80",
-     "SM<75",
-     "bid/ask below floor"
-    ],
-    "regime_bearish": true,
-    "version": "1.2",
-    "combined": 32.7,
-    "sm": {
-     "score": 18.4,
-     "components": {
-      "bid_ask": {
-       "pts": 5.4,
-       "max": 35,
-       "tier": "hourly-proxy"
-      },
-      "price_volume": {
-       "pts": 0.0,
-       "max": 25,
-       "tier": "daily"
-      },
-      "block_trades": {
-       "pts": 6.0,
-       "max": 15,
-       "tier": "daily-proxy"
-      },
-      "vwap": {
-       "pts": 3.1,
-       "max": 10,
-       "tier": "daily"
-      },
-      "obv": {
-       "pts": 0.6,
-       "max": 10,
-       "tier": "daily"
-      },
-      "closing_strength": {
-       "pts": 3.3,
-       "max": 5,
-       "tier": "daily"
-      }
-     },
-     "confidence": 0.5,
-     "weight_measured": 1.0
-    },
-    "ts": {
-     "score": 47.0,
-     "components": {
-      "trend_alignment": {
-       "pts": 9.0,
-       "max": 40,
-       "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -2.77,
-       "above_ema50": false,
-       "ema50_rising": false
-      },
-      "pullback_quality": {
-       "pts": 13.0,
-       "max": 35,
-       "rsi_min5": 33.6,
-       "rsi_max20": 65.3,
-       "value_zone": "2.128-2.162",
-       "low3_vs_zone_top_atr": -2.48,
-       "fib_retrace": 1.526,
-       "bear_power_atr": -1.38,
-       "bear_power_turn_up": true
-      },
-      "entry_confirmation": {
-       "pts": 25.0,
-       "max": 25,
-       "close_above_prior_high": true,
-       "d_macd_hist_upticks": 2
-      }
-     }
-    },
-    "gates": {
-     "liquidity": {
-      "pass": true,
-      "value": "S$156.56M/day"
-     },
-     "reward_risk": {
-      "pass": false,
-      "value": "0.41R to T1"
-     },
-     "atr_band": {
-      "pass": true,
-      "value": "ATR 2.34%"
-     },
-     "stop_width": {
-      "pass": false,
-      "value": "3.45 ATR"
-     },
-     "weekly_impulse": {
-      "pass": true,
-      "value": "weekly blue"
-     }
-    },
-    "plan": {
-     "entry_buy_stop": 2.13,
-     "stop": 1.96,
-     "risk_per_share": 0.17,
-     "stop_in_atr": 3.45,
-     "target1": 2.2,
-     "target2": 2.24,
-     "rr_t1": 0.41,
-     "supports": [
-      2.07
-     ],
-     "resistances": [
-      2.21,
-      2.255,
-      2.327
-     ],
-     "atr": 0.0493,
-     "stop_method": "safezone",
-     "channel": {
-      "upper": 2.251,
-      "lower": 2.055,
-      "ema": 2.153,
-      "height": 0.196,
-      "t1_grade_pct": 35.8
-     },
-     "management": [
-      "Order valid 2 sessions; cancel if not filled",
-      "At +1R: move stop to breakeven",
-      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
-      "Time stop: exit if < +0.5R after 7 sessions"
-     ],
-     "shares": 5800,
-     "capital": 12354.0
+     "shares": 5200,
+     "capital": 21580.0
     }
    }
   },
@@ -3155,9 +3153,9 @@
    "ticker": "BN4.SI",
    "code": "BN4",
    "name": "Keppel",
-   "date": "2026-12-03",
-   "close": 8.7,
-   "chg_pct": 2.23,
+   "date": "2026-12-04",
+   "close": 8.59,
+   "chg_pct": -1.26,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -3168,19 +3166,19 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 9.025,
-   "ema50": 9.748,
-   "rsi": 35.4,
-   "fi2": 592000.0,
-   "atr": 0.27,
-   "macd": -0.4569,
-   "macd_hist": -0.0055,
+   "ema20": 8.983,
+   "ema50": 9.702,
+   "rsi": 33.4,
+   "fi2": -11661.0,
+   "atr": 0.268,
+   "macd": -0.4359,
+   "macd_hist": 0.0124,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 8.05,
      "touches": 1,
-     "strength": 1.98
+     "strength": 1.97
     }
    ],
    "resistance": [
@@ -3206,22 +3204,23 @@
    ],
    "dual": {
     "symbol": "BN4.SI",
-    "date": "2026-12-03",
-    "close": 8.699999809265137,
+    "date": "2026-12-04",
+    "close": 8.59000015258789,
     "decision": "AVOID",
     "blocked_by": [
+     "reward_risk",
      "stop_width",
      "TS<80",
      "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 43.4,
+    "combined": 35.1,
     "sm": {
-     "score": 44.7,
+     "score": 38.3,
      "components": {
       "bid_ask": {
-       "pts": 35.0,
+       "pts": 32.3,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3236,17 +3235,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 5.0,
+       "pts": 3.6,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.3,
+       "pts": 0.2,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 3.1,
+       "pts": 0.9,
        "max": 5,
        "tier": "daily"
       }
@@ -3255,31 +3254,31 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 42.0,
+     "score": 31.9,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -4.64,
+       "wk_ema26_slope_pct": -4.71,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 8.0,
+       "pts": 11.9,
        "max": 35,
        "rsi_min5": 21.4,
        "rsi_max20": 41.1,
-       "value_zone": "8.786-9.208",
-       "low3_vs_zone_top_atr": -3.41,
+       "value_zone": "8.758-9.162",
+       "low3_vs_zone_top_atr": -2.62,
        "fib_retrace": 5.611,
-       "bear_power_atr": -1.21,
+       "bear_power_atr": -0.63,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -3287,19 +3286,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$50.00M/day"
+      "value": "S$49.21M/day"
      },
      "reward_risk": {
-      "pass": true,
-      "value": "2.01R to T1"
+      "pass": false,
+      "value": "1.89R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 3.10%"
+      "value": "ATR 3.12%"
      },
      "stop_width": {
       "pass": false,
-      "value": "2.93 ATR"
+      "value": "2.98 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -3307,13 +3306,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 8.78,
-     "stop": 7.99,
-     "risk_per_share": 0.79,
-     "stop_in_atr": 2.93,
+     "entry_buy_stop": 8.86,
+     "stop": 8.06,
+     "risk_per_share": 0.8,
+     "stop_in_atr": 2.98,
      "target1": 10.37,
      "target2": 11.07,
-     "rr_t1": 2.01,
+     "rr_t1": 1.89,
      "supports": [
       8.05
      ],
@@ -3322,14 +3321,14 @@
       11.088,
       11.908
      ],
-     "atr": 0.2696,
+     "atr": 0.2682,
      "stop_method": "safezone",
      "channel": {
-      "upper": 9.808,
-      "lower": 8.369,
-      "ema": 9.088,
-      "height": 1.439,
-      "t1_grade_pct": 110.5
+      "upper": 9.761,
+      "lower": 8.329,
+      "ema": 9.045,
+      "height": 1.432,
+      "t1_grade_pct": 105.4
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -3338,7 +3337,7 @@
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
      "shares": 1200,
-     "capital": 10536.0
+     "capital": 10632.0
     }
    }
   },
@@ -3346,9 +3345,9 @@
    "ticker": "C07.SI",
    "code": "C07",
    "name": "Jardine Cycle & Carriage",
-   "date": "2026-12-03",
-   "close": 23.7,
-   "chg_pct": 1.07,
+   "date": "2026-12-04",
+   "close": 23.76,
+   "chg_pct": 0.25,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -3359,19 +3358,19 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 23.799,
-   "ema50": 24.478,
-   "rsi": 47.2,
-   "fi2": 14201.0,
-   "atr": 0.686,
-   "macd": -0.1963,
-   "macd_hist": 0.0115,
+   "ema20": 23.796,
+   "ema50": 24.449,
+   "rsi": 48.0,
+   "fi2": 9601.0,
+   "atr": 0.661,
+   "macd": -0.1773,
+   "macd_hist": 0.0244,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 22.879,
      "touches": 2,
-     "strength": 2.98
+     "strength": 2.97
     },
     {
      "price": 22.21,
@@ -3393,7 +3392,7 @@
     {
      "price": 27.935,
      "touches": 4,
-     "strength": 4.76
+     "strength": 4.75
     }
    ],
    "plan": null,
@@ -3402,8 +3401,8 @@
    ],
    "dual": {
     "symbol": "C07.SI",
-    "date": "2026-12-03",
-    "close": 23.700000762939453,
+    "date": "2026-12-04",
+    "close": 23.760000228881836,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -3413,9 +3412,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 33.8,
+    "combined": 34.1,
     "sm": {
-     "score": 25.2,
+     "score": 21.9,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -3423,7 +3422,7 @@
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 9.9,
+       "pts": 7.2,
        "max": 25,
        "tier": "daily"
       },
@@ -3433,17 +3432,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 5.1,
+       "pts": 5.2,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.6,
+       "pts": 0.7,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.1,
+       "pts": 1.3,
        "max": 5,
        "tier": "daily"
       }
@@ -3452,51 +3451,51 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 42.3,
+     "score": 46.3,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -3.15,
+       "wk_ema26_slope_pct": -3.13,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 21.1,
+       "pts": 20.7,
        "max": 35,
        "rsi_min5": 43.9,
        "rsi_max20": 54.3,
-       "value_zone": "23.715-23.901",
-       "low3_vs_zone_top_atr": -1.08,
+       "value_zone": "23.722-23.890",
+       "low3_vs_zone_top_atr": -1.1,
        "fib_retrace": 0.75,
-       "bear_power_atr": -0.61,
+       "bear_power_atr": -0.14,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 12.2,
+       "pts": 16.6,
        "max": 25,
        "close_above_prior_high": false,
-       "d_macd_hist_upticks": 1
+       "d_macd_hist_upticks": 2
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$5.33M/day"
+      "value": "S$5.09M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.66R to T1"
+      "value": "0.81R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.89%"
+      "value": "ATR 2.78%"
      },
      "stop_width": {
       "pass": true,
-      "value": "2.11 ATR"
+      "value": "1.75 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -3504,13 +3503,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 23.96,
-     "stop": 22.51,
-     "risk_per_share": 1.45,
-     "stop_in_atr": 2.11,
+     "entry_buy_stop": 23.98,
+     "stop": 22.82,
+     "risk_per_share": 1.16,
+     "stop_in_atr": 1.75,
      "target1": 24.92,
      "target2": 25.73,
-     "rr_t1": 0.66,
+     "rr_t1": 0.81,
      "supports": [
       22.21,
       22.919
@@ -3520,14 +3519,14 @@
       26.49,
       27.847
      ],
-     "atr": 0.686,
+     "atr": 0.6612,
      "stop_method": "safezone",
      "channel": {
-      "upper": 25.748,
-      "lower": 21.911,
-      "ema": 23.83,
-      "height": 3.837,
-      "t1_grade_pct": 25.0
+      "upper": 25.742,
+      "lower": 21.906,
+      "ema": 23.824,
+      "height": 3.836,
+      "t1_grade_pct": 24.5
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -3535,8 +3534,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 600,
-     "capital": 14376.0
+     "shares": 800,
+     "capital": 19184.0
     }
    }
   },
@@ -3544,9 +3543,9 @@
    "ticker": "C09.SI",
    "code": "C09",
    "name": "City Developments",
-   "date": "2026-12-03",
-   "close": 6.36,
-   "chg_pct": 2.58,
+   "date": "2026-12-04",
+   "close": 6.31,
+   "chg_pct": -0.79,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -3557,19 +3556,19 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 6.52,
-   "ema50": 6.952,
-   "rsi": 38.0,
-   "fi2": 124055.0,
-   "atr": 0.168,
-   "macd": -0.2585,
-   "macd_hist": 0.002,
+   "ema20": 6.5,
+   "ema50": 6.927,
+   "rsi": 36.5,
+   "fi2": 13525.0,
+   "atr": 0.161,
+   "macd": -0.2438,
+   "macd_hist": 0.0133,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 6.05,
      "touches": 1,
-     "strength": 1.98
+     "strength": 1.97
     }
    ],
    "resistance": [
@@ -3595,23 +3594,21 @@
    ],
    "dual": {
     "symbol": "C09.SI",
-    "date": "2026-12-03",
-    "close": 6.360000133514404,
+    "date": "2026-12-04",
+    "close": 6.309999942779541,
     "decision": "AVOID",
     "blocked_by": [
-     "reward_risk",
-     "stop_width",
      "TS<80",
      "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 36.9,
+    "combined": 27.8,
     "sm": {
-     "score": 30.8,
+     "score": 26.5,
      "components": {
       "bid_ask": {
-       "pts": 23.8,
+       "pts": 22.1,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3626,7 +3623,7 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 4.3,
+       "pts": 3.2,
        "max": 10,
        "tier": "daily"
       },
@@ -3636,7 +3633,7 @@
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.5,
+       "pts": 1.2,
        "max": 5,
        "tier": "daily"
       }
@@ -3645,13 +3642,13 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 43.0,
+     "score": 29.0,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -4.76,
+       "wk_ema26_slope_pct": -4.81,
        "above_ema50": false,
        "ema50_rising": false
       },
@@ -3660,16 +3657,16 @@
        "max": 35,
        "rsi_min5": 26.7,
        "rsi_max20": 57.8,
-       "value_zone": "6.386-6.625",
-       "low3_vs_zone_top_atr": -2.82,
+       "value_zone": "6.375-6.601",
+       "low3_vs_zone_top_atr": -2.8,
        "fib_retrace": 2.5,
-       "bear_power_atr": -1.1,
+       "bear_power_atr": -0.46,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -3677,19 +3674,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$13.44M/day"
+      "value": "S$13.06M/day"
      },
      "reward_risk": {
-      "pass": false,
-      "value": "1.8R to T1"
+      "pass": true,
+      "value": "2.3R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.64%"
+      "value": "ATR 2.55%"
      },
      "stop_width": {
-      "pass": false,
-      "value": "2.74 ATR"
+      "pass": true,
+      "value": "2.3 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -3697,13 +3694,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 6.4,
-     "stop": 5.94,
-     "risk_per_share": 0.46,
-     "stop_in_atr": 2.74,
+     "entry_buy_stop": 6.38,
+     "stop": 6.01,
+     "risk_per_share": 0.37,
+     "stop_in_atr": 2.3,
      "target1": 7.23,
      "target2": 7.54,
-     "rr_t1": 1.8,
+     "rr_t1": 2.3,
      "supports": [
       6.05
      ],
@@ -3712,14 +3709,14 @@
       7.55,
       7.968
      ],
-     "atr": 0.1681,
+     "atr": 0.1611,
      "stop_method": "safezone",
      "channel": {
-      "upper": 7.141,
-      "lower": 5.971,
-      "ema": 6.556,
-      "height": 1.17,
-      "t1_grade_pct": 71.0
+      "upper": 7.118,
+      "lower": 5.952,
+      "ema": 6.535,
+      "height": 1.166,
+      "t1_grade_pct": 72.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -3727,8 +3724,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 2100,
-     "capital": 13440.0
+     "shares": 2700,
+     "capital": 17226.0
     }
    }
   },
@@ -3736,9 +3733,9 @@
    "ticker": "D05.SI",
    "code": "D05",
    "name": "DBS Group",
-   "date": "2026-12-03",
-   "close": 66.65,
-   "chg_pct": 0.15,
+   "date": "2026-12-04",
+   "close": 66.7,
+   "chg_pct": 0.08,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -3749,13 +3746,13 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 68.101,
-   "ema50": 70.819,
-   "rsi": 31.7,
-   "fi2": 729947.0,
-   "atr": 1.107,
-   "macd": -1.8169,
-   "macd_hist": 0.1264,
+   "ema20": 67.968,
+   "ema50": 70.658,
+   "rsi": 32.3,
+   "fi2": 361438.0,
+   "atr": 1.071,
+   "macd": -1.7096,
+   "macd_hist": 0.187,
    "macd_hist_rising": true,
    "support": [
     {
@@ -3769,9 +3766,9 @@
      "strength": 1.51
     },
     {
-     "price": 58.105,
-     "touches": 13,
-     "strength": 13.43
+     "price": 59.412,
+     "touches": 4,
+     "strength": 4.4
     }
    ],
    "resistance": [
@@ -3797,8 +3794,8 @@
    ],
    "dual": {
     "symbol": "D05.SI",
-    "date": "2026-12-03",
-    "close": 66.6500015258789,
+    "date": "2026-12-04",
+    "close": 66.69999694824219,
     "decision": "AVOID",
     "blocked_by": [
      "TS<80",
@@ -3806,17 +3803,17 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 40.4,
+    "combined": 50.1,
     "sm": {
-     "score": 47.4,
+     "score": 61.7,
      "components": {
       "bid_ask": {
-       "pts": 19.1,
+       "pts": 28.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 13.2,
+       "pts": 18.7,
        "max": 25,
        "tier": "daily"
       },
@@ -3826,17 +3823,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 2.3,
+       "pts": 2.4,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 3.3,
+       "pts": 4.0,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.0,
+       "pts": 0.6,
        "max": 5,
        "tier": "daily"
       }
@@ -3845,7 +3842,7 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 33.4,
+     "score": 38.5,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
@@ -3856,15 +3853,15 @@
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 7.8,
+       "pts": 12.9,
        "max": 35,
-       "rsi_min5": 26.7,
+       "rsi_min5": 27.2,
        "rsi_max20": 34.6,
-       "value_zone": "67.167-68.858",
-       "low3_vs_zone_top_atr": -2.56,
+       "value_zone": "67.100-68.698",
+       "low3_vs_zone_top_atr": -2.5,
        "fib_retrace": 2.5,
-       "bear_power_atr": -1.04,
-       "bear_power_turn_up": false
+       "bear_power_atr": -0.56,
+       "bear_power_turn_up": true
       },
       "entry_confirmation": {
        "pts": 16.6,
@@ -3877,19 +3874,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$460.86M/day"
+      "value": "S$446.25M/day"
      },
      "reward_risk": {
       "pass": true,
-      "value": "2.3R to T1"
+      "value": "2.45R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 1.66%"
+      "value": "ATR 1.61%"
      },
      "stop_width": {
       "pass": true,
-      "value": "1.86 ATR"
+      "value": "1.71 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -3897,13 +3894,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 66.86,
-     "stop": 64.8,
-     "risk_per_share": 2.06,
-     "stop_in_atr": 1.86,
+     "entry_buy_stop": 67.11,
+     "stop": 65.28,
+     "risk_per_share": 1.83,
+     "stop_in_atr": 1.71,
      "target1": 71.59,
-     "target2": 72.58,
-     "rr_t1": 2.3,
+     "target2": 72.4,
+     "rr_t1": 2.45,
      "supports": [
       57.212,
       61.6,
@@ -3914,14 +3911,14 @@
       73.55,
       75.035
      ],
-     "atr": 1.1072,
+     "atr": 1.071,
      "stop_method": "safezone",
      "channel": {
-      "upper": 72.593,
-      "lower": 64.133,
-      "ema": 68.363,
-      "height": 8.461,
-      "t1_grade_pct": 55.9
+      "upper": 72.419,
+      "lower": 64.017,
+      "ema": 68.218,
+      "height": 8.402,
+      "t1_grade_pct": 53.3
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -3929,8 +3926,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 400,
-     "capital": 26744.0
+     "shares": 500,
+     "capital": 33555.0
     }
    }
   },
@@ -3938,7 +3935,7 @@
    "ticker": "F34.SI",
    "code": "F34",
    "name": "Wilmar International",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "close": 2.77,
    "chg_pct": 0.0,
    "status": "No trade",
@@ -3951,17 +3948,17 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 2.916,
-   "ema50": 3.147,
+   "ema20": 2.902,
+   "ema50": 3.132,
    "rsi": 24.7,
-   "fi2": -250553.0,
-   "atr": 0.071,
-   "macd": -0.1157,
-   "macd_hist": 0.0099,
+   "fi2": -83518.0,
+   "atr": 0.07,
+   "macd": -0.1136,
+   "macd_hist": 0.0096,
    "macd_hist_rising": false,
    "support": [
     {
-     "price": 2.74,
+     "price": 2.73,
      "touches": 1,
      "strength": 1.0
     }
@@ -3973,9 +3970,9 @@
      "strength": 1.92
     },
     {
-     "price": 3.024,
-     "touches": 5,
-     "strength": 5.08
+     "price": 3.025,
+     "touches": 4,
+     "strength": 4.08
     },
     {
      "price": 3.13,
@@ -3989,24 +3986,23 @@
    ],
    "dual": {
     "symbol": "F34.SI",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "close": 2.7699999809265137,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
-     "stop_width",
      "TS<80",
      "SM<75",
      "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 12.2,
+    "combined": 14.4,
     "sm": {
-     "score": 7.5,
+     "score": 11.9,
      "components": {
       "bid_ask": {
-       "pts": 4.9,
+       "pts": 8.9,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4021,7 +4017,7 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 1.2,
+       "pts": 2.0,
        "max": 10,
        "tier": "daily"
       },
@@ -4031,7 +4027,7 @@
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 1.3,
+       "pts": 1.0,
        "max": 5,
        "tier": "daily"
       }
@@ -4055,10 +4051,10 @@
        "max": 35,
        "rsi_min5": 24.7,
        "rsi_max20": 31.1,
-       "value_zone": "2.859-2.967",
-       "low3_vs_zone_top_atr": -3.21,
-       "fib_retrace": 2.417,
-       "bear_power_atr": -1.68,
+       "value_zone": "2.846-2.953",
+       "low3_vs_zone_top_atr": -3.18,
+       "fib_retrace": 2.5,
+       "bear_power_atr": -1.66,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
@@ -4072,19 +4068,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$28.63M/day"
+      "value": "S$27.93M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.86R to T1"
+      "value": "0.65R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.55%"
+      "value": "ATR 2.53%"
      },
      "stop_width": {
-      "pass": false,
-      "value": "2.97 ATR"
+      "pass": true,
+      "value": "2.43 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -4092,29 +4088,29 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 2.84,
+     "entry_buy_stop": 2.8,
      "stop": 2.63,
-     "risk_per_share": 0.21,
-     "stop_in_atr": 2.97,
-     "target1": 3.02,
-     "target2": 3.11,
-     "rr_t1": 0.86,
+     "risk_per_share": 0.17,
+     "stop_in_atr": 2.43,
+     "target1": 2.91,
+     "target2": 3.02,
+     "rr_t1": 0.65,
      "supports": [
       2.76
      ],
      "resistances": [
+      2.92,
       3.03,
-      3.12,
-      3.21
+      3.12
      ],
-     "atr": 0.0707,
+     "atr": 0.07,
      "stop_method": "safezone",
      "channel": {
-      "upper": 3.162,
-      "lower": 2.704,
-      "ema": 2.933,
-      "height": 0.458,
-      "t1_grade_pct": 39.3
+      "upper": 3.147,
+      "lower": 2.691,
+      "ema": 2.919,
+      "height": 0.456,
+      "t1_grade_pct": 24.1
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -4122,8 +4118,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 4700,
-     "capital": 13348.0
+     "shares": 5800,
+     "capital": 16240.0
     }
    }
   },
@@ -4131,9 +4127,9 @@
    "ticker": "ME8U.SI",
    "code": "ME8U",
    "name": "Mapletree Industrial Trust",
-   "date": "2026-12-03",
-   "close": 1.66,
-   "chg_pct": 1.84,
+   "date": "2026-12-04",
+   "close": 1.64,
+   "chg_pct": -1.2,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -4144,22 +4140,27 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 1.679,
-   "ema50": 1.745,
-   "rsi": 42.2,
-   "fi2": 145590.0,
-   "atr": 0.038,
-   "macd": -0.0361,
-   "macd_hist": 0.0015,
+   "ema20": 1.675,
+   "ema50": 1.741,
+   "rsi": 38.9,
+   "fi2": -45951.0,
+   "atr": 0.039,
+   "macd": -0.0349,
+   "macd_hist": 0.0022,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 1.61,
      "touches": 2,
-     "strength": 2.98
+     "strength": 2.97
     }
    ],
    "resistance": [
+    {
+     "price": 1.67,
+     "touches": 1,
+     "strength": 1.98
+    },
     {
      "price": 1.723,
      "touches": 4,
@@ -4168,12 +4169,7 @@
     {
      "price": 1.79,
      "touches": 1,
-     "strength": 1.93
-    },
-    {
-     "price": 1.82,
-     "touches": 2,
-     "strength": 2.9
+     "strength": 1.92
     }
    ],
    "plan": null,
@@ -4182,8 +4178,8 @@
    ],
    "dual": {
     "symbol": "ME8U.SI",
-    "date": "2026-12-03",
-    "close": 1.659999966621399,
+    "date": "2026-12-04",
+    "close": 1.6399999856948853,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -4194,12 +4190,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 26.9,
+    "combined": 24.8,
     "sm": {
-     "score": 8.4,
+     "score": 17.3,
      "components": {
       "bid_ask": {
-       "pts": 2.1,
+       "pts": 13.1,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4214,17 +4210,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 3.6,
+       "pts": 1.8,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.3,
+       "pts": 0.2,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.4,
+       "pts": 2.2,
        "max": 5,
        "tier": "daily"
       }
@@ -4233,31 +4229,31 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 45.4,
+     "score": 32.4,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -3.02,
+       "wk_ema26_slope_pct": -3.1,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 11.4,
+       "pts": 12.4,
        "max": 35,
        "rsi_min5": 31.7,
        "rsi_max20": 45.5,
-       "value_zone": "1.661-1.694",
-       "low3_vs_zone_top_atr": -2.2,
+       "value_zone": "1.658-1.690",
+       "low3_vs_zone_top_atr": -2.05,
        "fib_retrace": 2.25,
-       "bear_power_atr": -1.32,
+       "bear_power_atr": -0.96,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -4265,19 +4261,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$17.82M/day"
+      "value": "S$17.15M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.38R to T1"
+      "value": "0.42R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.30%"
+      "value": "ATR 2.38%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.41 ATR"
+      "value": "3.08 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -4286,12 +4282,12 @@
     },
     "plan": {
      "entry_buy_stop": 1.68,
-     "stop": 1.55,
-     "risk_per_share": 0.13,
-     "stop_in_atr": 3.41,
+     "stop": 1.56,
+     "risk_per_share": 0.12,
+     "stop_in_atr": 3.08,
      "target1": 1.73,
      "target2": 1.75,
-     "rr_t1": 0.38,
+     "rr_t1": 0.42,
      "supports": [
       1.61
      ],
@@ -4300,14 +4296,14 @@
       1.79,
       1.82
      ],
-     "atr": 0.0381,
+     "atr": 0.039,
      "stop_method": "safezone",
      "channel": {
-      "upper": 1.766,
-      "lower": 1.602,
-      "ema": 1.684,
+      "upper": 1.762,
+      "lower": 1.598,
+      "ema": 1.68,
       "height": 0.164,
-      "t1_grade_pct": 30.5
+      "t1_grade_pct": 30.6
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -4315,201 +4311,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 7600,
-     "capital": 12768.0
-    }
-   }
-  },
-  {
-   "ticker": "N2IU.SI",
-   "code": "N2IU",
-   "name": "Mapletree Pan Asia Commercial Trust",
-   "date": "2026-12-03",
-   "close": 1.11,
-   "chg_pct": 1.83,
-   "status": "No trade",
-   "wave": "-",
-   "tide": {
-    "tide": "Mixed",
-    "hist_rising": true,
-    "ema26_rising": false,
-    "above_ema26": false,
-    "impulse": "blue",
-    "strong": false
-   },
-   "ema20": 1.126,
-   "ema50": 1.158,
-   "rsi": 42.5,
-   "fi2": 119430.0,
-   "atr": 0.029,
-   "macd": -0.0182,
-   "macd_hist": -0.0016,
-   "macd_hist_rising": true,
-   "support": [
-    {
-     "price": 1.07,
-     "touches": 1,
-     "strength": 1.0
-    }
-   ],
-   "resistance": [
-    {
-     "price": 1.125,
-     "touches": 4,
-     "strength": 4.91
-    },
-    {
-     "price": 1.186,
-     "touches": 7,
-     "strength": 7.9
-    },
-    {
-     "price": 1.227,
-     "touches": 7,
-     "strength": 7.93
-    }
-   ],
-   "plan": null,
-   "notes": [
-    "Weekly tide is mixed: stand aside"
-   ],
-   "dual": {
-    "symbol": "N2IU.SI",
-    "date": "2026-12-03",
-    "close": 1.1100000143051147,
-    "decision": "AVOID",
-    "blocked_by": [
-     "reward_risk",
-     "stop_width",
-     "TS<80",
-     "SM<75"
-    ],
-    "regime_bearish": true,
-    "version": "1.2",
-    "combined": 39.6,
-    "sm": {
-     "score": 35.4,
-     "components": {
-      "bid_ask": {
-       "pts": 21.1,
-       "max": 35,
-       "tier": "hourly-proxy"
-      },
-      "price_volume": {
-       "pts": 0.0,
-       "max": 25,
-       "tier": "daily"
-      },
-      "block_trades": {
-       "pts": 7.5,
-       "max": 15,
-       "tier": "daily-proxy"
-      },
-      "vwap": {
-       "pts": 3.3,
-       "max": 10,
-       "tier": "daily"
-      },
-      "obv": {
-       "pts": 0.3,
-       "max": 10,
-       "tier": "daily"
-      },
-      "closing_strength": {
-       "pts": 3.3,
-       "max": 5,
-       "tier": "daily"
-      }
-     },
-     "confidence": 0.5,
-     "weight_measured": 1.0
-    },
-    "ts": {
-     "score": 43.9,
-     "components": {
-      "trend_alignment": {
-       "pts": 9.0,
-       "max": 40,
-       "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -2.6,
-       "above_ema50": false,
-       "ema50_rising": false
-      },
-      "pullback_quality": {
-       "pts": 14.3,
-       "max": 35,
-       "rsi_min5": 35.0,
-       "rsi_max20": 61.4,
-       "value_zone": "1.116-1.133",
-       "low3_vs_zone_top_atr": -2.17,
-       "fib_retrace": 1.5,
-       "bear_power_atr": -0.91,
-       "bear_power_turn_up": true
-      },
-      "entry_confirmation": {
-       "pts": 20.6,
-       "max": 25,
-       "close_above_prior_high": true,
-       "d_macd_hist_upticks": 1
-      }
-     }
-    },
-    "gates": {
-     "liquidity": {
-      "pass": true,
-      "value": "S$17.28M/day"
-     },
-     "reward_risk": {
-      "pass": false,
-      "value": "0.22R to T1"
-     },
-     "atr_band": {
-      "pass": true,
-      "value": "ATR 2.60%"
-     },
-     "stop_width": {
-      "pass": false,
-      "value": "3.11 ATR"
-     },
-     "weekly_impulse": {
-      "pass": true,
-      "value": "weekly blue"
-     }
-    },
-    "plan": {
-     "entry_buy_stop": 1.14,
-     "stop": 1.05,
-     "risk_per_share": 0.09,
-     "stop_in_atr": 3.11,
-     "target1": 1.16,
-     "target2": 1.21,
-     "rr_t1": 0.22,
-     "supports": [
-      1.08,
-      1.13
-     ],
-     "resistances": [
-      1.175,
-      1.225,
-      1.26
-     ],
-     "atr": 0.0289,
-     "stop_method": "safezone",
-     "channel": {
-      "upper": 1.178,
-      "lower": 1.078,
-      "ema": 1.128,
-      "height": 0.1,
-      "t1_grade_pct": 20.0
-     },
-     "management": [
-      "Order valid 2 sessions; cancel if not filled",
-      "At +1R: move stop to breakeven",
-      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
-      "Time stop: exit if < +0.5R after 7 sessions"
-     ],
-     "shares": 11100,
-     "capital": 12654.0
+     "shares": 8300,
+     "capital": 13944.0
     }
    }
   },
@@ -4517,9 +4320,9 @@
    "ticker": "O39.SI",
    "code": "O39",
    "name": "OCBC Bank",
-   "date": "2026-12-03",
-   "close": 27.15,
-   "chg_pct": 1.31,
+   "date": "2026-12-04",
+   "close": 27.16,
+   "chg_pct": 0.04,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -4530,13 +4333,13 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 27.459,
-   "ema50": 28.427,
-   "rsi": 40.4,
-   "fi2": 2303705.0,
-   "atr": 0.565,
-   "macd": -0.6109,
-   "macd_hist": 0.0459,
+   "ema20": 27.43,
+   "ema50": 28.378,
+   "rsi": 40.6,
+   "fi2": 790703.0,
+   "atr": 0.549,
+   "macd": -0.5616,
+   "macd_hist": 0.0762,
    "macd_hist_rising": true,
    "support": [
     {
@@ -4552,7 +4355,7 @@
     {
      "price": 24.665,
      "touches": 2,
-     "strength": 2.57
+     "strength": 2.56
     }
    ],
    "resistance": [
@@ -4564,7 +4367,7 @@
     {
      "price": 28.52,
      "touches": 2,
-     "strength": 2.88
+     "strength": 2.87
     },
     {
      "price": 29.535,
@@ -4578,20 +4381,19 @@
    ],
    "dual": {
     "symbol": "O39.SI",
-    "date": "2026-12-03",
-    "close": 27.149999618530273,
+    "date": "2026-12-04",
+    "close": 27.15999984741211,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
-     "stop_width",
      "TS<80",
      "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 43.2,
+    "combined": 41.9,
     "sm": {
-     "score": 32.7,
+     "score": 38.3,
      "components": {
       "bid_ask": {
        "pts": 18.8,
@@ -4599,7 +4401,7 @@
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 2.4,
+       "pts": 8.5,
        "max": 25,
        "tier": "daily"
       },
@@ -4614,12 +4416,12 @@
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.5,
+       "pts": 0.6,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 0.4,
+       "pts": 0.0,
        "max": 5,
        "tier": "daily"
       }
@@ -4628,31 +4430,31 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 53.8,
+     "score": 45.5,
      "components": {
       "trend_alignment": {
        "pts": 9.8,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -0.8,
+       "wk_ema26_slope_pct": -0.79,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 19.0,
+       "pts": 19.1,
        "max": 35,
-       "rsi_min5": 32.9,
+       "rsi_min5": 33.7,
        "rsi_max20": 46.0,
-       "value_zone": "27.150-27.720",
-       "low3_vs_zone_top_atr": -1.63,
+       "value_zone": "27.152-27.678",
+       "low3_vs_zone_top_atr": -1.6,
        "fib_retrace": 1.486,
-       "bear_power_atr": -0.57,
+       "bear_power_atr": -0.06,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 16.6,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -4660,19 +4462,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$211.97M/day"
+      "value": "S$200.55M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "1.36R to T1"
+      "value": "1.78R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.08%"
+      "value": "ATR 2.02%"
      },
      "stop_width": {
-      "pass": false,
-      "value": "2.62 ATR"
+      "pass": true,
+      "value": "2.09 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -4680,13 +4482,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 27.51,
-     "stop": 26.03,
-     "risk_per_share": 1.48,
-     "stop_in_atr": 2.62,
+     "entry_buy_stop": 27.47,
+     "stop": 26.32,
+     "risk_per_share": 1.15,
+     "stop_in_atr": 2.09,
      "target1": 29.52,
      "target2": 32.17,
-     "rr_t1": 1.36,
+     "rr_t1": 1.78,
      "supports": [
       24.65,
       26.17,
@@ -4696,14 +4498,14 @@
       29.535,
       32.181
      ],
-     "atr": 0.5654,
+     "atr": 0.5493,
      "stop_method": "safezone",
      "channel": {
-      "upper": 29.766,
-      "lower": 25.33,
-      "ema": 27.548,
-      "height": 4.436,
-      "t1_grade_pct": 45.3
+      "upper": 29.688,
+      "lower": 25.34,
+      "ema": 27.514,
+      "height": 4.349,
+      "t1_grade_pct": 47.1
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -4711,8 +4513,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 600,
-     "capital": 16506.0
+     "shares": 800,
+     "capital": 21976.0
     }
    }
   },
@@ -4720,9 +4522,9 @@
    "ticker": "S63.SI",
    "code": "S63",
    "name": "ST Engineering",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "close": 9.01,
-   "chg_pct": 1.92,
+   "chg_pct": 0.0,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -4733,13 +4535,13 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 9.092,
-   "ema50": 9.642,
+   "ema20": 9.084,
+   "ema50": 9.617,
    "rsi": 42.5,
-   "fi2": 607091.0,
-   "atr": 0.258,
-   "macd": -0.3362,
-   "macd_hist": 0.0455,
+   "fi2": 202364.0,
+   "atr": 0.253,
+   "macd": -0.3024,
+   "macd_hist": 0.0634,
    "macd_hist_rising": true,
    "support": [
     {
@@ -4748,14 +4550,14 @@
      "strength": 1.93
     },
     {
-     "price": 8.46,
-     "touches": 3,
-     "strength": 3.98
+     "price": 8.475,
+     "touches": 2,
+     "strength": 2.98
     },
     {
      "price": 8.07,
      "touches": 1,
-     "strength": 1.04
+     "strength": 1.03
     }
    ],
    "resistance": [
@@ -4781,7 +4583,7 @@
    ],
    "dual": {
     "symbol": "S63.SI",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "close": 9.010000228881836,
     "decision": "AVOID",
     "blocked_by": [
@@ -4791,12 +4593,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 44.6,
+    "combined": 36.2,
     "sm": {
-     "score": 38.9,
+     "score": 36.4,
      "components": {
       "bid_ask": {
-       "pts": 29.5,
+       "pts": 28.7,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4811,7 +4613,7 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 5.0,
+       "pts": 4.6,
        "max": 10,
        "tier": "daily"
       },
@@ -4821,7 +4623,7 @@
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 3.9,
+       "pts": 2.6,
        "max": 5,
        "tier": "daily"
       }
@@ -4830,7 +4632,7 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 50.4,
+     "score": 36.1,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
@@ -4841,20 +4643,20 @@
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 16.4,
+       "pts": 16.1,
        "max": 35,
        "rsi_min5": 31.4,
        "rsi_max20": 42.5,
-       "value_zone": "8.920-9.235",
-       "low3_vs_zone_top_atr": -2.03,
-       "fib_retrace": 6.636,
-       "bear_power_atr": -0.31,
+       "value_zone": "8.933-9.218",
+       "low3_vs_zone_top_atr": -1.97,
+       "fib_retrace": 4.867,
+       "bear_power_atr": 0.07,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -4862,19 +4664,19 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$62.98M/day"
+      "value": "S$62.57M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "1.6R to T1"
+      "value": "1.3R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.86%"
+      "value": "ATR 2.81%"
      },
      "stop_width": {
       "pass": true,
-      "value": "1.67 ATR"
+      "value": "1.58 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -4882,31 +4684,31 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 9.08,
-     "stop": 8.65,
-     "risk_per_share": 0.43,
-     "stop_in_atr": 1.67,
-     "target1": 9.77,
-     "target2": 10.19,
-     "rr_t1": 1.6,
+     "entry_buy_stop": 9.16,
+     "stop": 8.76,
+     "risk_per_share": 0.4,
+     "stop_in_atr": 1.58,
+     "target1": 9.68,
+     "target2": 9.87,
+     "rr_t1": 1.3,
      "supports": [
       8.07,
       8.485,
       9.01
      ],
      "resistances": [
-      9.785,
-      10.2,
-      10.457
+      9.69,
+      9.88,
+      10.2
      ],
-     "atr": 0.258,
+     "atr": 0.2531,
      "stop_method": "safezone",
      "channel": {
-      "upper": 9.82,
-      "lower": 8.463,
-      "ema": 9.141,
-      "height": 1.357,
-      "t1_grade_pct": 50.9
+      "upper": 9.807,
+      "lower": 8.452,
+      "ema": 9.13,
+      "height": 1.355,
+      "t1_grade_pct": 38.4
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -4914,8 +4716,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 2300,
-     "capital": 20884.0
+     "shares": 2400,
+     "capital": 21984.0
     }
    }
   },
@@ -4923,9 +4725,9 @@
    "ticker": "S68.SI",
    "code": "S68",
    "name": "SGX Group",
-   "date": "2026-12-03",
-   "close": 20.7,
-   "chg_pct": 0.83,
+   "date": "2026-12-04",
+   "close": 20.56,
+   "chg_pct": -0.68,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -4936,14 +4738,14 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 20.367,
-   "ema50": 21.012,
-   "rsi": 53.8,
-   "fi2": 319951.0,
-   "atr": 0.461,
-   "macd": -0.1506,
-   "macd_hist": 0.1314,
-   "macd_hist_rising": true,
+   "ema20": 20.385,
+   "ema50": 20.995,
+   "rsi": 51.2,
+   "fi2": -81994.0,
+   "atr": 0.455,
+   "macd": -0.12,
+   "macd_hist": 0.1296,
+   "macd_hist_rising": false,
    "support": [
     {
      "price": 20.43,
@@ -4984,8 +4786,8 @@
    ],
    "dual": {
     "symbol": "S68.SI",
-    "date": "2026-12-03",
-    "close": 20.700000762939453,
+    "date": "2026-12-04",
+    "close": 20.559999465942383,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -4995,17 +4797,17 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 44.6,
+    "combined": 28.4,
     "sm": {
-     "score": 45.9,
+     "score": 33.4,
      "components": {
       "bid_ask": {
-       "pts": 4.7,
+       "pts": 1.2,
        "max": 35,
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 14.3,
+       "pts": 7.0,
        "max": 25,
        "tier": "daily"
       },
@@ -5015,17 +4817,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 6.8,
+       "pts": 6.7,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.8,
+       "pts": 0.5,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 4.3,
+       "pts": 2.9,
        "max": 5,
        "tier": "daily"
       }
@@ -5034,51 +4836,51 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 43.3,
+     "score": 23.5,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -2.12,
+       "wk_ema26_slope_pct": -2.17,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 17.7,
+       "pts": 14.5,
        "max": 35,
-       "rsi_min5": 44.0,
+       "rsi_min5": 51.0,
        "rsi_max20": 53.8,
-       "value_zone": "20.315-20.467",
-       "low3_vs_zone_top_atr": -0.28,
+       "value_zone": "20.350-20.474",
+       "low3_vs_zone_top_atr": -0.29,
        "fib_retrace": 1.669,
-       "bear_power_atr": 0.18,
+       "bear_power_atr": 0.24,
        "bear_power_turn_up": false
       },
       "entry_confirmation": {
-       "pts": 16.6,
+       "pts": 0.0,
        "max": 25,
        "close_above_prior_high": false,
-       "d_macd_hist_upticks": 2
+       "d_macd_hist_upticks": 0
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$59.90M/day"
+      "value": "S$57.19M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.83R to T1"
+      "value": "0.99R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.23%"
+      "value": "ATR 2.21%"
      },
      "stop_width": {
       "pass": true,
-      "value": "2.21 ATR"
+      "value": "2.0 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -5086,13 +4888,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 20.89,
-     "stop": 19.87,
-     "risk_per_share": 1.02,
-     "stop_in_atr": 2.21,
+     "entry_buy_stop": 20.84,
+     "stop": 19.93,
+     "risk_per_share": 0.91,
+     "stop_in_atr": 2.0,
      "target1": 21.74,
      "target2": 22.39,
-     "rr_t1": 0.83,
+     "rr_t1": 0.99,
      "supports": [
       19.21,
       20.0,
@@ -5103,14 +4905,14 @@
       22.405,
       22.995
      ],
-     "atr": 0.4614,
+     "atr": 0.4549,
      "stop_method": "safezone",
      "channel": {
-      "upper": 21.902,
-      "lower": 18.89,
-      "ema": 20.396,
-      "height": 3.013,
-      "t1_grade_pct": 28.2
+      "upper": 21.918,
+      "lower": 18.903,
+      "ema": 20.41,
+      "height": 3.015,
+      "t1_grade_pct": 29.9
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -5118,8 +4920,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 900,
-     "capital": 18801.0
+     "shares": 1000,
+     "capital": 20840.0
     }
    }
   },
@@ -5127,9 +4929,9 @@
    "ticker": "U11.SI",
    "code": "U11",
    "name": "UOB",
-   "date": "2026-12-03",
-   "close": 36.32,
-   "chg_pct": 0.86,
+   "date": "2026-12-04",
+   "close": 36.29,
+   "chg_pct": -0.08,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -5140,19 +4942,19 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 36.91,
-   "ema50": 38.741,
-   "rsi": 36.4,
-   "fi2": 623363.0,
-   "atr": 0.702,
-   "macd": -1.1401,
-   "macd_hist": 0.153,
+   "ema20": 36.851,
+   "ema50": 38.645,
+   "rsi": 36.2,
+   "fi2": 145076.0,
+   "atr": 0.682,
+   "macd": -1.0529,
+   "macd_hist": 0.1921,
    "macd_hist_rising": true,
    "support": [
     {
      "price": 35.81,
      "touches": 2,
-     "strength": 2.39
+     "strength": 2.38
     },
     {
      "price": 35.097,
@@ -5164,7 +4966,7 @@
     {
      "price": 36.5,
      "touches": 1,
-     "strength": 1.94
+     "strength": 1.93
     },
     {
      "price": 37.77,
@@ -5174,7 +4976,7 @@
     {
      "price": 38.95,
      "touches": 1,
-     "strength": 1.49
+     "strength": 1.48
     }
    ],
    "plan": null,
@@ -5183,8 +4985,8 @@
    ],
    "dual": {
     "symbol": "U11.SI",
-    "date": "2026-12-03",
-    "close": 36.31999969482422,
+    "date": "2026-12-04",
+    "close": 36.290000915527344,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
@@ -5194,207 +4996,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 23.6,
+    "combined": 30.4,
     "sm": {
-     "score": 3.6,
+     "score": 22.4,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
-       "max": 35,
-       "tier": "hourly-proxy"
-      },
-      "price_volume": {
-       "pts": 0.0,
-       "max": 25,
-       "tier": "daily"
-      },
-      "block_trades": {
-       "pts": 0.0,
-       "max": 15,
-       "tier": "daily-proxy"
-      },
-      "vwap": {
-       "pts": 3.0,
-       "max": 10,
-       "tier": "daily"
-      },
-      "obv": {
-       "pts": 0.6,
-       "max": 10,
-       "tier": "daily"
-      },
-      "closing_strength": {
-       "pts": 0.0,
-       "max": 5,
-       "tier": "daily"
-      }
-     },
-     "confidence": 0.5,
-     "weight_measured": 1.0
-    },
-    "ts": {
-     "score": 43.6,
-     "components": {
-      "trend_alignment": {
-       "pts": 9.0,
-       "max": 40,
-       "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -2.7,
-       "above_ema50": false,
-       "ema50_rising": false
-      },
-      "pullback_quality": {
-       "pts": 18.0,
-       "max": 35,
-       "rsi_min5": 28.6,
-       "rsi_max20": 36.4,
-       "value_zone": "36.329-37.396",
-       "low3_vs_zone_top_atr": -2.05,
-       "fib_retrace": 2.353,
-       "bear_power_atr": -0.27,
-       "bear_power_turn_up": true
-      },
-      "entry_confirmation": {
-       "pts": 16.6,
-       "max": 25,
-       "close_above_prior_high": false,
-       "d_macd_hist_upticks": 2
-      }
-     }
-    },
-    "gates": {
-     "liquidity": {
-      "pass": true,
-      "value": "S$152.73M/day"
-     },
-     "reward_risk": {
-      "pass": false,
-      "value": "0.88R to T1"
-     },
-     "atr_band": {
-      "pass": true,
-      "value": "ATR 1.93%"
-     },
-     "stop_width": {
-      "pass": true,
-      "value": "1.5 ATR"
-     },
-     "weekly_impulse": {
-      "pass": true,
-      "value": "weekly blue"
-     }
-    },
-    "plan": {
-     "entry_buy_stop": 36.74,
-     "stop": 35.69,
-     "risk_per_share": 1.05,
-     "stop_in_atr": 1.5,
-     "target1": 37.66,
-     "target2": 38.86,
-     "rr_t1": 0.88,
-     "supports": [
-      34.5,
-      35.125,
-      36.06
-     ],
-     "resistances": [
-      37.676,
-      38.875,
-      39.49
-     ],
-     "atr": 0.7015,
-     "stop_method": "safezone",
-     "channel": {
-      "upper": 39.778,
-      "lower": 34.376,
-      "ema": 37.077,
-      "height": 5.402,
-      "t1_grade_pct": 17.0
-     },
-     "management": [
-      "Order valid 2 sessions; cancel if not filled",
-      "At +1R: move stop to breakeven",
-      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
-      "Time stop: exit if < +0.5R after 7 sessions"
-     ],
-     "shares": 900,
-     "capital": 33066.0
-    }
-   }
-  },
-  {
-   "ticker": "U14.SI",
-   "code": "U14",
-   "name": "UOL Group",
-   "date": "2026-12-03",
-   "close": 7.47,
-   "chg_pct": 3.75,
-   "status": "No trade",
-   "wave": "-",
-   "tide": {
-    "tide": "Mixed",
-    "hist_rising": true,
-    "ema26_rising": false,
-    "above_ema26": false,
-    "impulse": "blue",
-    "strong": false
-   },
-   "ema20": 7.516,
-   "ema50": 7.877,
-   "rsi": 45.4,
-   "fi2": 425424.0,
-   "atr": 0.199,
-   "macd": -0.1783,
-   "macd_hist": -0.0067,
-   "macd_hist_rising": true,
-   "support": [
-    {
-     "price": 7.12,
-     "touches": 1,
-     "strength": 1.98
-    }
-   ],
-   "resistance": [
-    {
-     "price": 7.58,
-     "touches": 1,
-     "strength": 1.87
-    },
-    {
-     "price": 8.17,
-     "touches": 1,
-     "strength": 1.93
-    },
-    {
-     "price": 8.755,
-     "touches": 2,
-     "strength": 2.8
-    }
-   ],
-   "plan": null,
-   "notes": [
-    "Weekly tide is mixed: stand aside"
-   ],
-   "dual": {
-    "symbol": "U14.SI",
-    "date": "2026-12-03",
-    "close": 7.46999979019165,
-    "decision": "AVOID",
-    "blocked_by": [
-     "reward_risk",
-     "stop_width",
-     "TS<80",
-     "SM<75",
-     "bid/ask below floor"
-    ],
-    "regime_bearish": true,
-    "version": "1.2",
-    "combined": 30.0,
-    "sm": {
-     "score": 15.3,
-     "components": {
-      "bid_ask": {
-       "pts": 0.0,
+       "pts": 11.8,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -5409,17 +5016,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 4.6,
+       "pts": 2.6,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.3,
+       "pts": 0.4,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.9,
+       "pts": 0.0,
        "max": 5,
        "tier": "daily"
       }
@@ -5428,31 +5035,225 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 44.6,
+     "score": 38.4,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -4.03,
+       "wk_ema26_slope_pct": -2.71,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 10.6,
+       "pts": 18.4,
        "max": 35,
-       "rsi_min5": 33.8,
-       "rsi_max20": 54.9,
-       "value_zone": "7.424-7.589",
-       "low3_vs_zone_top_atr": -2.36,
-       "fib_retrace": 1.78,
-       "bear_power_atr": -0.78,
+       "rsi_min5": 29.0,
+       "rsi_max20": 36.4,
+       "value_zone": "36.323-37.314",
+       "low3_vs_zone_top_atr": -1.91,
+       "fib_retrace": 1.838,
+       "bear_power_atr": -0.11,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 25.0,
+       "pts": 11.0,
        "max": 25,
-       "close_above_prior_high": true,
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 2
+      }
+     }
+    },
+    "gates": {
+     "liquidity": {
+      "pass": true,
+      "value": "S$136.43M/day"
+     },
+     "reward_risk": {
+      "pass": false,
+      "value": "0.95R to T1"
+     },
+     "atr_band": {
+      "pass": true,
+      "value": "ATR 1.88%"
+     },
+     "stop_width": {
+      "pass": true,
+      "value": "1.48 ATR"
+     },
+     "weekly_impulse": {
+      "pass": true,
+      "value": "weekly blue"
+     }
+    },
+    "plan": {
+     "entry_buy_stop": 36.7,
+     "stop": 35.69,
+     "risk_per_share": 1.01,
+     "stop_in_atr": 1.48,
+     "target1": 37.66,
+     "target2": 38.86,
+     "rr_t1": 0.95,
+     "supports": [
+      34.5,
+      35.125,
+      36.06
+     ],
+     "resistances": [
+      37.676,
+      38.875,
+      39.49
+     ],
+     "atr": 0.6821,
+     "stop_method": "safezone",
+     "channel": {
+      "upper": 39.679,
+      "lower": 34.339,
+      "ema": 37.009,
+      "height": 5.34,
+      "t1_grade_pct": 18.0
+     },
+     "management": [
+      "Order valid 2 sessions; cancel if not filled",
+      "At +1R: move stop to breakeven",
+      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
+      "Time stop: exit if < +0.5R after 7 sessions"
+     ],
+     "shares": 900,
+     "capital": 33030.0
+    }
+   }
+  },
+  {
+   "ticker": "U14.SI",
+   "code": "U14",
+   "name": "UOL Group",
+   "date": "2026-12-04",
+   "close": 7.32,
+   "chg_pct": -2.01,
+   "status": "No trade",
+   "wave": "-",
+   "tide": {
+    "tide": "Mixed",
+    "hist_rising": true,
+    "ema26_rising": false,
+    "above_ema26": false,
+    "impulse": "blue",
+    "strong": false
+   },
+   "ema20": 7.497,
+   "ema50": 7.855,
+   "rsi": 41.1,
+   "fi2": 16008.0,
+   "atr": 0.2,
+   "macd": -0.1723,
+   "macd_hist": -0.0006,
+   "macd_hist_rising": true,
+   "support": [
+    {
+     "price": 7.12,
+     "touches": 1,
+     "strength": 1.97
+    }
+   ],
+   "resistance": [
+    {
+     "price": 7.58,
+     "touches": 1,
+     "strength": 1.86
+    },
+    {
+     "price": 8.17,
+     "touches": 1,
+     "strength": 1.92
+    },
+    {
+     "price": 8.755,
+     "touches": 2,
+     "strength": 2.8
+    }
+   ],
+   "plan": null,
+   "notes": [
+    "Weekly tide is mixed: stand aside"
+   ],
+   "dual": {
+    "symbol": "U14.SI",
+    "date": "2026-12-04",
+    "close": 7.320000171661377,
+    "decision": "AVOID",
+    "blocked_by": [
+     "reward_risk",
+     "TS<80",
+     "SM<75",
+     "bid/ask below floor"
+    ],
+    "regime_bearish": true,
+    "version": "1.2",
+    "combined": 27.2,
+    "sm": {
+     "score": 23.2,
+     "components": {
+      "bid_ask": {
+       "pts": 12.2,
+       "max": 35,
+       "tier": "hourly-proxy"
+      },
+      "price_volume": {
+       "pts": 0.0,
+       "max": 25,
+       "tier": "daily"
+      },
+      "block_trades": {
+       "pts": 7.5,
+       "max": 15,
+       "tier": "daily-proxy"
+      },
+      "vwap": {
+       "pts": 2.0,
+       "max": 10,
+       "tier": "daily"
+      },
+      "obv": {
+       "pts": 0.1,
+       "max": 10,
+       "tier": "daily"
+      },
+      "closing_strength": {
+       "pts": 1.4,
+       "max": 5,
+       "tier": "daily"
+      }
+     },
+     "confidence": 0.5,
+     "weight_measured": 1.0
+    },
+    "ts": {
+     "score": 31.1,
+     "components": {
+      "trend_alignment": {
+       "pts": 9.0,
+       "max": 40,
+       "wk_macd_hist_rising": true,
+       "wk_ema26_slope_pct": -4.16,
+       "above_ema50": false,
+       "ema50_rising": false
+      },
+      "pullback_quality": {
+       "pts": 11.1,
+       "max": 35,
+       "rsi_min5": 33.8,
+       "rsi_max20": 54.9,
+       "value_zone": "7.409-7.569",
+       "low3_vs_zone_top_atr": -2.25,
+       "fib_retrace": 1.78,
+       "bear_power_atr": -0.75,
+       "bear_power_turn_up": true
+      },
+      "entry_confirmation": {
+       "pts": 11.0,
+       "max": 25,
+       "close_above_prior_high": false,
        "d_macd_hist_upticks": 2
       }
      }
@@ -5464,15 +5265,15 @@
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.91R to T1"
+      "value": "1.36R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.66%"
+      "value": "ATR 2.73%"
      },
      "stop_width": {
-      "pass": false,
-      "value": "2.67 ATR"
+      "pass": true,
+      "value": "1.95 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -5480,13 +5281,13 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 7.51,
-     "stop": 6.98,
-     "risk_per_share": 0.53,
-     "stop_in_atr": 2.67,
+     "entry_buy_stop": 7.46,
+     "stop": 7.07,
+     "risk_per_share": 0.39,
+     "stop_in_atr": 1.95,
      "target1": 7.99,
      "target2": 8.16,
-     "rr_t1": 0.91,
+     "rr_t1": 1.36,
      "supports": [
       7.12
      ],
@@ -5495,14 +5296,14 @@
       8.17,
       8.755
      ],
-     "atr": 0.1987,
+     "atr": 0.1995,
      "stop_method": "safezone",
      "channel": {
-      "upper": 8.021,
-      "lower": 7.06,
-      "ema": 7.54,
-      "height": 0.961,
-      "t1_grade_pct": 49.9
+      "upper": 8.001,
+      "lower": 7.042,
+      "ema": 7.521,
+      "height": 0.959,
+      "t1_grade_pct": 55.3
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -5510,18 +5311,18 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 1800,
-     "capital": 13518.0
+     "shares": 2500,
+     "capital": 18650.0
     }
    }
   },
   {
-   "ticker": "V03.SI",
-   "code": "V03",
-   "name": "Venture Corp",
-   "date": "2026-12-03",
-   "close": 14.09,
-   "chg_pct": 2.1,
+   "ticker": "U96.SI",
+   "code": "U96",
+   "name": "Sembcorp Industries",
+   "date": "2026-12-04",
+   "close": 5.71,
+   "chg_pct": 3.07,
    "status": "No trade",
    "wave": "-",
    "tide": {
@@ -5532,36 +5333,46 @@
     "impulse": "blue",
     "strong": false
    },
-   "ema20": 14.338,
-   "ema50": 15.052,
-   "rsi": 42.3,
-   "fi2": 150842.0,
-   "atr": 0.372,
-   "macd": -0.3944,
-   "macd_hist": 0.0185,
+   "ema20": 5.639,
+   "ema50": 5.752,
+   "rsi": 52.1,
+   "fi2": 1025534.0,
+   "atr": 0.135,
+   "macd": -0.0737,
+   "macd_hist": 0.0084,
    "macd_hist_rising": true,
    "support": [
     {
-     "price": 14.09,
+     "price": 5.61,
+     "touches": 3,
+     "strength": 3.93
+    },
+    {
+     "price": 5.48,
+     "touches": 2,
+     "strength": 2.96
+    },
+    {
+     "price": 5.22,
      "touches": 1,
-     "strength": 1.93
+     "strength": 1.63
     }
    ],
    "resistance": [
     {
-     "price": 14.73,
-     "touches": 2,
-     "strength": 2.23
+     "price": 6.031,
+     "touches": 16,
+     "strength": 16.97
     },
     {
-     "price": 15.26,
-     "touches": 2,
-     "strength": 2.33
+     "price": 6.42,
+     "touches": 4,
+     "strength": 4.48
     },
     {
-     "price": 15.6,
-     "touches": 3,
-     "strength": 3.94
+     "price": 6.56,
+     "touches": 1,
+     "strength": 1.55
     }
    ],
    "plan": null,
@@ -5569,49 +5380,50 @@
     "Weekly tide is mixed: stand aside"
    ],
    "dual": {
-    "symbol": "V03.SI",
-    "date": "2026-12-03",
-    "close": 14.09000015258789,
+    "symbol": "U96.SI",
+    "date": "2026-12-04",
+    "close": 5.710000038146973,
     "decision": "AVOID",
     "blocked_by": [
      "reward_risk",
+     "stop_width",
      "TS<80",
      "SM<75",
      "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 33.8,
+    "combined": 39.1,
     "sm": {
-     "score": 16.5,
+     "score": 33.4,
      "components": {
       "bid_ask": {
-       "pts": 6.1,
+       "pts": 11.4,
        "max": 35,
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 0.2,
+       "pts": 0.4,
        "max": 25,
        "tier": "daily"
       },
       "block_trades": {
-       "pts": 6.0,
+       "pts": 15.0,
        "max": 15,
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 2.9,
+       "pts": 3.8,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 0.2,
+       "pts": 0.7,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 1.0,
+       "pts": 2.1,
        "max": 5,
        "tier": "daily"
       }
@@ -5620,25 +5432,25 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 51.1,
+     "score": 44.8,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
        "max": 40,
        "wk_macd_hist_rising": true,
-       "wk_ema26_slope_pct": -3.23,
+       "wk_ema26_slope_pct": -1.4,
        "above_ema50": false,
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 17.1,
+       "pts": 10.8,
        "max": 35,
-       "rsi_min5": 36.4,
-       "rsi_max20": 48.9,
-       "value_zone": "14.139-14.507",
-       "low3_vs_zone_top_atr": -1.95,
-       "fib_retrace": 1.214,
-       "bear_power_atr": -0.91,
+       "rsi_min5": 34.2,
+       "rsi_max20": 52.1,
+       "value_zone": "5.600-5.669",
+       "low3_vs_zone_top_atr": -2.14,
+       "fib_retrace": 1.774,
+       "bear_power_atr": -0.3,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
@@ -5652,7 +5464,200 @@
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$13.95M/day"
+      "value": "S$19.00M/day"
+     },
+     "reward_risk": {
+      "pass": false,
+      "value": "0.73R to T1"
+     },
+     "atr_band": {
+      "pass": true,
+      "value": "ATR 2.37%"
+     },
+     "stop_width": {
+      "pass": false,
+      "value": "3.33 ATR"
+     },
+     "weekly_impulse": {
+      "pass": true,
+      "value": "weekly blue"
+     }
+    },
+    "plan": {
+     "entry_buy_stop": 5.82,
+     "stop": 5.37,
+     "risk_per_share": 0.45,
+     "stop_in_atr": 3.33,
+     "target1": 6.15,
+     "target2": 6.45,
+     "rr_t1": 0.73,
+     "supports": [
+      5.22,
+      5.558
+     ],
+     "resistances": [
+      6.16,
+      6.467,
+      6.76
+     ],
+     "atr": 0.1352,
+     "stop_method": "safezone",
+     "channel": {
+      "upper": 6.001,
+      "lower": 5.298,
+      "ema": 5.649,
+      "height": 0.703,
+      "t1_grade_pct": 47.0
+     },
+     "management": [
+      "Order valid 2 sessions; cancel if not filled",
+      "At +1R: move stop to breakeven",
+      "At T1: sell half; trail rest under 20-EMA or 2-bar low",
+      "Time stop: exit if < +0.5R after 7 sessions"
+     ],
+     "shares": 2200,
+     "capital": 12804.0
+    }
+   }
+  },
+  {
+   "ticker": "V03.SI",
+   "code": "V03",
+   "name": "Venture Corp",
+   "date": "2026-12-04",
+   "close": 13.99,
+   "chg_pct": -0.71,
+   "status": "No trade",
+   "wave": "-",
+   "tide": {
+    "tide": "Mixed",
+    "hist_rising": true,
+    "ema26_rising": false,
+    "above_ema26": false,
+    "impulse": "blue",
+    "strong": false
+   },
+   "ema20": 14.305,
+   "ema50": 15.011,
+   "rsi": 40.9,
+   "fi2": 13350.0,
+   "atr": 0.369,
+   "macd": -0.375,
+   "macd_hist": 0.0303,
+   "macd_hist_rising": true,
+   "support": [
+    {
+     "price": 13.78,
+     "touches": 1,
+     "strength": 1.0
+    }
+   ],
+   "resistance": [
+    {
+     "price": 14.09,
+     "touches": 1,
+     "strength": 1.93
+    },
+    {
+     "price": 14.73,
+     "touches": 2,
+     "strength": 2.23
+    },
+    {
+     "price": 15.26,
+     "touches": 2,
+     "strength": 2.32
+    }
+   ],
+   "plan": null,
+   "notes": [
+    "Weekly tide is mixed: stand aside"
+   ],
+   "dual": {
+    "symbol": "V03.SI",
+    "date": "2026-12-04",
+    "close": 13.989999771118164,
+    "decision": "AVOID",
+    "blocked_by": [
+     "reward_risk",
+     "TS<80",
+     "SM<75",
+     "bid/ask below floor"
+    ],
+    "regime_bearish": true,
+    "version": "1.2",
+    "combined": 24.5,
+    "sm": {
+     "score": 11.3,
+     "components": {
+      "bid_ask": {
+       "pts": 3.4,
+       "max": 35,
+       "tier": "hourly-proxy"
+      },
+      "price_volume": {
+       "pts": 0.0,
+       "max": 25,
+       "tier": "daily"
+      },
+      "block_trades": {
+       "pts": 6.0,
+       "max": 15,
+       "tier": "daily-proxy"
+      },
+      "vwap": {
+       "pts": 1.7,
+       "max": 10,
+       "tier": "daily"
+      },
+      "obv": {
+       "pts": 0.1,
+       "max": 10,
+       "tier": "daily"
+      },
+      "closing_strength": {
+       "pts": 0.0,
+       "max": 5,
+       "tier": "daily"
+      }
+     },
+     "confidence": 0.5,
+     "weight_measured": 1.0
+    },
+    "ts": {
+     "score": 37.6,
+     "components": {
+      "trend_alignment": {
+       "pts": 9.0,
+       "max": 40,
+       "wk_macd_hist_rising": true,
+       "wk_ema26_slope_pct": -3.28,
+       "above_ema50": false,
+       "ema50_rising": false
+      },
+      "pullback_quality": {
+       "pts": 17.6,
+       "max": 35,
+       "rsi_min5": 36.4,
+       "rsi_max20": 48.9,
+       "value_zone": "14.118-14.468",
+       "low3_vs_zone_top_atr": -1.86,
+       "fib_retrace": 1.214,
+       "bear_power_atr": -0.46,
+       "bear_power_turn_up": true
+      },
+      "entry_confirmation": {
+       "pts": 11.0,
+       "max": 25,
+       "close_above_prior_high": false,
+       "d_macd_hist_upticks": 2
+      }
+     }
+    },
+    "gates": {
+     "liquidity": {
+      "pass": true,
+      "value": "S$13.53M/day"
      },
      "reward_risk": {
       "pass": false,
@@ -5664,7 +5669,7 @@
      },
      "stop_width": {
       "pass": true,
-      "value": "2.28 ATR"
+      "value": "2.11 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -5672,10 +5677,10 @@
      }
     },
     "plan": {
-     "entry_buy_stop": 14.21,
-     "stop": 13.36,
-     "risk_per_share": 0.85,
-     "stop_in_atr": 2.28,
+     "entry_buy_stop": 14.29,
+     "stop": 13.51,
+     "risk_per_share": 0.78,
+     "stop_in_atr": 2.11,
      "target1": 15.18,
      "target2": 15.53,
      "rr_t1": 1.14,
@@ -5687,14 +5692,14 @@
       15.54,
       15.87
      ],
-     "atr": 0.3723,
+     "atr": 0.3693,
      "stop_method": "safezone",
      "channel": {
-      "upper": 15.2,
-      "lower": 13.591,
-      "ema": 14.395,
-      "height": 1.609,
-      "t1_grade_pct": 60.3
+      "upper": 15.162,
+      "lower": 13.558,
+      "ema": 14.36,
+      "height": 1.605,
+      "t1_grade_pct": 55.5
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -5702,8 +5707,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 1100,
-     "capital": 15631.0
+     "shares": 1200,
+     "capital": 17148.0
     }
    }
   },
@@ -5711,7 +5716,7 @@
    "ticker": "Y92.SI",
    "code": "Y92",
    "name": "Thai Beverage",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "close": 0.42,
    "chg_pct": 0.0,
    "status": "No trade",
@@ -5727,8 +5732,8 @@
    "ema20": 0.424,
    "ema50": 0.429,
    "rsi": 42.0,
-   "fi2": -12275.0,
-   "atr": 0.011,
+   "fi2": -4092.0,
+   "atr": 0.01,
    "macd": -0.0025,
    "macd_hist": -0.0004,
    "macd_hist_rising": true,
@@ -5743,7 +5748,7 @@
     {
      "price": 0.447,
      "touches": 99,
-     "strength": 99.98
+     "strength": 99.97
     }
    ],
    "plan": null,
@@ -5752,7 +5757,7 @@
    ],
    "dual": {
     "symbol": "Y92.SI",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "close": 0.41999998688697815,
     "decision": "AVOID",
     "blocked_by": [
@@ -5766,7 +5771,7 @@
     "version": "1.2",
     "combined": 33.4,
     "sm": {
-     "score": 31.2,
+     "score": 26.9,
      "components": {
       "bid_ask": {
        "pts": 0.0,
@@ -5774,7 +5779,7 @@
        "tier": "hourly-proxy"
       },
       "price_volume": {
-       "pts": 19.3,
+       "pts": 14.8,
        "max": 25,
        "tier": "daily"
       },
@@ -5784,17 +5789,17 @@
        "tier": "daily-proxy"
       },
       "vwap": {
-       "pts": 1.7,
+       "pts": 1.4,
        "max": 10,
        "tier": "daily"
       },
       "obv": {
-       "pts": 5.6,
+       "pts": 5.3,
        "max": 10,
        "tier": "daily"
       },
       "closing_strength": {
-       "pts": 2.6,
+       "pts": 3.3,
        "max": 5,
        "tier": "daily"
       }
@@ -5803,7 +5808,7 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 35.6,
+     "score": 39.9,
      "components": {
       "trend_alignment": {
        "pts": 9.0,
@@ -5814,40 +5819,40 @@
        "ema50_rising": false
       },
       "pullback_quality": {
-       "pts": 20.0,
+       "pts": 19.9,
        "max": 35,
        "rsi_min5": 42.0,
        "rsi_max20": 59.3,
        "value_zone": "0.423-0.425",
-       "low3_vs_zone_top_atr": -1.41,
+       "low3_vs_zone_top_atr": -1.43,
        "fib_retrace": 1.0,
-       "bear_power_atr": -1.2,
+       "bear_power_atr": -0.73,
        "bear_power_turn_up": true
       },
       "entry_confirmation": {
-       "pts": 6.6,
+       "pts": 11.0,
        "max": 25,
        "close_above_prior_high": false,
-       "d_macd_hist_upticks": 1
+       "d_macd_hist_upticks": 2
       }
      }
     },
     "gates": {
      "liquidity": {
       "pass": true,
-      "value": "S$7.68M/day"
+      "value": "S$7.41M/day"
      },
      "reward_risk": {
       "pass": false,
-      "value": "0.75R to T1"
+      "value": "0.86R to T1"
      },
      "atr_band": {
       "pass": true,
-      "value": "ATR 2.60%"
+      "value": "ATR 2.48%"
      },
      "stop_width": {
       "pass": false,
-      "value": "3.68 ATR"
+      "value": "3.35 ATR"
      },
      "weekly_impulse": {
       "pass": true,
@@ -5856,24 +5861,24 @@
     },
     "plan": {
      "entry_buy_stop": 0.425,
-     "stop": 0.385,
-     "risk_per_share": 0.04,
-     "stop_in_atr": 3.68,
+     "stop": 0.39,
+     "risk_per_share": 0.035,
+     "stop_in_atr": 3.35,
      "target1": 0.455,
-     "target2": 0.545,
-     "rr_t1": 0.75,
+     "target2": 0.53,
+     "rr_t1": 0.86,
      "supports": [],
      "resistances": [
       0.46
      ],
-     "atr": 0.0109,
+     "atr": 0.0104,
      "stop_method": "safezone",
      "channel": {
-      "upper": 0.441,
-      "lower": 0.409,
-      "ema": 0.425,
+      "upper": 0.44,
+      "lower": 0.408,
+      "ema": 0.424,
       "height": 0.032,
-      "t1_grade_pct": 93.7
+      "t1_grade_pct": 93.8
      },
      "management": [
       "Order valid 2 sessions; cancel if not filled",
@@ -5881,8 +5886,8 @@
       "At T1: sell half; trail rest under 20-EMA or 2-bar low",
       "Time stop: exit if < +0.5R after 7 sessions"
      ],
-     "shares": 25000,
-     "capital": 10625.0
+     "shares": 28500,
+     "capital": 12112.5
     }
    }
   }

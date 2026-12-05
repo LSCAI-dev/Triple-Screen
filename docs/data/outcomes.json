@@ -1,6 +1,20 @@
 {
  "rows": [
   {
+   "date": "2026-12-04",
+   "code": "C38U",
+   "name": "CapitaLand Integrated Commercial Trust",
+   "side": "Short",
+   "grade": "B",
+   "entry": 2.21,
+   "stop": 2.27,
+   "t1": 2.09,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
    "date": "2026-12-03",
    "code": "J69U",
    "name": "Frasers Centrepoint Trust",
@@ -65,10 +79,10 @@
    "entry": 5.5,
    "stop": 5.61,
    "t1": 5.22,
-   "outcome": "Open",
+   "outcome": "Stopped",
    "filled": "2026-12-01",
-   "closed": "",
-   "r": -0.36
+   "closed": "2026-12-04",
+   "r": -1.0
   },
   {
    "date": "2026-11-26",
@@ -222,7 +236,7 @@
    "outcome": "Open",
    "filled": "2026-11-11",
    "closed": "",
-   "r": 0.75
+   "r": 1.0
   },
   {
    "date": "2026-11-05",
@@ -674,11 +688,11 @@
   }
  ],
  "summary": {
-  "signals": 48,
+  "signals": 49,
   "filled": 26,
-  "closed": 23,
+  "closed": 24,
   "wins": 10,
-  "win_rate": 43.5,
-  "expectancy_r": 0.04
+  "win_rate": 41.7,
+  "expectancy_r": -0.0
  }
 }
