@@ -1,7 +1,7 @@
 {
  "meta": {
   "as_of": "2026-12-04",
-  "generated": "2026-12-06 01:42",
+  "generated": "2026-12-08 00:04",
   "source": "Yahoo Finance via yfinance (unadjusted daily OHLC)",
   "demo": false,
   "universe": 30,
@@ -94,12 +94,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 34.0,
+    "combined": 41.6,
     "sm": {
-     "score": 31.8,
+     "score": 46.9,
      "components": {
       "bid_ask": {
-       "pts": 20.0,
+       "pts": 35.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -283,12 +283,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 68.6,
+    "combined": 68.9,
     "sm": {
-     "score": 97.0,
+     "score": 97.5,
      "components": {
       "bid_ask": {
-       "pts": 34.5,
+       "pts": 35.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -674,17 +674,16 @@
      "stop_width",
      "weekly_impulse",
      "TS<80",
-     "SM<75",
-     "bid/ask below floor"
+     "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 17.9,
+    "combined": 21.6,
     "sm": {
-     "score": 16.8,
+     "score": 24.2,
      "components": {
       "bid_ask": {
-       "pts": 14.4,
+       "pts": 21.9,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -873,12 +872,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 5.8,
+    "combined": 14.0,
     "sm": {
-     "score": 2.0,
+     "score": 18.5,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 16.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1062,16 +1061,17 @@
      "stop_width",
      "weekly_impulse",
      "TS<80",
-     "SM<75"
+     "SM<75",
+     "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 35.6,
+    "combined": 26.2,
     "sm": {
-     "score": 46.8,
+     "score": 28.1,
      "components": {
       "bid_ask": {
-       "pts": 35.0,
+       "pts": 16.3,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1260,12 +1260,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 24.5,
+    "combined": 17.7,
     "sm": {
-     "score": 26.8,
+     "score": 13.3,
      "components": {
       "bid_ask": {
-       "pts": 14.1,
+       "pts": 0.6,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1462,12 +1462,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 20.8,
+    "combined": 19.8,
     "sm": {
-     "score": 14.4,
+     "score": 12.5,
      "components": {
       "bid_ask": {
-       "pts": 5.2,
+       "pts": 3.3,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -2232,7 +2232,7 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 20.5,
+    "combined": 20.6,
     "sm": {
      "score": 11.7,
      "components": {
@@ -2271,10 +2271,10 @@
      "weight_measured": 1.0
     },
     "ts": {
-     "score": 29.4,
+     "score": 29.5,
      "components": {
       "trend_alignment": {
-       "pts": 1.4,
+       "pts": 1.5,
        "max": 40,
        "wk_macd_hist_rising": false,
        "wk_ema26_slope_pct": -0.61,
@@ -2421,17 +2421,16 @@
      "stop_width",
      "weekly_impulse",
      "TS<80",
-     "SM<75",
-     "bid/ask below floor"
+     "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 12.0,
+    "combined": 21.3,
     "sm": {
-     "score": 5.1,
+     "score": 23.6,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 18.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -2621,12 +2620,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 25.3,
+    "combined": 24.8,
     "sm": {
-     "score": 25.3,
+     "score": 24.3,
      "components": {
       "bid_ask": {
-       "pts": 13.8,
+       "pts": 12.8,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -2825,12 +2824,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 20.2,
+    "combined": 21.0,
     "sm": {
-     "score": 15.3,
+     "score": 16.9,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 1.6,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3215,12 +3214,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 35.1,
+    "combined": 36.4,
     "sm": {
-     "score": 38.3,
+     "score": 41.0,
      "components": {
       "bid_ask": {
-       "pts": 32.3,
+       "pts": 35.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3412,12 +3411,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 34.1,
+    "combined": 38.2,
     "sm": {
-     "score": 21.9,
+     "score": 30.2,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 8.2,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3603,12 +3602,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 27.8,
+    "combined": 33.8,
     "sm": {
-     "score": 26.5,
+     "score": 38.6,
      "components": {
       "bid_ask": {
-       "pts": 22.1,
+       "pts": 34.1,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3799,16 +3798,17 @@
     "decision": "AVOID",
     "blocked_by": [
      "TS<80",
-     "SM<75"
+     "SM<75",
+     "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 50.1,
+    "combined": 43.1,
     "sm": {
-     "score": 61.7,
+     "score": 47.7,
      "components": {
       "bid_ask": {
-       "pts": 28.5,
+       "pts": 14.6,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3997,12 +3997,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 14.4,
+    "combined": 10.3,
     "sm": {
-     "score": 11.9,
+     "score": 3.6,
      "components": {
       "bid_ask": {
-       "pts": 8.9,
+       "pts": 0.7,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4190,12 +4190,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 24.8,
+    "combined": 20.4,
     "sm": {
-     "score": 17.3,
+     "score": 8.4,
      "components": {
       "bid_ask": {
-       "pts": 13.1,
+       "pts": 4.3,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4387,16 +4387,17 @@
     "blocked_by": [
      "reward_risk",
      "TS<80",
-     "SM<75"
+     "SM<75",
+     "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 41.9,
+    "combined": 38.8,
     "sm": {
-     "score": 38.3,
+     "score": 32.0,
      "components": {
       "bid_ask": {
-       "pts": 18.8,
+       "pts": 12.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4593,12 +4594,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 36.2,
+    "combined": 34.7,
     "sm": {
-     "score": 36.4,
+     "score": 33.3,
      "components": {
       "bid_ask": {
-       "pts": 28.7,
+       "pts": 25.6,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4797,12 +4798,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 28.4,
+    "combined": 27.8,
     "sm": {
-     "score": 33.4,
+     "score": 32.2,
      "components": {
       "bid_ask": {
-       "pts": 1.2,
+       "pts": 0.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4996,12 +4997,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 30.4,
+    "combined": 24.5,
     "sm": {
-     "score": 22.4,
+     "score": 10.6,
      "components": {
       "bid_ask": {
-       "pts": 11.8,
+       "pts": 0.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -5190,12 +5191,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 27.2,
+    "combined": 21.0,
     "sm": {
-     "score": 23.2,
+     "score": 11.0,
      "components": {
       "bid_ask": {
-       "pts": 12.2,
+       "pts": 0.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -5393,12 +5394,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 39.1,
+    "combined": 37.2,
     "sm": {
-     "score": 33.4,
+     "score": 29.7,
      "components": {
       "bid_ask": {
-       "pts": 11.4,
+       "pts": 7.7,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -5586,12 +5587,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 24.5,
+    "combined": 27.6,
     "sm": {
-     "score": 11.3,
+     "score": 17.6,
      "components": {
       "bid_ask": {
-       "pts": 3.4,
+       "pts": 9.8,
        "max": 35,
        "tier": "hourly-proxy"
       },
