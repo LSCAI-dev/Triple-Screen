@@ -17,13 +17,13 @@
    "qty": 2000,
    "filled": "2026-12-01",
    "fill": 8.66,
-   "days": 4,
+   "days": 5,
    "mfe_r": 0.71,
    "mae_r": -0.38,
    "t1_hit": false,
    "outcome": "Open",
    "closed": "",
-   "r": 0.46
+   "r": 0.29
   },
   {
    "date": "2026-11-27",
@@ -93,13 +93,13 @@
    "qty": 400,
    "filled": "2026-11-30",
    "fill": 61.04,
-   "days": 5,
+   "days": 6,
    "mfe_r": 0.7,
    "mae_r": -0.53,
    "t1_hit": false,
    "outcome": "Open",
    "closed": "",
-   "r": 0.21
+   "r": 0.03
   },
   {
    "date": "2026-11-26",
