@@ -1,6 +1,20 @@
 {
  "rows": [
   {
+   "date": "2026-12-08",
+   "code": "C38U",
+   "name": "CapitaLand Integrated Commercial Trust",
+   "side": "Short",
+   "grade": "B",
+   "entry": 2.2,
+   "stop": 2.28,
+   "t1": 2.04,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
    "date": "2026-12-07",
    "code": "J36",
    "name": "Jardine Matheson",
@@ -9,10 +23,10 @@
    "entry": 61.61,
    "stop": 60.41,
    "t1": 63.1,
-   "outcome": "Pending",
-   "filled": "",
+   "outcome": "Open",
+   "filled": "2026-12-08",
    "closed": "",
-   "r": null
+   "r": -0.56
   },
   {
    "date": "2026-12-07",
@@ -51,7 +65,7 @@
    "entry": 2.03,
    "stop": 2.1,
    "t1": 1.89,
-   "outcome": "Pending",
+   "outcome": "Not filled",
    "filled": "",
    "closed": "",
    "r": null
@@ -264,7 +278,7 @@
    "outcome": "Open",
    "filled": "2026-11-11",
    "closed": "",
-   "r": 1.13
+   "r": 1.5
   },
   {
    "date": "2026-11-05",
@@ -716,8 +730,8 @@
   }
  ],
  "summary": {
-  "signals": 51,
-  "filled": 26,
+  "signals": 52,
+  "filled": 27,
   "closed": 24,
   "wins": 10,
   "win_rate": 41.7,
