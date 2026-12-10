@@ -1,6 +1,40 @@
 {
  "rows": [
   {
+   "date": "2026-12-10",
+   "ticker": "S68.SI",
+   "code": "S68",
+   "name": "SGX Group",
+   "decision": "WATCH",
+   "version": "1.2",
+   "sm": 57.4,
+   "ts": 65.9,
+   "entry": 21.47,
+   "stop": 20.73,
+   "t1": 22.39,
+   "t2": 22.98,
+   "rr": 1.24,
+   "qty": 1300,
+   "outcome": "Pending"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "H78.SI",
+   "code": "H78",
+   "name": "Hongkong Land",
+   "decision": "WATCH",
+   "version": "1.2",
+   "sm": 57.9,
+   "ts": 64.1,
+   "entry": 8.79,
+   "stop": 8.53,
+   "t1": 9.31,
+   "t2": 9.57,
+   "rr": 2.0,
+   "qty": 3800,
+   "outcome": "Pending"
+  },
+  {
    "date": "2026-12-09",
    "ticker": "Z74.SI",
    "code": "Z74",
@@ -15,7 +49,15 @@
    "t2": 4.69,
    "rr": 1.17,
    "qty": 4300,
-   "outcome": "Pending"
+   "filled": "2026-12-10",
+   "fill": 4.23,
+   "days": 1,
+   "mfe_r": 0.04,
+   "mae_r": -0.13,
+   "t1_hit": false,
+   "outcome": "Open",
+   "closed": "",
+   "r": 0.04
   },
   {
    "date": "2026-11-30",
@@ -259,14 +301,14 @@
    "avg_days": null
   },
   "WATCH": {
-   "plans": 13,
-   "filled": 3,
+   "plans": 15,
+   "filled": 4,
    "closed": 3,
    "win_rate": 66.7,
    "avg_r": 0.01,
    "total_r": 0.02,
-   "avg_mfe_r": 0.74,
-   "avg_mae_r": -0.48,
+   "avg_mfe_r": 0.56,
+   "avg_mae_r": -0.39,
    "avg_days": 7.0
   }
  },

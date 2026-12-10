@@ -1,6 +1,48 @@
 {
  "rows": [
   {
+   "date": "2026-12-10",
+   "code": "BS6",
+   "name": "Yangzijiang Shipbuilding",
+   "side": "Long",
+   "grade": "B",
+   "entry": 4.44,
+   "stop": 4.33,
+   "t1": 4.58,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-10",
+   "code": "H78",
+   "name": "Hongkong Land",
+   "side": "Long",
+   "grade": "A",
+   "entry": 8.79,
+   "stop": 8.63,
+   "t1": 9.11,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-10",
+   "code": "Y92",
+   "name": "Thai Beverage",
+   "side": "Short",
+   "grade": "A",
+   "entry": 0.405,
+   "stop": 0.425,
+   "t1": 0.365,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
    "date": "2026-12-09",
    "code": "H78",
    "name": "Hongkong Land",
@@ -51,7 +93,7 @@
    "entry": 2.03,
    "stop": 2.11,
    "t1": 1.87,
-   "outcome": "Pending",
+   "outcome": "Not filled",
    "filled": "",
    "closed": "",
    "r": null
@@ -292,7 +334,7 @@
    "outcome": "Open",
    "filled": "2026-11-11",
    "closed": "",
-   "r": 1.62
+   "r": 1.75
   },
   {
    "date": "2026-11-05",
@@ -744,7 +786,7 @@
   }
  ],
  "summary": {
-  "signals": 53,
+  "signals": 56,
   "filled": 28,
   "closed": 25,
   "wins": 10,
