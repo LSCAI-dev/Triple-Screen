@@ -1259,3 +1259,33 @@ date,ticker,code,name,status,grade,close,entry,stop,t1,t2,rr1,rsi,tide,wave,dual
 2026-12-08,V03.SI,V03,Venture Corp,No trade,,13.88,,,,,,39.4,Mixed,-,AVOID,42.3,34.5,13.98,13.53,15.23,15.53,2.78,2200,1.2
 2026-12-08,Y92.SI,Y92,Thai Beverage,No trade,,0.42,,,,,,42.0,Mixed,-,AVOID,26.1,40.4,0.425,0.39,0.455,0.53,0.86,28500,1.2
 2026-12-08,Z74.SI,Z74,Singtel,No trade,,4.13,,,,,,47.8,Mixed,-,AVOID,12.2,48.6,4.15,3.96,4.26,4.5,0.58,5200,1.2
+2026-12-09,5E2.SI,5E2,Seatrium,Short watch,,1.29,,,,,,29.7,Down,Extended,AVOID,41.9,19.0,1.32,1.2,1.86,2.0,4.5,8300,1.2
+2026-12-09,9CI.SI,9CI,CapitaLand Investment,No trade,,2.22,,,,,,37.2,Mixed,-,AVOID,36.9,37.4,2.26,2.13,2.32,2.39,0.46,7600,1.2
+2026-12-09,A17U.SI,A17U,CapitaLand Ascendas REIT,Short watch,,2.03,,,,,,32.3,Down,Extended,AVOID,11.5,5.9,2.09,1.96,2.2,2.24,0.85,7600,1.2
+2026-12-09,AJBU.SI,AJBU,Keppel DC REIT,Short watch,,2.0,,,,,,34.7,Down,Extended,AVOID,18.5,24.7,2.03,1.9,2.07,2.13,0.31,7600,1.2
+2026-12-09,BN4.SI,BN4,Keppel,No trade,,8.44,,,,,,30.8,Mixed,-,AVOID,12.7,32.5,8.5,8.21,8.83,9.6,1.14,3400,1.2
+2026-12-09,BS6.SI,BS6,Yangzijiang Shipbuilding,No trade,,4.41,,,,,,49.3,Mixed,-,AVOID,42.7,40.7,4.46,4.32,4.86,5.21,2.86,7100,1.2
+2026-12-09,BUOU.SI,BUOU,Frasers Logistics & Commercial Trust,Short watch,,0.785,,,,,,28.2,Down,Extended,AVOID,11.6,14.3,0.805,0.75,0.825,0.87,0.36,18100,1.2
+2026-12-09,C07.SI,C07,Jardine Cycle & Carriage,No trade,,23.64,,,,,,46.5,Mixed,-,AVOID,37.7,28.2,23.86,22.94,24.92,25.73,1.15,1000,1.2
+2026-12-09,C09.SI,C09,City Developments,No trade,,6.23,,,,,,34.6,Mixed,-,AVOID,29.3,21.5,6.34,6.1,7.23,7.54,3.71,4100,1.2
+2026-12-09,C38U.SI,C38U,CapitaLand Integrated Commercial Trust,Short watch,,2.2,,,,,,38.5,Down,Extended,AVOID,40.0,16.5,2.25,2.1,2.36,2.49,0.73,6600,1.2
+2026-12-09,C6L.SI,C6L,Singapore Airlines,Short watch,,6.33,,,,,,28.5,Down,Extended,AVOID,4.5,14.9,6.42,6.06,6.6,7.03,0.5,2700,1.2
+2026-12-09,D05.SI,D05,DBS Group,Short watch,,64.87,,,,,,24.3,Down,Extended,AVOID,25.2,8.0,65.21,63.09,67.11,71.5,0.9,400,1.2
+2026-12-09,F34.SI,F34,Wilmar International,No trade,,2.78,,,,,,28.0,Mixed,-,AVOID,22.4,34.9,2.81,2.67,2.91,3.02,0.71,7100,1.2
+2026-12-09,G13.SI,G13,Genting Singapore,Short watch,,0.515,,,,,,29.7,Down,Extended,AVOID,8.2,33.0,0.52,0.485,0.53,0.575,0.29,28500,1.2
+2026-12-09,H78.SI,H78,Hongkong Land,Long setup,A,8.71,8.87,8.63,9.35,9.59,2.0,56.0,Up,Pullback,AVOID,63.3,53.5,8.87,8.51,9.59,9.95,2.0,2700,1.2
+2026-12-09,J36.SI,J36,Jardine Matheson,Short watch,,59.97,,,,,,48.1,Down,Rally,AVOID,25.3,38.7,60.4,57.21,62.96,64.08,0.8,300,1.2
+2026-12-09,J69U.SI,J69U,Frasers Centrepoint Trust,Short watch,,2.05,,,,,,37.7,Down,Extended,AVOID,25.6,13.2,2.09,1.98,2.15,2.28,0.55,9000,1.2
+2026-12-09,M44U.SI,M44U,Mapletree Logistics Trust,Short watch,,0.98,,,,,,26.9,Down,Extended,AVOID,34.8,3.2,1.01,0.935,1.08,1.11,0.93,13300,1.2
+2026-12-09,ME8U.SI,ME8U,Mapletree Industrial Trust,Short watch,,1.59,,,,,,31.7,Down,Extended,AVOID,4.2,4.9,1.62,1.51,1.66,1.73,0.36,9000,1.2
+2026-12-09,N2IU.SI,N2IU,Mapletree Pan Asia Commercial Trust,Short watch,,1.07,,,,,,32.9,Down,Extended,AVOID,9.6,8.5,1.11,1.02,1.16,1.21,0.56,11100,1.2
+2026-12-09,O39.SI,O39,OCBC Bank,Short watch,,26.06,,,,,,29.3,Down,Extended,AVOID,39.6,3.8,26.28,24.75,27.49,29.13,0.79,600,1.2
+2026-12-09,S58.SI,S58,SATS,Short watch,,3.46,,,,,,34.1,Down,Extended,AVOID,9.6,20.2,3.52,3.37,3.88,3.99,2.4,6600,1.2
+2026-12-09,S63.SI,S63,ST Engineering,No trade,,8.99,,,,,,42.9,Mixed,-,AVOID,6.5,41.7,9.08,8.81,9.68,9.87,2.22,3700,1.2
+2026-12-09,S68.SI,S68,SGX Group,No trade,,21.05,,,,,,59.1,Mixed,-,AVOID,45.1,65.6,21.12,20.46,21.74,22.02,0.94,1500,1.2
+2026-12-09,U11.SI,U11,UOB,Short watch,,35.18,,,,,,28.0,Down,Extended,AVOID,14.6,3.2,35.31,34.08,36.71,37.66,1.14,800,1.2
+2026-12-09,U14.SI,U14,UOL Group,Short watch,,7.04,,,,,,34.1,Down,Extended,AVOID,15.4,11.1,7.15,6.8,7.49,7.88,0.97,2800,1.2
+2026-12-09,U96.SI,U96,Sembcorp Industries,No trade,,5.66,,,,,,48.8,Mixed,-,AVOID,44.3,26.7,5.73,5.53,5.87,5.96,0.7,4900,1.2
+2026-12-09,V03.SI,V03,Venture Corp,No trade,,13.9,,,,,,39.8,Mixed,-,AVOID,34.1,39.8,14.04,13.59,15.23,15.53,2.64,2200,1.2
+2026-12-09,Y92.SI,Y92,Thai Beverage,Short watch,,0.415,,,,,,35.5,Down,Falling,AVOID,19.1,10.3,0.425,0.385,0.455,0.545,0.75,25000,1.2
+2026-12-09,Z74.SI,Z74,Singtel,No trade,,4.2,,,,,,53.2,Mixed,-,WATCH,51.0,66.1,4.23,4.0,4.5,4.69,1.17,4300,1.2
