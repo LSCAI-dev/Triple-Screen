@@ -15,20 +15,6 @@
    "r": null
   },
   {
-   "date": "2026-12-11",
-   "code": "Y92",
-   "name": "Thai Beverage",
-   "side": "Short",
-   "grade": "A",
-   "entry": 0.4,
-   "stop": 0.435,
-   "t1": 0.33,
-   "outcome": "Pending",
-   "filled": "",
-   "closed": "",
-   "r": null
-  },
-  {
    "date": "2026-12-10",
    "code": "BS6",
    "name": "Yangzijiang Shipbuilding",
@@ -530,7 +516,7 @@
    "outcome": "Open",
    "filled": "2026-10-29",
    "closed": "",
-   "r": -0.11
+   "r": -0.22
   },
   {
    "date": "2026-10-23",
@@ -814,7 +800,7 @@
   }
  ],
  "summary": {
-  "signals": 58,
+  "signals": 57,
   "filled": 29,
   "closed": 26,
   "wins": 11,
