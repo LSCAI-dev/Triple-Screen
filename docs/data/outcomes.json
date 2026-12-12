@@ -2,13 +2,55 @@
  "rows": [
   {
    "date": "2026-12-11",
+   "code": "A17U",
+   "name": "CapitaLand Ascendas REIT",
+   "side": "Short",
+   "grade": "C",
+   "entry": 2.01,
+   "stop": 2.09,
+   "t1": 1.85,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-11",
+   "code": "C38U",
+   "name": "CapitaLand Integrated Commercial Trust",
+   "side": "Short",
+   "grade": "B",
+   "entry": 2.17,
+   "stop": 2.26,
+   "t1": 1.99,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-11",
    "code": "J69U",
    "name": "Frasers Centrepoint Trust",
    "side": "Short",
    "grade": "B",
    "entry": 2.02,
-   "stop": 2.09,
-   "t1": 1.88,
+   "stop": 2.1,
+   "t1": 1.86,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-11",
+   "code": "N2IU",
+   "name": "Mapletree Pan Asia Commercial Trust",
+   "side": "Short",
+   "grade": "B",
+   "entry": 1.06,
+   "stop": 1.12,
+   "t1": 0.94,
    "outcome": "Pending",
    "filled": "",
    "closed": "",
@@ -82,7 +124,7 @@
    "outcome": "Open",
    "filled": "2026-12-11",
    "closed": "",
-   "r": -0.0
+   "r": -0.25
   },
   {
    "date": "2026-12-07",
@@ -124,7 +166,7 @@
    "outcome": "Open",
    "filled": "2026-12-09",
    "closed": "",
-   "r": 0.17
+   "r": -0.17
   },
   {
    "date": "2026-12-03",
@@ -800,7 +842,7 @@
   }
  ],
  "summary": {
-  "signals": 57,
+  "signals": 60,
   "filled": 29,
   "closed": 26,
   "wins": 11,
