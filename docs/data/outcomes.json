@@ -1,6 +1,34 @@
 {
  "rows": [
   {
+   "date": "2026-12-15",
+   "code": "C38U",
+   "name": "CapitaLand Integrated Commercial Trust",
+   "side": "Short",
+   "grade": "C",
+   "entry": 2.21,
+   "stop": 2.26,
+   "t1": 2.16,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-15",
+   "code": "Y92",
+   "name": "Thai Beverage",
+   "side": "Short",
+   "grade": "A",
+   "entry": 0.405,
+   "stop": 0.425,
+   "t1": 0.365,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
    "date": "2026-12-11",
    "code": "A17U",
    "name": "CapitaLand Ascendas REIT",
@@ -65,10 +93,10 @@
    "entry": 4.44,
    "stop": 4.33,
    "t1": 4.58,
-   "outcome": "Pending",
-   "filled": "",
-   "closed": "",
-   "r": null
+   "outcome": "Stopped",
+   "filled": "2026-12-14",
+   "closed": "2026-12-14",
+   "r": -1.0
   },
   {
    "date": "2026-12-10",
@@ -79,7 +107,7 @@
    "entry": 8.79,
    "stop": 8.63,
    "t1": 9.11,
-   "outcome": "Pending",
+   "outcome": "Not filled",
    "filled": "",
    "closed": "",
    "r": null
@@ -93,7 +121,7 @@
    "entry": 0.405,
    "stop": 0.425,
    "t1": 0.365,
-   "outcome": "Pending",
+   "outcome": "Not filled",
    "filled": "",
    "closed": "",
    "r": null
@@ -107,7 +135,7 @@
    "entry": 8.87,
    "stop": 8.63,
    "t1": 9.35,
-   "outcome": "Pending",
+   "outcome": "Not filled",
    "filled": "",
    "closed": "",
    "r": null
@@ -124,7 +152,7 @@
    "outcome": "Open",
    "filled": "2026-12-11",
    "closed": "",
-   "r": -0.25
+   "r": -0.5
   },
   {
    "date": "2026-12-07",
@@ -166,7 +194,7 @@
    "outcome": "Open",
    "filled": "2026-12-09",
    "closed": "",
-   "r": -0.17
+   "r": -0.5
   },
   {
    "date": "2026-12-03",
@@ -558,7 +586,7 @@
    "outcome": "Open",
    "filled": "2026-10-29",
    "closed": "",
-   "r": -0.22
+   "r": -0.11
   },
   {
    "date": "2026-10-23",
@@ -842,11 +870,11 @@
   }
  ],
  "summary": {
-  "signals": 60,
-  "filled": 29,
-  "closed": 26,
+  "signals": 62,
+  "filled": 30,
+  "closed": 27,
   "wins": 11,
-  "win_rate": 42.3,
-  "expectancy_r": 0.03
+  "win_rate": 40.7,
+  "expectancy_r": -0.0
  }
 }
