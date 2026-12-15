@@ -2,6 +2,20 @@
  "rows": [
   {
    "date": "2026-12-15",
+   "code": "BS6",
+   "name": "Yangzijiang Shipbuilding",
+   "side": "Long",
+   "grade": "C",
+   "entry": 4.59,
+   "stop": 4.31,
+   "t1": 4.87,
+   "outcome": "Pending",
+   "filled": "",
+   "closed": "",
+   "r": null
+  },
+  {
+   "date": "2026-12-15",
    "code": "C38U",
    "name": "CapitaLand Integrated Commercial Trust",
    "side": "Short",
@@ -870,7 +884,7 @@
   }
  ],
  "summary": {
-  "signals": 62,
+  "signals": 63,
   "filled": 30,
   "closed": 27,
   "wins": 11,
