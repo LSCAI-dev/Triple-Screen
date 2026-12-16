@@ -16,20 +16,6 @@
   },
   {
    "date": "2026-12-15",
-   "code": "BS6",
-   "name": "Yangzijiang Shipbuilding",
-   "side": "Long",
-   "grade": "C",
-   "entry": 4.59,
-   "stop": 4.31,
-   "t1": 4.87,
-   "outcome": "Pending",
-   "filled": "",
-   "closed": "",
-   "r": null
-  },
-  {
-   "date": "2026-12-15",
    "code": "C38U",
    "name": "CapitaLand Integrated Commercial Trust",
    "side": "Short",
@@ -44,13 +30,13 @@
   },
   {
    "date": "2026-12-15",
-   "code": "Y92",
-   "name": "Thai Beverage",
+   "code": "J69U",
+   "name": "Frasers Centrepoint Trust",
    "side": "Short",
-   "grade": "A",
-   "entry": 0.405,
-   "stop": 0.425,
-   "t1": 0.365,
+   "grade": "B",
+   "entry": 2.05,
+   "stop": 2.11,
+   "t1": 1.93,
    "outcome": "Pending",
    "filled": "",
    "closed": "",
@@ -65,7 +51,7 @@
    "entry": 2.01,
    "stop": 2.09,
    "t1": 1.85,
-   "outcome": "Not filled",
+   "outcome": "Pending",
    "filled": "",
    "closed": "",
    "r": null
@@ -79,7 +65,7 @@
    "entry": 2.17,
    "stop": 2.26,
    "t1": 1.99,
-   "outcome": "Not filled",
+   "outcome": "Pending",
    "filled": "",
    "closed": "",
    "r": null
@@ -93,7 +79,7 @@
    "entry": 2.02,
    "stop": 2.1,
    "t1": 1.86,
-   "outcome": "Not filled",
+   "outcome": "Pending",
    "filled": "",
    "closed": "",
    "r": null
@@ -107,7 +93,7 @@
    "entry": 1.06,
    "stop": 1.12,
    "t1": 0.94,
-   "outcome": "Not filled",
+   "outcome": "Pending",
    "filled": "",
    "closed": "",
    "r": null
@@ -180,7 +166,7 @@
    "outcome": "Open",
    "filled": "2026-12-11",
    "closed": "",
-   "r": -0.25
+   "r": -0.38
   },
   {
    "date": "2026-12-07",
@@ -222,7 +208,7 @@
    "outcome": "Open",
    "filled": "2026-12-09",
    "closed": "",
-   "r": -0.17
+   "r": -0.33
   },
   {
    "date": "2026-12-03",
@@ -614,7 +600,7 @@
    "outcome": "Open",
    "filled": "2026-10-29",
    "closed": "",
-   "r": -0.11
+   "r": -0.22
   },
   {
    "date": "2026-10-23",
@@ -898,7 +884,7 @@
   }
  ],
  "summary": {
-  "signals": 64,
+  "signals": 63,
   "filled": 30,
   "closed": 27,
   "wins": 11,

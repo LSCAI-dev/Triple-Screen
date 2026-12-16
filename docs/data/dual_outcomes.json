@@ -1,29 +1,38 @@
 {
  "rows": [
   {
+   "date": "2026-12-16",
+   "ticker": "U96.SI",
+   "code": "U96",
+   "name": "Sembcorp Industries",
+   "decision": "WATCH",
+   "version": "1.2",
+   "sm": 98.1,
+   "ts": 68.1,
+   "entry": 6.23,
+   "stop": 5.95,
+   "t1": 6.45,
+   "t2": 6.75,
+   "rr": 0.79,
+   "qty": 3500,
+   "outcome": "Pending"
+  },
+  {
    "date": "2026-12-15",
    "ticker": "U96.SI",
    "code": "U96",
    "name": "Sembcorp Industries",
    "decision": "WATCH",
    "version": "1.2",
-   "sm": 96.6,
-   "ts": 72.4,
-   "entry": 6.17,
+   "sm": 95.6,
+   "ts": 72.7,
+   "entry": 6.19,
    "stop": 5.89,
    "t1": 6.45,
    "t2": 6.75,
-   "rr": 1.0,
-   "qty": 3500,
-   "filled": "2026-12-16",
-   "fill": 6.17,
-   "days": 1,
-   "mfe_r": 0.18,
-   "mae_r": -0.46,
-   "t1_hit": false,
-   "outcome": "Open",
-   "closed": "",
-   "r": 0.11
+   "rr": 0.87,
+   "qty": 3300,
+   "outcome": "Pending"
   },
   {
    "date": "2026-12-10",
@@ -76,13 +85,13 @@
    "qty": 4300,
    "filled": "2026-12-10",
    "fill": 4.23,
-   "days": 5,
+   "days": 4,
    "mfe_r": 0.13,
    "mae_r": -0.43,
    "t1_hit": false,
    "outcome": "Open",
    "closed": "",
-   "r": -0.09
+   "r": 0.04
   },
   {
    "date": "2026-11-30",
@@ -326,14 +335,14 @@
    "avg_days": null
   },
   "WATCH": {
-   "plans": 16,
-   "filled": 5,
+   "plans": 17,
+   "filled": 4,
    "closed": 3,
    "win_rate": 66.7,
    "avg_r": 0.1,
    "total_r": 0.31,
-   "avg_mfe_r": 0.51,
-   "avg_mae_r": -0.46,
+   "avg_mfe_r": 0.59,
+   "avg_mae_r": -0.47,
    "avg_days": 7.0
   }
  },
