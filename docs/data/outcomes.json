@@ -2,20 +2,6 @@
  "rows": [
   {
    "date": "2026-12-16",
-   "code": "J69U",
-   "name": "Frasers Centrepoint Trust",
-   "side": "Short",
-   "grade": "B",
-   "entry": 2.05,
-   "stop": 2.11,
-   "t1": 1.93,
-   "outcome": "Pending",
-   "filled": "",
-   "closed": "",
-   "r": null
-  },
-  {
-   "date": "2026-12-16",
    "code": "Y92",
    "name": "Thai Beverage",
    "side": "Short",
@@ -194,7 +180,7 @@
    "outcome": "Open",
    "filled": "2026-12-11",
    "closed": "",
-   "r": -0.13
+   "r": -0.25
   },
   {
    "date": "2026-12-07",
@@ -236,7 +222,7 @@
    "outcome": "Open",
    "filled": "2026-12-09",
    "closed": "",
-   "r": -0.0
+   "r": -0.17
   },
   {
    "date": "2026-12-03",
@@ -912,7 +898,7 @@
   }
  ],
  "summary": {
-  "signals": 65,
+  "signals": 64,
   "filled": 30,
   "closed": 27,
   "wins": 11,
