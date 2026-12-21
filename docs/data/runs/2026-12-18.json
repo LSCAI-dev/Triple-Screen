@@ -1,7 +1,7 @@
 {
  "meta": {
   "as_of": "2026-12-18",
-  "generated": "2026-12-22 03:58",
+  "generated": "2026-12-22 04:28",
   "source": "Yahoo Finance via yfinance (unadjusted daily OHLC)",
   "demo": false,
   "universe": 30,
@@ -90,12 +90,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 39.4,
+    "combined": 39.3,
     "sm": {
-     "score": 32.4,
+     "score": 32.2,
      "components": {
       "bid_ask": {
-       "pts": 4.3,
+       "pts": 4.2,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -292,12 +292,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 75.1,
+    "combined": 73.8,
     "sm": {
-     "score": 100.0,
+     "score": 97.3,
      "components": {
       "bid_ask": {
-       "pts": 35.0,
+       "pts": 32.3,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -484,17 +484,16 @@
     "blocked_by": [
      "weekly_impulse",
      "TS<80",
-     "SM<75",
-     "bid/ask below floor"
+     "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 28.8,
+    "combined": 37.6,
     "sm": {
-     "score": 18.7,
+     "score": 36.3,
      "components": {
       "bid_ask": {
-       "pts": 3.8,
+       "pts": 21.4,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -682,12 +681,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 38.1,
+    "combined": 38.0,
     "sm": {
-     "score": 39.8,
+     "score": 39.7,
      "components": {
       "bid_ask": {
-       "pts": 25.6,
+       "pts": 25.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1071,12 +1070,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 29.9,
+    "combined": 32.2,
     "sm": {
-     "score": 23.1,
+     "score": 27.7,
      "components": {
       "bid_ask": {
-       "pts": 19.3,
+       "pts": 23.8,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -1269,12 +1268,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 8.6,
+    "combined": 12.6,
     "sm": {
-     "score": 9.3,
+     "score": 17.2,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 7.9,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -2074,12 +2073,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 17.8,
+    "combined": 20.4,
     "sm": {
-     "score": 15.4,
+     "score": 20.5,
      "components": {
       "bid_ask": {
-       "pts": 0.0,
+       "pts": 5.1,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -2442,9 +2441,9 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 35.2,
+    "combined": 35.3,
     "sm": {
-     "score": 32.2,
+     "score": 32.3,
      "components": {
       "bid_ask": {
        "pts": 22.6,
@@ -2828,12 +2827,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 42.6,
+    "combined": 45.1,
     "sm": {
-     "score": 35.8,
+     "score": 40.9,
      "components": {
       "bid_ask": {
-       "pts": 19.4,
+       "pts": 24.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3015,16 +3014,17 @@
     "blocked_by": [
      "reward_risk",
      "TS<80",
-     "SM<75"
+     "SM<75",
+     "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 44.6,
+    "combined": 34.2,
     "sm": {
-     "score": 41.6,
+     "score": 20.7,
      "components": {
       "bid_ask": {
-       "pts": 34.4,
+       "pts": 13.5,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3221,12 +3221,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 47.7,
+    "combined": 50.5,
     "sm": {
-     "score": 44.2,
+     "score": 49.8,
      "components": {
       "bid_ask": {
-       "pts": 4.0,
+       "pts": 9.6,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3409,17 +3409,16 @@
     "blocked_by": [
      "reward_risk",
      "TS<80",
-     "SM<75",
-     "bid/ask below floor"
+     "SM<75"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 30.1,
+    "combined": 38.7,
     "sm": {
-     "score": 21.7,
+     "score": 38.9,
      "components": {
       "bid_ask": {
-       "pts": 8.3,
+       "pts": 25.4,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -3806,12 +3805,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 49.5,
+    "combined": 49.2,
     "sm": {
-     "score": 54.5,
+     "score": 53.8,
      "components": {
       "bid_ask": {
-       "pts": 16.7,
+       "pts": 16.0,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4188,16 +4187,17 @@
      "reward_risk",
      "stop_width",
      "TS<80",
-     "SM<75"
+     "SM<75",
+     "bid/ask below floor"
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 39.6,
+    "combined": 37.0,
     "sm": {
-     "score": 39.3,
+     "score": 34.1,
      "components": {
       "bid_ask": {
-       "pts": 20.2,
+       "pts": 14.9,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4389,12 +4389,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 33.6,
+    "combined": 34.2,
     "sm": {
-     "score": 15.6,
+     "score": 16.8,
      "components": {
       "bid_ask": {
-       "pts": 8.3,
+       "pts": 9.4,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -4977,12 +4977,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 48.8,
+    "combined": 48.1,
     "sm": {
-     "score": 53.9,
+     "score": 52.5,
      "components": {
       "bid_ask": {
-       "pts": 20.0,
+       "pts": 18.6,
        "max": 35,
        "tier": "hourly-proxy"
       },
@@ -5374,12 +5374,12 @@
     ],
     "regime_bearish": true,
     "version": "1.2",
-    "combined": 41.2,
+    "combined": 41.3,
     "sm": {
-     "score": 39.6,
+     "score": 39.7,
      "components": {
       "bid_ask": {
-       "pts": 27.6,
+       "pts": 27.7,
        "max": 35,
        "tier": "hourly-proxy"
       },
