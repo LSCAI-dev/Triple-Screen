@@ -9,10 +9,10 @@
    "entry": 2.05,
    "stop": 2.11,
    "t1": 1.93,
-   "outcome": "Pending",
-   "filled": "",
+   "outcome": "Open",
+   "filled": "2026-12-18",
    "closed": "",
-   "r": null
+   "r": -0.67
   },
   {
    "date": "2026-12-15",
@@ -26,7 +26,7 @@
    "outcome": "Open",
    "filled": "2026-12-16",
    "closed": "",
-   "r": 0.4
+   "r": 0.2
   },
   {
    "date": "2026-12-15",
@@ -37,10 +37,10 @@
    "entry": 2.05,
    "stop": 2.11,
    "t1": 1.93,
-   "outcome": "Pending",
-   "filled": "",
+   "outcome": "Open",
+   "filled": "2026-12-18",
    "closed": "",
-   "r": null
+   "r": -0.67
   },
   {
    "date": "2026-12-11",
@@ -166,7 +166,7 @@
    "outcome": "Open",
    "filled": "2026-12-11",
    "closed": "",
-   "r": 0.12
+   "r": -0.0
   },
   {
    "date": "2026-12-07",
@@ -208,7 +208,7 @@
    "outcome": "Open",
    "filled": "2026-12-09",
    "closed": "",
-   "r": 0.33
+   "r": 0.17
   },
   {
    "date": "2026-12-03",
@@ -600,7 +600,7 @@
    "outcome": "Open",
    "filled": "2026-10-29",
    "closed": "",
-   "r": 0.0
+   "r": 0.11
   },
   {
    "date": "2026-10-23",
@@ -885,7 +885,7 @@
  ],
  "summary": {
   "signals": 63,
-  "filled": 31,
+  "filled": 33,
   "closed": 27,
   "wins": 11,
   "win_rate": 40.7,
