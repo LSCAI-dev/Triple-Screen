@@ -1,6 +1,40 @@
 {
  "rows": [
   {
+   "date": "2026-12-21",
+   "ticker": "Z74.SI",
+   "code": "Z74",
+   "name": "Singtel",
+   "decision": "WATCH",
+   "version": "1.2",
+   "sm": 70.7,
+   "ts": 69.4,
+   "entry": 4.23,
+   "stop": 4.05,
+   "t1": 4.5,
+   "t2": 4.69,
+   "rr": 1.5,
+   "qty": 5500,
+   "outcome": "Pending"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "C07.SI",
+   "code": "C07",
+   "name": "Jardine Cycle & Carriage",
+   "decision": "WATCH",
+   "version": "1.2",
+   "sm": 82.0,
+   "ts": 64.1,
+   "entry": 26.16,
+   "stop": 24.77,
+   "t1": 27.83,
+   "t2": 29.33,
+   "rr": 1.2,
+   "qty": 700,
+   "outcome": "Pending"
+  },
+  {
    "date": "2026-12-15",
    "ticker": "U96.SI",
    "code": "U96",
@@ -17,13 +51,13 @@
    "qty": 3300,
    "filled": "2026-12-16",
    "fill": 6.19,
-   "days": 3,
-   "mfe_r": 0.63,
+   "days": 4,
+   "mfe_r": 0.7,
    "mae_r": -0.5,
    "t1_hit": false,
    "outcome": "Open",
    "closed": "",
-   "r": 0.53
+   "r": 0.63
   },
   {
    "date": "2026-12-10",
@@ -326,13 +360,13 @@
    "avg_days": null
   },
   "WATCH": {
-   "plans": 16,
+   "plans": 18,
    "filled": 5,
    "closed": 4,
    "win_rate": 50.0,
    "avg_r": 0.03,
    "total_r": 0.13,
-   "avg_mfe_r": 0.6,
+   "avg_mfe_r": 0.61,
    "avg_mae_r": -0.47,
    "avg_days": 7.0
   }
