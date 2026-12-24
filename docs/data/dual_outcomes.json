@@ -1,6 +1,23 @@
 {
  "rows": [
   {
+   "date": "2026-12-23",
+   "ticker": "J36.SI",
+   "code": "J36",
+   "name": "Jardine Matheson",
+   "decision": "WATCH",
+   "version": "1.2",
+   "sm": 56.8,
+   "ts": 60.6,
+   "entry": 59.76,
+   "stop": 57.35,
+   "t1": 62.96,
+   "t2": 65.59,
+   "rr": 1.33,
+   "qty": 400,
+   "outcome": "Pending"
+  },
+  {
    "date": "2026-12-22",
    "ticker": "C07.SI",
    "code": "C07",
@@ -15,7 +32,15 @@
    "t2": 29.33,
    "rr": 2.29,
    "qty": 1200,
-   "outcome": "Pending"
+   "filled": "2026-12-23",
+   "fill": 26.07,
+   "days": 1,
+   "mfe_r": 0.03,
+   "mae_r": -0.74,
+   "t1_hit": false,
+   "outcome": "Open",
+   "closed": "",
+   "r": -0.26
   },
   {
    "date": "2026-12-21",
@@ -34,13 +59,13 @@
    "qty": 5500,
    "filled": "2026-12-22",
    "fill": 4.26,
-   "days": 1,
+   "days": 2,
    "mfe_r": 0.1,
    "mae_r": -0.19,
    "t1_hit": false,
    "outcome": "Open",
    "closed": "",
-   "r": -0.05
+   "r": 0.1
   },
   {
    "date": "2026-12-21",
@@ -57,7 +82,7 @@
    "t2": 29.33,
    "rr": 1.2,
    "qty": 700,
-   "outcome": "Pending"
+   "outcome": "Not filled"
   },
   {
    "date": "2026-12-15",
@@ -76,13 +101,13 @@
    "qty": 3300,
    "filled": "2026-12-16",
    "fill": 6.19,
-   "days": 5,
-   "mfe_r": 0.77,
+   "days": 6,
+   "mfe_r": 0.87,
    "mae_r": -0.5,
    "t1_hit": false,
    "outcome": "Open",
    "closed": "",
-   "r": 0.77
+   "r": 0.73
   },
   {
    "date": "2026-12-10",
@@ -385,14 +410,14 @@
    "avg_days": null
   },
   "WATCH": {
-   "plans": 19,
-   "filled": 6,
+   "plans": 20,
+   "filled": 7,
    "closed": 4,
    "win_rate": 50.0,
    "avg_r": 0.03,
    "total_r": 0.13,
-   "avg_mfe_r": 0.54,
-   "avg_mae_r": -0.42,
+   "avg_mfe_r": 0.48,
+   "avg_mae_r": -0.47,
    "avg_days": 7.0
   }
  },
