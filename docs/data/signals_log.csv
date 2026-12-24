@@ -1531,15 +1531,15 @@ date,ticker,code,name,status,grade,close,entry,stop,t1,t2,rr1,rsi,tide,wave,dual
 2026-12-22,Z74.SI,Z74,Singtel,No trade,,4.25,,,,,,56.4,Mixed,-,AVOID,44.2,73.3,4.3,4.12,4.5,4.69,1.11,5500,1.2
 2026-12-23,5E2.SI,5E2,Seatrium,No trade,,1.45,,,,,,54.2,Mixed,-,AVOID,53.0,51.0,1.47,1.28,1.86,2.0,2.05,5200,1.2
 2026-12-23,9CI.SI,9CI,CapitaLand Investment,No trade,,2.22,,,,,,46.2,Mixed,-,AVOID,43.0,30.7,2.26,2.12,2.32,2.4,0.43,7100,1.2
-2026-12-23,A17U.SI,A17U,CapitaLand Ascendas REIT,No trade,,2.14,,,,,,53.5,Mixed,-,AVOID,53.0,41.9,2.17,2.06,2.24,2.31,0.64,9000,1.2
+2026-12-23,A17U.SI,A17U,CapitaLand Ascendas REIT,No trade,,2.14,,,,,,53.5,Mixed,-,AVOID,49.6,41.9,2.17,2.06,2.24,2.31,0.64,9000,1.2
 2026-12-23,AJBU.SI,AJBU,Keppel DC REIT,No trade,,2.06,,,,,,52.6,Mixed,-,AVOID,67.4,40.7,2.07,1.98,2.24,2.4,1.89,11100,1.2
-2026-12-23,BN4.SI,BN4,Keppel,No trade,,8.72,,,,,,48.6,Mixed,-,AVOID,36.3,37.6,8.76,8.44,10.04,10.19,4.0,3100,1.2
+2026-12-23,BN4.SI,BN4,Keppel,No trade,,8.72,,,,,,48.6,Mixed,-,AVOID,40.2,37.6,8.76,8.44,10.04,10.19,4.0,3100,1.2
 2026-12-23,BS6.SI,BS6,Yangzijiang Shipbuilding,Long watch,,4.5,,,,,,55.4,Up,Rising,AVOID,79.1,53.2,4.55,4.37,4.86,5.21,1.72,5500,1.2
 2026-12-23,BUOU.SI,BUOU,Frasers Logistics & Commercial Trust,No trade,,0.785,,,,,,42.3,Mixed,-,AVOID,52.2,33.8,0.8,0.725,0.825,0.835,0.33,13300,1.2
-2026-12-23,C07.SI,C07,Jardine Cycle & Carriage,No trade,,25.87,,,,,,67.8,Mixed,-,AVOID,62.0,41.5,26.11,25.16,27.83,29.33,1.81,1000,1.2
-2026-12-23,C09.SI,C09,City Developments,No trade,,6.22,,,,,,44.7,Mixed,-,AVOID,54.1,35.9,6.32,6.06,7.23,7.54,3.5,3800,1.2
+2026-12-23,C07.SI,C07,Jardine Cycle & Carriage,No trade,,25.87,,,,,,67.8,Mixed,-,AVOID,78.1,41.5,26.11,25.16,27.83,29.33,1.81,1000,1.2
+2026-12-23,C09.SI,C09,City Developments,No trade,,6.22,,,,,,44.7,Mixed,-,AVOID,55.8,35.9,6.32,6.06,7.23,7.54,3.5,3800,1.2
 2026-12-23,C38U.SI,C38U,CapitaLand Integrated Commercial Trust,No trade,,2.26,,,,,,51.6,Mixed,-,AVOID,54.2,41.3,2.28,2.18,2.34,2.49,0.6,10000,1.2
-2026-12-23,C6L.SI,C6L,Singapore Airlines,No trade,,6.77,,,,,,50.0,Mixed,-,AVOID,39.8,45.6,6.8,6.48,7.1,7.74,0.94,3100,1.2
+2026-12-23,C6L.SI,C6L,Singapore Airlines,No trade,,6.77,,,,,,50.0,Mixed,-,AVOID,33.9,45.6,6.8,6.48,7.1,7.74,0.94,3100,1.2
 2026-12-23,D05.SI,D05,DBS Group,No trade,,60.84,,,,,,28.5,Mixed,-,AVOID,45.3,33.6,61.15,55.54,65.18,67.11,0.72,100,1.2
 2026-12-23,F34.SI,F34,Wilmar International,No trade,,2.81,,,,,,41.1,Mixed,-,AVOID,3.2,34.1,2.85,2.7,3.02,3.2,1.13,6600,1.2
 2026-12-23,G13.SI,G13,Genting Singapore,No trade,,0.535,,,,,,49.9,Mixed,-,AVOID,87.4,31.1,0.555,0.515,0.595,0.62,1.0,24900,1.2
@@ -1548,14 +1548,14 @@ date,ticker,code,name,status,grade,close,entry,stop,t1,t2,rr1,rsi,tide,wave,dual
 2026-12-23,J69U.SI,J69U,Frasers Centrepoint Trust,No trade,,2.1,,,,,,52.5,Mixed,-,AVOID,62.1,37.8,2.12,2.03,2.14,2.28,0.22,11100,1.2
 2026-12-23,M44U.SI,M44U,Mapletree Logistics Trust,No trade,,1.02,,,,,,50.0,Mixed,-,AVOID,43.3,42.1,1.03,0.965,1.08,1.11,0.77,15300,1.2
 2026-12-23,ME8U.SI,ME8U,Mapletree Industrial Trust,No trade,,1.65,,,,,,51.7,Mixed,-,AVOID,46.9,48.1,1.67,1.58,1.73,1.78,0.67,11100,1.2
-2026-12-23,N2IU.SI,N2IU,Mapletree Pan Asia Commercial Trust,No trade,,1.13,,,,,,55.1,Mixed,-,AVOID,33.5,35.7,1.15,1.07,1.21,1.25,0.75,12500,1.2
-2026-12-23,O39.SI,O39,OCBC Bank,No trade,,24.78,,,,,,33.0,Mixed,-,AVOID,35.3,33.6,24.86,23.41,27.49,29.52,1.81,600,1.2
-2026-12-23,S58.SI,S58,SATS,No trade,,3.6,,,,,,48.2,Mixed,-,AVOID,31.5,42.5,3.63,3.48,3.87,3.94,1.6,6600,1.2
+2026-12-23,N2IU.SI,N2IU,Mapletree Pan Asia Commercial Trust,No trade,,1.13,,,,,,55.1,Mixed,-,AVOID,32.4,35.7,1.15,1.07,1.21,1.25,0.75,12500,1.2
+2026-12-23,O39.SI,O39,OCBC Bank,No trade,,24.78,,,,,,33.0,Mixed,-,AVOID,32.4,33.6,24.86,23.41,27.49,29.52,1.81,600,1.2
+2026-12-23,S58.SI,S58,SATS,No trade,,3.6,,,,,,48.2,Mixed,-,AVOID,43.8,42.5,3.63,3.48,3.87,3.94,1.6,6600,1.2
 2026-12-23,S63.SI,S63,ST Engineering,No trade,,9.26,,,,,,55.3,Mixed,-,AVOID,83.6,35.9,9.29,8.96,9.68,9.87,1.18,3000,1.2
-2026-12-23,S68.SI,S68,SGX Group,No trade,,20.31,,,,,,49.0,Mixed,-,AVOID,75.9,47.8,20.39,18.58,21.37,21.81,0.54,500,1.2
-2026-12-23,U11.SI,U11,UOB,No trade,,34.0,,,,,,36.4,Mixed,-,AVOID,39.8,32.4,34.11,32.65,36.71,37.3,1.78,600,1.2
-2026-12-23,U14.SI,U14,UOL Group,No trade,,7.03,,,,,,42.5,Mixed,-,AVOID,39.0,35.8,7.07,6.7,7.49,7.99,1.14,2700,1.2
+2026-12-23,S68.SI,S68,SGX Group,No trade,,20.31,,,,,,49.0,Mixed,-,AVOID,53.5,47.8,20.39,18.58,21.37,21.81,0.54,500,1.2
+2026-12-23,U11.SI,U11,UOB,No trade,,34.0,,,,,,36.4,Mixed,-,AVOID,20.8,32.4,34.11,32.65,36.71,37.3,1.78,600,1.2
+2026-12-23,U14.SI,U14,UOL Group,No trade,,7.03,,,,,,42.5,Mixed,-,AVOID,43.9,35.8,7.07,6.7,7.49,7.99,1.14,2700,1.2
 2026-12-23,U96.SI,U96,Sembcorp Industries,Long watch,,6.41,,,,,,74.1,Up,Extended,AVOID,98.8,27.5,6.46,6.32,6.75,7.19,2.07,7100,1.2
 2026-12-23,V03.SI,V03,Venture Corp,No trade,,14.46,,,,,,54.8,Mixed,-,AVOID,56.4,30.6,14.62,13.93,15.53,15.86,1.32,1400,1.2
-2026-12-23,Y92.SI,Y92,Thai Beverage,No trade,,0.41,,,,,,40.3,Mixed,-,AVOID,8.7,31.7,0.415,0.375,0.45,0.535,0.88,25000,1.2
+2026-12-23,Y92.SI,Y92,Thai Beverage,No trade,,0.41,,,,,,40.3,Mixed,-,AVOID,8.4,31.7,0.415,0.375,0.45,0.535,0.88,25000,1.2
 2026-12-23,Z74.SI,Z74,Singtel,No trade,,4.28,,,,,,58.9,Mixed,-,WATCH,59.0,60.6,4.3,4.12,4.5,4.69,1.11,5500,1.2
