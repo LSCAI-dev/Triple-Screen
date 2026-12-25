@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <script>/* Stale-page guard: if a newer scan has been published than the one this page was built from, reload once with a cache-busting query. */
-(function(){var mine="2026-12-26 01:24";if(!mine)return;
+(function(){var mine="2026-12-26 01:57";if(!mine)return;
 fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
  var g=j&&j.meta&&j.meta.generated;if(!g||g<=mine)return;
  var v=g.replace(/\D/g,""),u=new URL(location.href);if(u.searchParams.get("v")===v)return;
@@ -17,7 +17,7 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <header class="top"><h1>SGX Triple Screen</h1>
 <nav><a href="index.html" aria-current="page">Today</a><a href="archive.html" >Saved runs</a><a href="https://github.com/LSCAI-dev/Triple-Screen/actions/workflows/triple-screen.yml" target="_blank" rel="noopener" title="Opens GitHub: tap Run workflow. About 3-4 min later reopen Today; pages reload themselves once the new scan is live.">Update now&nbsp;&#8599;</a><a href="method.html" >Methodology</a></nav></header>
 
-<p class="stamp">Bars to 2026-12-24 &nbsp;|&nbsp; generated 2026-12-26 01:24 SGT &nbsp;|&nbsp; Yahoo Finance via yfinance (unadjusted daily OHLC)</p>
+<p class="stamp">Bars to 2026-12-24 &nbsp;|&nbsp; generated 2026-12-26 01:57 SGT &nbsp;|&nbsp; Yahoo Finance via yfinance (unadjusted daily OHLC)</p>
 <div class="tide"><span>STI weekly tide</span><b class="Mixed">Mixed</b>
 <span class="counts"><span><strong>0</strong>long setups</span><span><strong>0</strong>short setups</span>
 <span><strong>4</strong>on watch</span><span><strong>26</strong>no trade</span></span></div>
@@ -27,18 +27,18 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <p class="note">BUY needs Triple Screen &ge; 70 and Smart Money &ge; 65 (both +10 when the STI is below a falling 50-day EMA, <b>as it is now</b>), bid/ask &ge; half marks, and every gate: turnover &ge; S$1M, R:R &ge; 2, ATR 0.8&ndash;6%, stop &le; 2.5 ATR, weekly Impulse not red (spec v1.2). Hourly bars for the bid/ask estimate: 30 of 30 stocks.</p>
 <table class="t stack"><thead><tr><th class="l">Stock</th><th class="l">Decision</th><th>Smart Money</th><th>Triple Screen</th><th>Entry</th><th>Stop</th><th>T1</th><th>R:R</th><th>Qty</th><th class="l">Blocked by</th></tr></thead><tbody>
 <tr>
-<td><a href="stocks/S68.html"><b>S68</b></a> SGX Group</td>
-<td class="l" data-h="Decision"><b class="dec-WATCH">WATCH</b></td>
-<td data-h="Smart Money">76.4</td><td data-h="Triple Screen">61.0</td>
-<td data-h="Entry"><b>20.510</b></td><td data-h="Stop">18.730</td>
-<td data-h="T1">21.370</td><td data-h="R:R">0.48</td><td data-h="Qty">500</td>
-<td class="l" data-h="Blocked by">R:R, Stop width, TS&lt;80</td></tr><tr>
 <td><a href="stocks/J36.html"><b>J36</b></a> Jardine Matheson</td>
 <td class="l" data-h="Decision"><b class="dec-WATCH">WATCH</b></td>
 <td data-h="Smart Money">58.0</td><td data-h="Triple Screen">63.0</td>
 <td data-h="Entry"><b>60.450</b></td><td data-h="Stop">57.580</td>
 <td data-h="T1">62.960</td><td data-h="R:R">0.87</td><td data-h="Qty">300</td>
 <td class="l" data-h="Blocked by">R:R, TS&lt;80, SM&lt;75</td></tr><tr>
+<td><a href="stocks/S68.html"><b>S68</b></a> SGX Group</td>
+<td class="l" data-h="Decision"><b class="dec-WATCH">WATCH</b></td>
+<td data-h="Smart Money">53.9</td><td data-h="Triple Screen">61.0</td>
+<td data-h="Entry"><b>20.510</b></td><td data-h="Stop">18.730</td>
+<td data-h="T1">21.370</td><td data-h="R:R">0.48</td><td data-h="Qty">500</td>
+<td class="l" data-h="Blocked by">R:R, Stop width, TS&lt;80, SM&lt;75, bid/ask under half marks</td></tr><tr>
 <td><a href="stocks/Z74.html"><b>Z74</b></a> Singtel</td>
 <td class="l" data-h="Decision"><b class="dec-WATCH">WATCH</b></td>
 <td data-h="Smart Money">54.5</td><td data-h="Triple Screen">60.4</td>
@@ -69,12 +69,12 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <td data-h="Entry"><b>0.555</b></td><td data-h="Stop">0.515</td>
 <td data-h="T1">0.595</td><td data-h="R:R">1.0</td><td data-h="Qty">24,900</td>
 <td class="l" data-h="Blocked by">R:R, Stop width, TS&lt;80</td></tr><tr>
-<td><a href="stocks/AJBU.html"><b>AJBU</b></a> Keppel DC REIT</td>
+<td><a href="stocks/C07.html"><b>C07</b></a> Jardine Cycle & Carriage</td>
 <td class="l" data-h="Decision"><b class="dec-AVOID">AVOID</b></td>
-<td data-h="Smart Money">70.0</td><td data-h="Triple Screen">56.5</td>
-<td data-h="Entry"><b>2.090</b></td><td data-h="Stop">2.000</td>
-<td data-h="T1">2.240</td><td data-h="R:R">1.67</td><td data-h="Qty">11,100</td>
-<td class="l" data-h="Blocked by">R:R, TS&lt;80, SM&lt;75</td></tr>
+<td data-h="Smart Money">79.2</td><td data-h="Triple Screen">47.9</td>
+<td data-h="Entry"><b>26.280</b></td><td data-h="Stop">25.520</td>
+<td data-h="T1">27.830</td><td data-h="R:R">2.04</td><td data-h="Qty">1,300</td>
+<td class="l" data-h="Blocked by">TS&lt;80, bid/ask under half marks</td></tr>
 </tbody></table>
 <p class="note">Shows every BUY and WATCH, then the stocks closest to qualifying. Full score breakdown on each stock page.</p>
 
@@ -89,7 +89,7 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <div class="s">Long watch</div><div class="ds">SM 80 · TS 53 <b class="dec-AVOID">AVOID</b></div></a><a class="tile st-lwatch" href="stocks/C07.html">
 <div class="c">C07</div><div class="n">Jardine Cycle & Carriage</div>
 <div class="p">26.230 <span class="up">+1.4%</span></div>
-<div class="s">Long watch</div><div class="ds">SM 63 · TS 48 <b class="dec-AVOID">AVOID</b></div></a><a class="tile st-lwatch" href="stocks/H78.html">
+<div class="s">Long watch</div><div class="ds">SM 79 · TS 48 <b class="dec-AVOID">AVOID</b></div></a><a class="tile st-lwatch" href="stocks/H78.html">
 <div class="c">H78</div><div class="n">Hongkong Land</div>
 <div class="p">8.650 <span class="up">+0.3%</span></div>
 <div class="s">Long watch</div><div class="ds">SM 37 · TS 68 <b class="dec-AVOID">AVOID</b></div></a><a class="tile st-lwatch" href="stocks/U96.html">
@@ -104,25 +104,25 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <div class="s">No trade</div><div class="ds">SM 45 · TS 48 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/A17U.html">
 <div class="c">A17U</div><div class="n">CapitaLand Ascendas REIT</div>
 <div class="p">2.150 <span class="up">+0.5%</span></div>
-<div class="s">No trade</div><div class="ds">SM 54 · TS 54 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/AJBU.html">
+<div class="s">No trade</div><div class="ds">SM 51 · TS 54 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/AJBU.html">
 <div class="c">AJBU</div><div class="n">Keppel DC REIT</div>
 <div class="p">2.070 <span class="up">+0.5%</span></div>
 <div class="s">No trade</div><div class="ds">SM 70 · TS 56 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/BN4.html">
 <div class="c">BN4</div><div class="n">Keppel</div>
 <div class="p">8.760 <span class="up">+0.5%</span></div>
-<div class="s">No trade</div><div class="ds">SM 36 · TS 54 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/BUOU.html">
+<div class="s">No trade</div><div class="ds">SM 39 · TS 54 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/BUOU.html">
 <div class="c">BUOU</div><div class="n">Frasers Logistics & Commercial Trust</div>
 <div class="p">0.790 <span class="up">+0.6%</span></div>
 <div class="s">No trade</div><div class="ds">SM 53 · TS 45 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/C09.html">
 <div class="c">C09</div><div class="n">City Developments</div>
 <div class="p">6.290 <span class="up">+1.1%</span></div>
-<div class="s">No trade</div><div class="ds">SM 56 · TS 43 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/C38U.html">
+<div class="s">No trade</div><div class="ds">SM 57 · TS 43 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/C38U.html">
 <div class="c">C38U</div><div class="n">CapitaLand Integrated Commercial Trust</div>
 <div class="p">2.270 <span class="up">+0.4%</span></div>
 <div class="s">No trade</div><div class="ds">SM 54 · TS 53 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/C6L.html">
 <div class="c">C6L</div><div class="n">Singapore Airlines</div>
 <div class="p">6.800 <span class="up">+0.4%</span></div>
-<div class="s">No trade</div><div class="ds">SM 42 · TS 64 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/D05.html">
+<div class="s">No trade</div><div class="ds">SM 36 · TS 64 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/D05.html">
 <div class="c">D05</div><div class="n">DBS Group</div>
 <div class="p">61.130 <span class="up">+0.5%</span></div>
 <div class="s">No trade</div><div class="ds">SM 46 · TS 37 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/F34.html">
@@ -146,25 +146,25 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <div class="s">No trade</div><div class="ds">SM 48 · TS 48 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/N2IU.html">
 <div class="c">N2IU</div><div class="n">Mapletree Pan Asia Commercial Trust</div>
 <div class="p">1.130 <span class="up">+0.0%</span></div>
-<div class="s">No trade</div><div class="ds">SM 34 · TS 50 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/O39.html">
+<div class="s">No trade</div><div class="ds">SM 33 · TS 50 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/O39.html">
 <div class="c">O39</div><div class="n">OCBC Bank</div>
 <div class="p">24.860 <span class="up">+0.3%</span></div>
-<div class="s">No trade</div><div class="ds">SM 35 · TS 44 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/S58.html">
+<div class="s">No trade</div><div class="ds">SM 32 · TS 44 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/S58.html">
 <div class="c">S58</div><div class="n">SATS</div>
 <div class="p">3.630 <span class="up">+0.8%</span></div>
-<div class="s">No trade</div><div class="ds">SM 39 · TS 56 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/S63.html">
+<div class="s">No trade</div><div class="ds">SM 51 · TS 56 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/S63.html">
 <div class="c">S63</div><div class="n">ST Engineering</div>
 <div class="p">9.290 <span class="up">+0.3%</span></div>
 <div class="s">No trade</div><div class="ds">SM 84 · TS 49 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/S68.html">
 <div class="c">S68</div><div class="n">SGX Group</div>
 <div class="p">20.450 <span class="up">+0.7%</span></div>
-<div class="s">No trade</div><div class="ds">SM 76 · TS 61 <b class="dec-WATCH">WATCH</b></div></a><a class="tile " href="stocks/U11.html">
+<div class="s">No trade</div><div class="ds">SM 54 · TS 61 <b class="dec-WATCH">WATCH</b></div></a><a class="tile " href="stocks/U11.html">
 <div class="c">U11</div><div class="n">UOB</div>
 <div class="p">34.140 <span class="up">+0.4%</span></div>
-<div class="s">No trade</div><div class="ds">SM 40 · TS 49 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/U14.html">
+<div class="s">No trade</div><div class="ds">SM 21 · TS 49 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/U14.html">
 <div class="c">U14</div><div class="n">UOL Group</div>
 <div class="p">7.080 <span class="up">+0.7%</span></div>
-<div class="s">No trade</div><div class="ds">SM 41 · TS 54 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/V03.html">
+<div class="s">No trade</div><div class="ds">SM 46 · TS 54 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/V03.html">
 <div class="c">V03</div><div class="n">Venture Corp</div>
 <div class="p">14.550 <span class="up">+0.6%</span></div>
 <div class="s">No trade</div><div class="ds">SM 58 · TS 33 <b class="dec-AVOID">AVOID</b></div></a><a class="tile " href="stocks/Y92.html">
@@ -338,6 +338,6 @@ fetch("data/latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){retu
 <p><b>Support and resistance.</b> Swing highs and lows (5 bars each side) over the last 250 sessions, merged when within 0.6 ATR. The count in brackets is how many swings formed the level.</p>
 </details>
 
-<footer>Source: Yahoo Finance via yfinance (unadjusted daily OHLC). Daily bars to 2026-12-24; generated 2026-12-26 01:24 SGT.
+<footer>Source: Yahoo Finance via yfinance (unadjusted daily OHLC). Daily bars to 2026-12-24; generated 2026-12-26 01:57 SGT.
 Prices are end-of-day and may differ from your broker. Verify every level on your broker terminal before placing an order. Not investment advice.</footer>
 </div><script src="assets/theme.js"></script></body></html>
